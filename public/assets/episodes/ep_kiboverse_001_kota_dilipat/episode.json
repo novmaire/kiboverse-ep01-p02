@@ -4194,6 +4194,7 @@
             }
           }
         ],
+        "visualYOffsetCm": -0.6,
         "collider": {
           "enabled": false,
           "shape": "none",
@@ -4241,6 +4242,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -3754,
+                "y": 180,
+                "z": -4350
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -4261,6 +4275,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -3754,
+                "y": 180,
+                "z": -1450
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -4281,6 +4308,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -3754,
+                "y": 180,
+                "z": 1450
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -4301,6 +4341,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -3754,
+                "y": 180,
+                "z": 4350
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -4321,6 +4374,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -1875,
+                "y": 180,
+                "z": -2904
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -4341,6 +4407,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -1875,
+                "y": 180,
+                "z": -4
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.28,
+              "phaseEnd": 0.72,
+              "group": "deck_inner",
+              "staggerOrder": 1
             }
           },
           {
@@ -4361,6 +4440,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -1875,
+                "y": 180,
+                "z": 4
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.28,
+              "phaseEnd": 0.72,
+              "group": "deck_inner",
+              "staggerOrder": 1
             }
           },
           {
@@ -4381,6 +4473,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -1875,
+                "y": 180,
+                "z": 2904
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -4401,6 +4506,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 1875,
+                "y": 180,
+                "z": -2904
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -4421,6 +4539,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 1875,
+                "y": 180,
+                "z": -4
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.28,
+              "phaseEnd": 0.72,
+              "group": "deck_inner",
+              "staggerOrder": 1
             }
           },
           {
@@ -4441,6 +4572,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 1875,
+                "y": 180,
+                "z": 4
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.28,
+              "phaseEnd": 0.72,
+              "group": "deck_inner",
+              "staggerOrder": 1
             }
           },
           {
@@ -4461,6 +4605,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 1875,
+                "y": 180,
+                "z": 2904
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -4481,6 +4638,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 3754,
+                "y": 180,
+                "z": -4350
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -4501,6 +4671,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 3754,
+                "y": 180,
+                "z": -1450
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -4521,6 +4704,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 3754,
+                "y": 180,
+                "z": 1450
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -4541,6 +4737,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 3754,
+                "y": 180,
+                "z": 4350
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -4561,6 +4770,19 @@
               "roughness": 0.55,
               "metalness": 0.45,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 0,
+                "z": 5790
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.32,
+              "group": "deck_frame",
+              "staggerOrder": 0
             }
           },
           {
@@ -4581,6 +4803,19 @@
               "roughness": 0.55,
               "metalness": 0.45,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 0,
+                "z": -5790
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.32,
+              "group": "deck_frame",
+              "staggerOrder": 0
             }
           },
           {
@@ -4601,6 +4836,19 @@
               "roughness": 0.55,
               "metalness": 0.45,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 7490,
+                "y": 0,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.32,
+              "group": "deck_frame",
+              "staggerOrder": 0
             }
           },
           {
@@ -4621,6 +4869,19 @@
               "roughness": 0.55,
               "metalness": 0.45,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -7490,
+                "y": 0,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.32,
+              "group": "deck_frame",
+              "staggerOrder": 0
             }
           },
           {
@@ -4681,6 +4942,16 @@
             }
           }
         ],
+        "foldConfig": {
+          "mode": "deck_grid",
+          "compactBoxCm": {
+            "x": 900,
+            "y": 900,
+            "z": 900
+          },
+          "compressStartRatio": 0.74,
+          "hideChildrenAt": 0.7
+        },
         "collider": {
           "enabled": true,
           "shape": "aabb",
@@ -4753,6 +5024,18 @@
               "roughness": 0.86,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 20,
+                "z": -300
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -4773,6 +5056,18 @@
               "roughness": 0.86,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 20,
+                "z": 300
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.5,
+              "phaseEnd": 0.72,
+              "group": "wall_back"
             }
           },
           {
@@ -4793,6 +5088,18 @@
               "roughness": 0.86,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -360,
+                "y": 20,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.22,
+              "phaseEnd": 0.48,
+              "group": "wall_side"
             }
           },
           {
@@ -4813,6 +5120,18 @@
               "roughness": 0.86,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 360,
+                "y": 20,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.22,
+              "phaseEnd": 0.48,
+              "group": "wall_side"
             }
           },
           {
@@ -4838,6 +5157,18 @@
               "roughness": 0.84,
               "metalness": 0.06,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 500,
+                "z": -340
+              },
+              "axis": "x",
+              "foldedAngleDeg": 118,
+              "phaseStart": 0,
+              "phaseEnd": 0.28,
+              "group": "roof"
             }
           },
           {
@@ -4863,6 +5194,18 @@
               "roughness": 0.84,
               "metalness": 0.06,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 500,
+                "z": 340
+              },
+              "axis": "x",
+              "foldedAngleDeg": -118,
+              "phaseStart": 0,
+              "phaseEnd": 0.28,
+              "group": "roof"
             }
           },
           {
@@ -4884,7 +5227,19 @@
               "metalness": 0.03,
               "textureKind": "wood"
             },
-            "partRole": "door_leaf"
+            "partRole": "door_leaf",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 20,
+                "z": -300
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "home_win_l1",
@@ -4906,7 +5261,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 20,
+                "z": -300
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "home_win_r1",
@@ -4928,7 +5295,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 20,
+                "z": -300
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "home_win_l2",
@@ -4950,7 +5329,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 20,
+                "z": -300
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "home_win_r2",
@@ -4972,9 +5363,31 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 20,
+                "z": -300
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           }
         ],
+        "foldConfig": {
+          "mode": "panel_sequence",
+          "compactBoxCm": {
+            "x": 35,
+            "y": 35,
+            "z": 35
+          },
+          "compressStartRatio": 0.72,
+          "swapToBoxAt": 0.96
+        },
         "collider": {
           "enabled": true,
           "shape": "aabb",
@@ -5060,6 +5473,18 @@
               "roughness": 0.86,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 20,
+                "z": -242
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -5080,6 +5505,18 @@
               "roughness": 0.86,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 20,
+                "z": 242
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.5,
+              "phaseEnd": 0.72,
+              "group": "wall_back"
             }
           },
           {
@@ -5100,6 +5537,18 @@
               "roughness": 0.86,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -307,
+                "y": 20,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.22,
+              "phaseEnd": 0.48,
+              "group": "wall_side"
             }
           },
           {
@@ -5120,6 +5569,18 @@
               "roughness": 0.86,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 307,
+                "y": 20,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.22,
+              "phaseEnd": 0.48,
+              "group": "wall_side"
             }
           },
           {
@@ -5140,6 +5601,18 @@
               "roughness": 0.86,
               "metalness": 0.05,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 310,
+                "z": 0
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.28,
+              "group": "roof"
             }
           },
           {
@@ -5160,6 +5633,18 @@
               "roughness": 0.82,
               "metalness": 0.02,
               "textureKind": "fabric"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 310,
+                "z": 0
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.28,
+              "group": "roof"
             }
           },
           {
@@ -5180,6 +5665,18 @@
               "roughness": 0.84,
               "metalness": 0,
               "textureKind": "fabric"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 310,
+                "z": 0
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.28,
+              "group": "roof"
             }
           },
           {
@@ -5200,6 +5697,18 @@
               "roughness": 0.84,
               "metalness": 0,
               "textureKind": "fabric"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 310,
+                "z": 0
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.28,
+              "group": "roof"
             }
           },
           {
@@ -5221,7 +5730,19 @@
               "metalness": 0.03,
               "textureKind": "wood"
             },
-            "partRole": "door_leaf"
+            "partRole": "door_leaf",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 20,
+                "z": -242
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "store_display",
@@ -5243,9 +5764,31 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 20,
+                "z": -242
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           }
         ],
+        "foldConfig": {
+          "mode": "panel_sequence",
+          "compactBoxCm": {
+            "x": 35,
+            "y": 35,
+            "z": 35
+          },
+          "compressStartRatio": 0.72,
+          "swapToBoxAt": 0.96
+        },
         "collider": {
           "enabled": true,
           "shape": "aabb",
@@ -5318,6 +5861,18 @@
               "roughness": 0.86,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 25,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -5338,6 +5893,18 @@
               "roughness": 0.86,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 25,
+                "z": 425
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.5,
+              "phaseEnd": 0.72,
+              "group": "wall_back"
             }
           },
           {
@@ -5358,6 +5925,18 @@
               "roughness": 0.86,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -700,
+                "y": 25,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.22,
+              "phaseEnd": 0.48,
+              "group": "wall_side"
             }
           },
           {
@@ -5378,6 +5957,18 @@
               "roughness": 0.86,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 700,
+                "y": 25,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.22,
+              "phaseEnd": 0.48,
+              "group": "wall_side"
             }
           },
           {
@@ -5403,6 +5994,18 @@
               "roughness": 0.84,
               "metalness": 0.05,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 500,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 102,
+              "phaseStart": 0,
+              "phaseEnd": 0.3,
+              "group": "roof"
             }
           },
           {
@@ -5428,6 +6031,18 @@
               "roughness": 0.84,
               "metalness": 0.05,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 500,
+                "z": 425
+              },
+              "axis": "x",
+              "foldedAngleDeg": -102,
+              "phaseStart": 0,
+              "phaseEnd": 0.3,
+              "group": "roof"
             }
           },
           {
@@ -5448,6 +6063,18 @@
               "roughness": 0.84,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 500,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 102,
+              "phaseStart": 0,
+              "phaseEnd": 0.3,
+              "group": "roof"
             }
           },
           {
@@ -5472,6 +6099,18 @@
             "material": {
               "roughness": 0.6,
               "metalness": 0.05
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 500,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 102,
+              "phaseStart": 0,
+              "phaseEnd": 0.3,
+              "group": "roof"
             }
           },
           {
@@ -5493,7 +6132,19 @@
               "metalness": 0.03,
               "textureKind": "wood"
             },
-            "partRole": "door_leaf"
+            "partRole": "door_leaf",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 25,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "school_win_1",
@@ -5515,7 +6166,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 25,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "school_win_2",
@@ -5537,7 +6200,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 25,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "school_win_3",
@@ -5559,7 +6234,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 25,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "school_win_4",
@@ -5581,7 +6268,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 25,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "school_win_5",
@@ -5603,7 +6302,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 25,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "school_win_6",
@@ -5625,7 +6336,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 25,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "school_win_7",
@@ -5647,7 +6370,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 25,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "school_win_8",
@@ -5669,9 +6404,31 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 25,
+                "z": -425
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.42,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           }
         ],
+        "foldConfig": {
+          "mode": "panel_sequence",
+          "compactBoxCm": {
+            "x": 40,
+            "y": 40,
+            "z": 40
+          },
+          "compressStartRatio": 0.72,
+          "swapToBoxAt": 0.96
+        },
         "collider": {
           "enabled": true,
           "shape": "aabb",
@@ -5744,6 +6501,18 @@
               "roughness": 0.84,
               "metalness": 0.02,
               "textureKind": "brick"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -5764,6 +6533,18 @@
               "roughness": 0.84,
               "metalness": 0.02,
               "textureKind": "brick"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": 400
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.5,
+              "phaseEnd": 0.72,
+              "group": "wall_back"
             }
           },
           {
@@ -5784,6 +6565,18 @@
               "roughness": 0.84,
               "metalness": 0.02,
               "textureKind": "brick"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -575,
+                "y": 30,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.2,
+              "phaseEnd": 0.46,
+              "group": "wall_side"
             }
           },
           {
@@ -5804,6 +6597,18 @@
               "roughness": 0.84,
               "metalness": 0.02,
               "textureKind": "brick"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 575,
+                "y": 30,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.2,
+              "phaseEnd": 0.46,
+              "group": "wall_side"
             }
           },
           {
@@ -5824,6 +6629,18 @@
               "roughness": 0.86,
               "metalness": 0.06,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 955,
+                "z": 0
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.26,
+              "group": "roof"
             }
           },
           {
@@ -5844,6 +6661,18 @@
               "roughness": 0.8,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -5864,6 +6693,18 @@
               "roughness": 0.8,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -5884,6 +6725,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -5905,7 +6758,19 @@
               "metalness": 0.04,
               "textureKind": "wood"
             },
-            "partRole": "door_leaf"
+            "partRole": "door_leaf",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_canopy",
@@ -5925,6 +6790,18 @@
               "roughness": 0.72,
               "metalness": 0.12,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -5945,6 +6822,18 @@
               "roughness": 0.35,
               "metalness": 0.65,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -5965,6 +6854,18 @@
               "roughness": 0.35,
               "metalness": 0.65,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -5985,6 +6886,18 @@
               "roughness": 0.35,
               "metalness": 0.65,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6005,6 +6918,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6027,7 +6952,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_400_190",
@@ -6047,6 +6984,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6069,7 +7018,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_-400_495",
@@ -6089,6 +7050,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6111,7 +7084,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_-180_495",
@@ -6131,6 +7116,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6153,7 +7150,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_180_495",
@@ -6173,6 +7182,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6195,7 +7216,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_400_495",
@@ -6215,6 +7248,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6237,7 +7282,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_-400_795",
@@ -6257,6 +7314,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6279,7 +7348,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_-180_795",
@@ -6299,6 +7380,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6321,7 +7414,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_180_795",
@@ -6341,6 +7446,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6363,7 +7480,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_400_795",
@@ -6383,6 +7512,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6405,9 +7546,31 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           }
         ],
+        "foldConfig": {
+          "mode": "panel_sequence",
+          "compactBoxCm": {
+            "x": 45,
+            "y": 45,
+            "z": 45
+          },
+          "compressStartRatio": 0.72,
+          "swapToBoxAt": 0.96
+        },
         "collider": {
           "enabled": true,
           "shape": "aabb",
@@ -6497,6 +7660,18 @@
               "roughness": 0.84,
               "metalness": 0.02,
               "textureKind": "brick"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6517,6 +7692,18 @@
               "roughness": 0.84,
               "metalness": 0.02,
               "textureKind": "brick"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": 400
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.5,
+              "phaseEnd": 0.72,
+              "group": "wall_back"
             }
           },
           {
@@ -6537,6 +7724,18 @@
               "roughness": 0.84,
               "metalness": 0.02,
               "textureKind": "brick"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -575,
+                "y": 30,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.2,
+              "phaseEnd": 0.46,
+              "group": "wall_side"
             }
           },
           {
@@ -6557,6 +7756,18 @@
               "roughness": 0.84,
               "metalness": 0.02,
               "textureKind": "brick"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 575,
+                "y": 30,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.2,
+              "phaseEnd": 0.46,
+              "group": "wall_side"
             }
           },
           {
@@ -6577,6 +7788,18 @@
               "roughness": 0.86,
               "metalness": 0.06,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 955,
+                "z": 0
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.26,
+              "group": "roof"
             }
           },
           {
@@ -6597,6 +7820,18 @@
               "roughness": 0.8,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6617,6 +7852,18 @@
               "roughness": 0.8,
               "metalness": 0.02,
               "textureKind": "plaster"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6637,6 +7884,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6658,7 +7917,19 @@
               "metalness": 0.04,
               "textureKind": "wood"
             },
-            "partRole": "door_leaf"
+            "partRole": "door_leaf",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_canopy",
@@ -6678,6 +7949,18 @@
               "roughness": 0.72,
               "metalness": 0.12,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6698,6 +7981,18 @@
               "roughness": 0.35,
               "metalness": 0.65,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6718,6 +8013,18 @@
               "roughness": 0.35,
               "metalness": 0.65,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6738,6 +8045,18 @@
               "roughness": 0.35,
               "metalness": 0.65,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6758,6 +8077,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6780,7 +8111,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_400_190",
@@ -6800,6 +8143,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6822,7 +8177,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_-400_495",
@@ -6842,6 +8209,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6864,7 +8243,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_-180_495",
@@ -6884,6 +8275,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6906,7 +8309,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_180_495",
@@ -6926,6 +8341,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6948,7 +8375,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_400_495",
@@ -6968,6 +8407,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -6990,7 +8441,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_-400_795",
@@ -7010,6 +8473,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -7032,7 +8507,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_-180_795",
@@ -7052,6 +8539,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -7074,7 +8573,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_180_795",
@@ -7094,6 +8605,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -7116,7 +8639,19 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           },
           {
             "name": "hotel_win_frame_400_795",
@@ -7136,6 +8671,18 @@
               "roughness": 0.78,
               "metalness": 0.02,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
             }
           },
           {
@@ -7158,9 +8705,31 @@
               "opacity": 0.36,
               "textureKind": "glass"
             },
-            "partRole": "glass"
+            "partRole": "glass",
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 30,
+                "z": -400
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.4,
+              "phaseEnd": 0.64,
+              "group": "facade"
+            }
           }
         ],
+        "foldConfig": {
+          "mode": "panel_sequence",
+          "compactBoxCm": {
+            "x": 45,
+            "y": 45,
+            "z": 45
+          },
+          "compressStartRatio": 0.72,
+          "swapToBoxAt": 0.96
+        },
         "collider": {
           "enabled": true,
           "shape": "aabb",
@@ -7363,9 +8932,8 @@
             },
             "colorHex": "#686E73",
             "material": {
-              "roughness": 0.5,
-              "metalness": 0.55,
-              "textureKind": "none"
+              "roughness": 0.55,
+              "metalness": 0.45
             }
           },
           {
@@ -7382,75 +8950,18 @@
               "z": 4
             },
             "colorHex": "#E0B547",
+            "partRole": "sign_board",
             "material": {
-              "roughness": 0.65,
-              "metalness": 0.08,
-              "textureKind": "none"
-            }
-          },
-          {
-            "name": "warn_border_t",
-            "shape": "box",
-            "positionCm": {
-              "x": 0,
-              "y": 222,
-              "z": -2.5
+              "roughness": 0.72,
+              "metalness": 0.04,
+              "textureKind": "warning_sign"
             },
-            "sizeCm": {
-              "x": 110,
-              "y": 6,
-              "z": 2
-            },
-            "colorHex": "#B8423D",
-            "material": {
-              "roughness": 0.6,
-              "metalness": 0.05,
-              "textureKind": "none"
-            }
-          },
-          {
-            "name": "warn_border_b",
-            "shape": "box",
-            "positionCm": {
-              "x": 0,
-              "y": 153,
-              "z": -2.5
-            },
-            "sizeCm": {
-              "x": 110,
-              "y": 6,
-              "z": 2
-            },
-            "colorHex": "#B8423D",
-            "material": {
-              "roughness": 0.6,
-              "metalness": 0.05,
-              "textureKind": "none"
-            }
-          },
-          {
-            "name": "warn_slash",
-            "shape": "box",
-            "positionCm": {
-              "x": 0,
-              "y": 187.5,
-              "z": -3
-            },
-            "sizeCm": {
-              "x": 58,
-              "y": 7,
-              "z": 2
-            },
-            "rotationDeg": {
-              "x": 0,
-              "y": 0,
-              "z": -42
-            },
-            "colorHex": "#B8423D",
-            "material": {
-              "roughness": 0.55,
-              "metalness": 0.05,
-              "textureKind": "none"
+            "signage": {
+              "title": "JANGAN LIPAT JIKA ADA ORANG",
+              "icon": "no_fold_occupied",
+              "bgHex": "#E0B547",
+              "accentHex": "#B8423D",
+              "textHex": "#1E1A14"
             }
           }
         ],
@@ -8128,7 +9639,8 @@
               "roughness": 0.65,
               "metalness": 0.08,
               "textureKind": "none"
-            }
+            },
+            "partRole": "lid"
           },
           {
             "name": "case_latch_l",
@@ -8188,9 +9700,21 @@
               "roughness": 0.55,
               "metalness": 0.1,
               "textureKind": "none"
-            }
+            },
+            "partRole": "lid"
           }
         ],
+        "foldConfig": {
+          "mode": "clamshell",
+          "compressStartRatio": 0.72,
+          "lidOpenAngleDeg": 105,
+          "lidPivotCm": {
+            "x": 0,
+            "y": 12,
+            "z": 21
+          },
+          "lidAxis": "x"
+        },
         "collider": {
           "enabled": true,
           "shape": "obb",
@@ -8267,6 +9791,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -3504,
+                "y": 180,
+                "z": -1575
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -8287,6 +9824,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -3504,
+                "y": 180,
+                "z": -525
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -8307,6 +9857,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -3504,
+                "y": 180,
+                "z": 525
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -8327,6 +9890,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -3504,
+                "y": 180,
+                "z": 1575
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -8347,6 +9923,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -1750,
+                "y": 180,
+                "z": -1054
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -8367,6 +9956,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -1750,
+                "y": 180,
+                "z": -4
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.28,
+              "phaseEnd": 0.72,
+              "group": "deck_inner",
+              "staggerOrder": 1
             }
           },
           {
@@ -8387,6 +9989,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -1750,
+                "y": 180,
+                "z": 4
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.28,
+              "phaseEnd": 0.72,
+              "group": "deck_inner",
+              "staggerOrder": 1
             }
           },
           {
@@ -8407,6 +10022,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -1750,
+                "y": 180,
+                "z": 1054
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -8427,6 +10055,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 1750,
+                "y": 180,
+                "z": -1054
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -8447,6 +10088,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 1750,
+                "y": 180,
+                "z": -4
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0.28,
+              "phaseEnd": 0.72,
+              "group": "deck_inner",
+              "staggerOrder": 1
             }
           },
           {
@@ -8467,6 +10121,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 1750,
+                "y": 180,
+                "z": 4
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0.28,
+              "phaseEnd": 0.72,
+              "group": "deck_inner",
+              "staggerOrder": 1
             }
           },
           {
@@ -8487,6 +10154,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 1750,
+                "y": 180,
+                "z": 1054
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -8507,6 +10187,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 3504,
+                "y": 180,
+                "z": -1575
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -8527,6 +10220,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 3504,
+                "y": 180,
+                "z": -525
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -8547,6 +10253,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 3504,
+                "y": 180,
+                "z": 525
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -8567,6 +10286,19 @@
               "roughness": 0.9,
               "metalness": 0.04,
               "textureKind": "concrete"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 3504,
+                "y": 180,
+                "z": 1575
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.42,
+              "group": "deck_outer",
+              "staggerOrder": 0
             }
           },
           {
@@ -8587,6 +10319,19 @@
               "roughness": 0.55,
               "metalness": 0.45,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 0,
+                "z": 2090
+              },
+              "axis": "x",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.32,
+              "group": "deck_frame",
+              "staggerOrder": 0
             }
           },
           {
@@ -8607,6 +10352,19 @@
               "roughness": 0.55,
               "metalness": 0.45,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 0,
+                "y": 0,
+                "z": -2090
+              },
+              "axis": "x",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.32,
+              "group": "deck_frame",
+              "staggerOrder": 0
             }
           },
           {
@@ -8627,6 +10385,19 @@
               "roughness": 0.55,
               "metalness": 0.45,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": 6990,
+                "y": 0,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": 90,
+              "phaseStart": 0,
+              "phaseEnd": 0.32,
+              "group": "deck_frame",
+              "staggerOrder": 0
             }
           },
           {
@@ -8647,6 +10418,19 @@
               "roughness": 0.55,
               "metalness": 0.45,
               "textureKind": "none"
+            },
+            "foldRig": {
+              "pivotCm": {
+                "x": -6990,
+                "y": 0,
+                "z": 0
+              },
+              "axis": "z",
+              "foldedAngleDeg": -90,
+              "phaseStart": 0,
+              "phaseEnd": 0.32,
+              "group": "deck_frame",
+              "staggerOrder": 0
             }
           },
           {
@@ -8707,6 +10491,16 @@
             }
           }
         ],
+        "foldConfig": {
+          "mode": "deck_grid",
+          "compactBoxCm": {
+            "x": 58,
+            "y": 22,
+            "z": 42
+          },
+          "compressStartRatio": 0.74,
+          "hideChildrenAt": 0.7
+        },
         "collider": {
           "enabled": true,
           "shape": "aabb",
@@ -8718,6 +10512,210 @@
           "layer": "static",
           "isTrigger": false
         }
+      },
+      {
+        "propId": "custom_p_suitcase_guest",
+        "name": "Koper tamu Rafi",
+        "category": "box",
+        "source": "parametric",
+        "assetRef": null,
+        "shape": "composite",
+        "dimensionsCm": {
+          "x": 46,
+          "y": 60,
+          "z": 26
+        },
+        "pivot": "bottom_center",
+        "colorHex": "#6C7780",
+        "secondaryColorHex": "#303438",
+        "material": {
+          "roughness": 0.48,
+          "metalness": 0.25
+        },
+        "parts": [
+          {
+            "name": "guest_case_shell",
+            "shape": "box",
+            "positionCm": {
+              "x": 0,
+              "y": 34,
+              "z": 0
+            },
+            "sizeCm": {
+              "x": 46,
+              "y": 52,
+              "z": 26
+            },
+            "colorHex": "#6C7780",
+            "material": {
+              "roughness": 0.46,
+              "metalness": 0.22
+            }
+          },
+          {
+            "name": "guest_case_rib_l",
+            "shape": "box",
+            "positionCm": {
+              "x": -12,
+              "y": 34,
+              "z": -13.5
+            },
+            "sizeCm": {
+              "x": 3,
+              "y": 46,
+              "z": 1.5
+            },
+            "colorHex": "#525B63",
+            "material": {
+              "roughness": 0.45,
+              "metalness": 0.3
+            }
+          },
+          {
+            "name": "guest_case_rib_r",
+            "shape": "box",
+            "positionCm": {
+              "x": 12,
+              "y": 34,
+              "z": -13.5
+            },
+            "sizeCm": {
+              "x": 3,
+              "y": 46,
+              "z": 1.5
+            },
+            "colorHex": "#525B63",
+            "material": {
+              "roughness": 0.45,
+              "metalness": 0.3
+            }
+          },
+          {
+            "name": "guest_case_wheel_l",
+            "shape": "cylinder",
+            "positionCm": {
+              "x": -16,
+              "y": 4,
+              "z": 0
+            },
+            "sizeCm": {
+              "x": 8,
+              "y": 5,
+              "z": 8
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 90
+            },
+            "colorHex": "#303438",
+            "material": {
+              "roughness": 0.85,
+              "metalness": 0.1
+            }
+          },
+          {
+            "name": "guest_case_wheel_r",
+            "shape": "cylinder",
+            "positionCm": {
+              "x": 16,
+              "y": 4,
+              "z": 0
+            },
+            "sizeCm": {
+              "x": 8,
+              "y": 5,
+              "z": 8
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 90
+            },
+            "colorHex": "#303438",
+            "material": {
+              "roughness": 0.85,
+              "metalness": 0.1
+            }
+          },
+          {
+            "name": "guest_case_stem_l",
+            "shape": "box",
+            "positionCm": {
+              "x": -8,
+              "y": 74,
+              "z": 8
+            },
+            "sizeCm": {
+              "x": 2.5,
+              "y": 28,
+              "z": 2.5
+            },
+            "colorHex": "#3A4046",
+            "material": {
+              "roughness": 0.4,
+              "metalness": 0.7
+            }
+          },
+          {
+            "name": "guest_case_stem_r",
+            "shape": "box",
+            "positionCm": {
+              "x": 8,
+              "y": 74,
+              "z": 8
+            },
+            "sizeCm": {
+              "x": 2.5,
+              "y": 28,
+              "z": 2.5
+            },
+            "colorHex": "#3A4046",
+            "material": {
+              "roughness": 0.4,
+              "metalness": 0.7
+            }
+          },
+          {
+            "name": "guest_case_handle",
+            "shape": "box",
+            "positionCm": {
+              "x": 0,
+              "y": 88,
+              "z": 8
+            },
+            "sizeCm": {
+              "x": 19,
+              "y": 3.5,
+              "z": 3.5
+            },
+            "colorHex": "#303438",
+            "partRole": "handle",
+            "material": {
+              "roughness": 0.6,
+              "metalness": 0.2
+            }
+          }
+        ],
+        "collider": {
+          "enabled": true,
+          "shape": "aabb",
+          "layer": "pickup",
+          "isTrigger": false
+        },
+        "interactionAnchors": [
+          {
+            "anchorId": "handle",
+            "type": "handGrip",
+            "localPositionCm": {
+              "x": 0,
+              "y": 88,
+              "z": 0
+            },
+            "hand": "right",
+            "reachCm": 75
+          }
+        ]
       }
     ],
     "propInstances": [
@@ -8771,6 +10769,8 @@
         },
         "parentId": null,
         "initialState": {
+          "foldRatio": 0,
+          "compactRatio": 0,
           "visible": true,
           "custom": {
             "foldState": "open",
@@ -8787,7 +10787,7 @@
         "locationId": "loc_valley",
         "name": "Jalan utama kota lama",
         "positionCm": {
-          "x": -11000,
+          "x": -10250,
           "y": -12,
           "z": 0
         },
@@ -8802,7 +10802,7 @@
           "z": 1
         },
         "dimensionsOverrideCm": {
-          "x": 12000,
+          "x": 13500,
           "y": 12,
           "z": 700
         },
@@ -8811,7 +10811,8 @@
         "initialState": {
           "visible": true,
           "custom": {
-            "specYawNormalizedFrom90To0": true
+            "specYawNormalizedFrom90To0": true,
+            "gapClosedToRoadLink": true
           }
         },
         "visible": true,
@@ -9062,6 +11063,8 @@
         },
         "parentId": null,
         "initialState": {
+          "foldRatio": 0,
+          "compactRatio": 0,
           "visible": true,
           "custom": {
             "foldState": "open",
@@ -9094,6 +11097,8 @@
         },
         "parentId": null,
         "initialState": {
+          "foldRatio": 0,
+          "compactRatio": 0,
           "visible": true,
           "custom": {
             "foldState": "open",
@@ -9126,6 +11131,8 @@
         },
         "parentId": null,
         "initialState": {
+          "foldRatio": 0,
+          "compactRatio": 0,
           "visible": true,
           "custom": {
             "foldState": "open"
@@ -9157,6 +11164,8 @@
         },
         "parentId": null,
         "initialState": {
+          "foldRatio": 0,
+          "compactRatio": 0,
           "visible": true,
           "custom": {
             "foldState": "open",
@@ -9514,6 +11523,8 @@
         },
         "parentId": null,
         "initialState": {
+          "foldRatio": 1,
+          "compactRatio": 1,
           "visible": false,
           "custom": {
             "foldRatio": 1
@@ -9726,6 +11737,992 @@
         "visible": false,
         "sceneRefs": [],
         "shotRefs": []
+      },
+      {
+        "instanceId": "p_new_module_07",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Modul kota baru 07",
+        "positionCm": {
+          "x": 1500,
+          "y": 180,
+          "z": 900
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 760,
+          "y": 620,
+          "z": 640
+        },
+        "colorOverrideHex": "#E5D6C2",
+        "parentId": "p_new_city",
+        "initialState": {
+          "visible": false,
+          "custom": {
+            "zone": "NEW"
+          }
+        },
+        "visible": false
+      },
+      {
+        "instanceId": "p_new_module_08",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Modul kota baru 08",
+        "positionCm": {
+          "x": 3500,
+          "y": 180,
+          "z": 900
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 760,
+          "y": 620,
+          "z": 640
+        },
+        "colorOverrideHex": "#C9D1D6",
+        "parentId": "p_new_city",
+        "initialState": {
+          "visible": false,
+          "custom": {
+            "zone": "NEW"
+          }
+        },
+        "visible": false
+      },
+      {
+        "instanceId": "p_new_module_09",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Modul kota baru 09",
+        "positionCm": {
+          "x": -4000,
+          "y": 180,
+          "z": 900
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 650,
+          "y": 330,
+          "z": 520
+        },
+        "colorOverrideHex": "#D6BB97",
+        "parentId": "p_new_city",
+        "initialState": {
+          "visible": false,
+          "custom": {
+            "zone": "NEW"
+          }
+        },
+        "visible": false
+      },
+      {
+        "instanceId": "p_new_module_10",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Modul kota baru 10",
+        "positionCm": {
+          "x": -2000,
+          "y": 180,
+          "z": 900
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 650,
+          "y": 330,
+          "z": 520
+        },
+        "colorOverrideHex": "#BECABB",
+        "parentId": "p_new_city",
+        "initialState": {
+          "visible": false,
+          "custom": {
+            "zone": "NEW"
+          }
+        },
+        "visible": false
+      },
+      {
+        "instanceId": "p_new_module_11",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Modul kota baru 11",
+        "positionCm": {
+          "x": 0,
+          "y": 180,
+          "z": 900
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 650,
+          "y": 330,
+          "z": 520
+        },
+        "colorOverrideHex": "#CDB9A7",
+        "parentId": "p_new_city",
+        "initialState": {
+          "visible": false,
+          "custom": {
+            "zone": "NEW"
+          }
+        },
+        "visible": false
+      },
+      {
+        "instanceId": "p_new_module_12",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Modul kota baru 12",
+        "positionCm": {
+          "x": 5000,
+          "y": 180,
+          "z": 1500
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 1000,
+          "y": 520,
+          "z": 800
+        },
+        "colorOverrideHex": "#D6CBB6",
+        "parentId": "p_new_city",
+        "initialState": {
+          "visible": false,
+          "custom": {
+            "zone": "NEW"
+          }
+        },
+        "visible": false
+      },
+      {
+        "instanceId": "p_new_module_13",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Modul kota baru 13",
+        "positionCm": {
+          "x": 6200,
+          "y": 180,
+          "z": -1500
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 1450,
+          "y": 720,
+          "z": 900
+        },
+        "colorOverrideHex": "#D0D6C4",
+        "parentId": "p_new_city",
+        "initialState": {
+          "visible": false,
+          "custom": {
+            "zone": "NEW"
+          }
+        },
+        "visible": false
+      },
+      {
+        "instanceId": "p_old_module_01",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Bangunan latar lama 01",
+        "positionCm": {
+          "x": -7000,
+          "y": 180,
+          "z": -2900
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 740,
+          "y": 600,
+          "z": 600
+        },
+        "colorOverrideHex": "#D4BEA8",
+        "parentId": "p_deck",
+        "initialState": {
+          "visible": true,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_old_module_02",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Bangunan latar lama 02",
+        "positionCm": {
+          "x": -5200,
+          "y": 180,
+          "z": -2900
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 740,
+          "y": 600,
+          "z": 600
+        },
+        "colorOverrideHex": "#CDD6CF",
+        "parentId": "p_deck",
+        "initialState": {
+          "visible": true,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_old_module_03",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Bangunan latar lama 03",
+        "positionCm": {
+          "x": -3500,
+          "y": 180,
+          "z": -3000
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 740,
+          "y": 600,
+          "z": 600
+        },
+        "colorOverrideHex": "#E5D6C2",
+        "parentId": "p_deck",
+        "initialState": {
+          "visible": true,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_old_module_04",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Bangunan latar lama 04",
+        "positionCm": {
+          "x": 1000,
+          "y": 180,
+          "z": -3100
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 740,
+          "y": 600,
+          "z": 600
+        },
+        "colorOverrideHex": "#D4BEA8",
+        "parentId": "p_deck",
+        "initialState": {
+          "visible": true,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_old_module_05",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Bangunan latar lama 05",
+        "positionCm": {
+          "x": 2500,
+          "y": 180,
+          "z": -3100
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 740,
+          "y": 600,
+          "z": 600
+        },
+        "colorOverrideHex": "#CDD6CF",
+        "parentId": "p_deck",
+        "initialState": {
+          "visible": true,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_old_module_06",
+        "propId": "prop_building_block",
+        "locationId": "loc_valley",
+        "name": "Bangunan latar lama 06",
+        "positionCm": {
+          "x": 5000,
+          "y": 180,
+          "z": -3000
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 740,
+          "y": 600,
+          "z": 600
+        },
+        "colorOverrideHex": "#E5D6C2",
+        "parentId": "p_deck",
+        "initialState": {
+          "visible": true,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_lamp_01",
+        "propId": "prop_street_lamp",
+        "locationId": "loc_valley",
+        "name": "Lampu jalan 01",
+        "positionCm": {
+          "x": -16300,
+          "y": 0,
+          "z": 540
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 35,
+          "y": 310,
+          "z": 35
+        },
+        "parentId": null,
+        "initialState": {
+          "active": false,
+          "visible": true,
+          "custom": {
+            "on": false,
+            "zone": "OLD"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_lamp_02",
+        "propId": "prop_street_lamp",
+        "locationId": "loc_valley",
+        "name": "Lampu jalan 02",
+        "positionCm": {
+          "x": -13400,
+          "y": 0,
+          "z": 540
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 35,
+          "y": 310,
+          "z": 35
+        },
+        "parentId": null,
+        "initialState": {
+          "active": false,
+          "visible": true,
+          "custom": {
+            "on": false,
+            "zone": "OLD"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_lamp_03",
+        "propId": "prop_street_lamp",
+        "locationId": "loc_valley",
+        "name": "Lampu jalan 03",
+        "positionCm": {
+          "x": -10500,
+          "y": 0,
+          "z": 540
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 35,
+          "y": 310,
+          "z": 35
+        },
+        "parentId": null,
+        "initialState": {
+          "active": false,
+          "visible": true,
+          "custom": {
+            "on": false,
+            "zone": "OLD"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_lamp_04",
+        "propId": "prop_street_lamp",
+        "locationId": "loc_valley",
+        "name": "Lampu jalan 04",
+        "positionCm": {
+          "x": -7600,
+          "y": 0,
+          "z": 540
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 35,
+          "y": 310,
+          "z": 35
+        },
+        "parentId": null,
+        "initialState": {
+          "active": false,
+          "visible": true,
+          "custom": {
+            "on": false,
+            "zone": "OLD"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_lamp_05",
+        "propId": "prop_street_lamp",
+        "locationId": "loc_valley",
+        "name": "Lampu jalan 05",
+        "positionCm": {
+          "x": 7000,
+          "y": 0,
+          "z": 540
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 35,
+          "y": 310,
+          "z": 35
+        },
+        "parentId": null,
+        "initialState": {
+          "active": false,
+          "visible": true,
+          "custom": {
+            "on": false,
+            "zone": "NEW"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_lamp_06",
+        "propId": "prop_street_lamp",
+        "locationId": "loc_valley",
+        "name": "Lampu jalan 06",
+        "positionCm": {
+          "x": 11500,
+          "y": 0,
+          "z": 540
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 35,
+          "y": 310,
+          "z": 35
+        },
+        "parentId": null,
+        "initialState": {
+          "active": false,
+          "visible": true,
+          "custom": {
+            "on": false,
+            "zone": "NEW"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_lamp_07",
+        "propId": "prop_street_lamp",
+        "locationId": "loc_valley",
+        "name": "Lampu jalan 07",
+        "positionCm": {
+          "x": 16000,
+          "y": 0,
+          "z": 540
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 35,
+          "y": 310,
+          "z": 35
+        },
+        "parentId": null,
+        "initialState": {
+          "active": false,
+          "visible": true,
+          "custom": {
+            "on": false,
+            "zone": "NEW"
+          }
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_tree_01",
+        "propId": "prop_tree_stylized",
+        "locationId": "loc_valley",
+        "name": "Pohon tepi lembah 01",
+        "positionCm": {
+          "x": -19100,
+          "y": 0,
+          "z": 4700
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 330,
+          "y": 520,
+          "z": 330
+        },
+        "parentId": null,
+        "initialState": {
+          "visible": true
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_tree_02",
+        "propId": "prop_tree_stylized",
+        "locationId": "loc_valley",
+        "name": "Pohon tepi lembah 02",
+        "positionCm": {
+          "x": -17300,
+          "y": 0,
+          "z": 6500
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 330,
+          "y": 520,
+          "z": 330
+        },
+        "parentId": null,
+        "initialState": {
+          "visible": true
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_tree_03",
+        "propId": "prop_tree_stylized",
+        "locationId": "loc_valley",
+        "name": "Pohon tepi lembah 03",
+        "positionCm": {
+          "x": -9500,
+          "y": 0,
+          "z": 6900
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 330,
+          "y": 520,
+          "z": 330
+        },
+        "parentId": null,
+        "initialState": {
+          "visible": true
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_tree_04",
+        "propId": "prop_tree_stylized",
+        "locationId": "loc_valley",
+        "name": "Pohon tepi lembah 04",
+        "positionCm": {
+          "x": -4200,
+          "y": 0,
+          "z": 6400
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 330,
+          "y": 520,
+          "z": 330
+        },
+        "parentId": null,
+        "initialState": {
+          "visible": true
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_tree_05",
+        "propId": "prop_tree_stylized",
+        "locationId": "loc_valley",
+        "name": "Pohon tepi lembah 05",
+        "positionCm": {
+          "x": 3500,
+          "y": 0,
+          "z": 5200
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 330,
+          "y": 520,
+          "z": 330
+        },
+        "parentId": null,
+        "initialState": {
+          "visible": true
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_tree_06",
+        "propId": "prop_tree_stylized",
+        "locationId": "loc_valley",
+        "name": "Pohon tepi lembah 06",
+        "positionCm": {
+          "x": 6800,
+          "y": 0,
+          "z": 6500
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 330,
+          "y": 520,
+          "z": 330
+        },
+        "parentId": null,
+        "initialState": {
+          "visible": true
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_tree_07",
+        "propId": "prop_tree_stylized",
+        "locationId": "loc_valley",
+        "name": "Pohon tepi lembah 07",
+        "positionCm": {
+          "x": 13000,
+          "y": 0,
+          "z": 6900
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 330,
+          "y": 520,
+          "z": 330
+        },
+        "parentId": null,
+        "initialState": {
+          "visible": true
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_tree_08",
+        "propId": "prop_tree_stylized",
+        "locationId": "loc_valley",
+        "name": "Pohon tepi lembah 08",
+        "positionCm": {
+          "x": 18400,
+          "y": 0,
+          "z": 6400
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 330,
+          "y": 520,
+          "z": 330
+        },
+        "parentId": null,
+        "initialState": {
+          "visible": true
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "p_suitcase_guest",
+        "propId": "custom_p_suitcase_guest",
+        "locationId": "loc_valley",
+        "name": "Koper tamu Rafi",
+        "positionCm": {
+          "x": 8520,
+          "y": 0,
+          "z": 850
+        },
+        "rotationDeg": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "dimensionsOverrideCm": {
+          "x": 46,
+          "y": 60,
+          "z": 26
+        },
+        "parentId": null,
+        "initialState": {
+          "visible": false
+        },
+        "visible": false
       }
     ],
     "propCues": [],
@@ -14055,5 +17052,6 @@
   "sourcePersistence": {
     "persistedToSource": true,
     "verified": true
-  }
+  },
+  "updatedAt": "2026-12-19T03:28:02.170Z"
 }

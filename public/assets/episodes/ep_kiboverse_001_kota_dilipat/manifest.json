@@ -1,7 +1,7 @@
 {
   "schema": "kiboverse-episode-disk-manifest-v1",
   "episodeId": "ep_kiboverse_001_kota_dilipat",
-  "updatedAt": 1797641684748,
+  "updatedAt": 1797650882293,
   "mediaFiles": [],
   "dependencyManifest": {
     "schema": "kiboverse-episode-dependency-manifest-v1",

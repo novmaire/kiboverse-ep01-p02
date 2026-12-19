@@ -594,6 +594,7 @@ export type WorldTextureKind =
   | 'brick'
   | 'glass'
   | 'alarm_dial'
+  | 'warning_sign'
   | 'grass'
   | 'tile';
 
@@ -615,6 +616,50 @@ export interface WorldPropCollider {
   isTrigger?: boolean;
 }
 
+export interface WorldPropSignage {
+  title: string;
+  subtitle?: string;
+  icon?: 'no_fold_occupied' | 'warning';
+  bgHex?: string;
+  accentHex?: string;
+  textHex?: string;
+}
+
+export interface WorldPropPartFoldRig {
+  /** Local hinge pivot in cm relative to the prop root origin */
+  pivotCm: Vec3Cm;
+  /** Local rotation axis for the rigid panel hinge */
+  axis: 'x' | 'y' | 'z';
+  /** Target rotation angle in degrees when prop foldRatio === 1 */
+  foldedAngleDeg: number;
+  /** Normalized foldRatio [0..1] when this part starts folding */
+  phaseStart: number;
+  /** Normalized foldRatio [0..1] when this part finishes folding */
+  phaseEnd: number;
+  /** Optional logical group label (e.g. 'roof', 'wall_side', 'facade', 'deck_outer') */
+  group?: string;
+  /** Optional stagger order for sequential grid panels */
+  staggerOrder?: number;
+}
+
+export interface WorldPropFoldConfig {
+  mode: 'panel_sequence' | 'deck_grid' | 'clamshell';
+  /** Target compact cube/box size in cm after panels finish closing */
+  compactBoxCm?: Vec3Cm;
+  /** Normalized foldRatio [0..1] at which fantasy compression starts (default 0.72) */
+  compressStartRatio?: number;
+  /** Optional foldRatio [0..1] above which an alternate box prop is expected to replace this prop */
+  swapToBoxAt?: number;
+  /** Optional foldRatio [0..1] above which attached child instances hide visually (preserving state) */
+  hideChildrenAt?: number;
+  /** For clamshell props (e.g. suitcases), full open angle in degrees (default 105) */
+  lidOpenAngleDeg?: number;
+  /** Local hinge pivot for clamshell lid rotation */
+  lidPivotCm?: Vec3Cm;
+  /** Local rotation axis for clamshell lid (default 'x') */
+  lidAxis?: 'x' | 'y' | 'z';
+}
+
 export interface WorldPropPart {
   name: string;
   shape: 'box' | 'cylinder' | 'sphere' | 'cone' | 'torus';
@@ -633,7 +678,11 @@ export interface WorldPropPart {
     | 'curtain'
     | 'dial'
     | 'handle'
-    | 'lamp_glow';
+    | 'lamp_glow'
+    | 'lid'
+    | 'sign_board';
+  foldRig?: WorldPropPartFoldRig;
+  signage?: WorldPropSignage;
 }
 
 export interface WorldInteractionAnchor {
@@ -675,6 +724,8 @@ export interface WorldPropDef {
   secondaryColorHex?: string;
   material?: WorldPropMaterial;
   parts?: WorldPropPart[];
+  foldConfig?: WorldPropFoldConfig;
+  visualYOffsetCm?: number;
   collider?: WorldPropCollider;
   interactionAnchors?: WorldInteractionAnchor[];
 }
@@ -684,6 +735,8 @@ export interface WorldPropState {
   openAngleDeg?: number;
   pressedRatio?: number;
   slideRatio?: number;
+  foldRatio?: number;
+  compactRatio?: number;
   active?: boolean;
   ringing?: boolean;
   visible?: boolean;
@@ -719,6 +772,8 @@ export type WorldPropCueOperation =
   | 'press'
   | 'release'
   | 'slide'
+  | 'fold'
+  | 'unfold'
   | 'attach'
   | 'detach'
   | 'set_state'

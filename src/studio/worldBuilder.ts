@@ -5,6 +5,8 @@ import type {
   EpisodeWorldState,
   WorldLocationDef,
   WorldPropDef,
+  WorldPropPartFoldRig,
+  WorldPropSignage,
   WorldTextureKind,
 } from '../types/productionLayout';
 import { getEpisodeMediaBinary } from './episodeStorage';
@@ -14,6 +16,9 @@ import {
   type EvaluatedPropInstance,
   type EvaluatedWorldState,
   buildLocationWallSegments,
+  computeCompactScale,
+  computeLocalFoldProgress,
+  evaluateFoldedReferenceSize,
   getDoorHingeLocalOffset,
   getDoorHingeSignedYawRad,
   getDoorLeafCenterFromHinge,
@@ -304,26 +309,39 @@ function getProceduralTexture(kind: WorldTextureKind | 'hazard' | 'alarm_dial_of
       ctx.fillStyle = '#11141A';
       ctx.fill();
       ctx.restore();
-    } else if (kind === 'hazard') {
-      ctx.fillStyle = '#2A2312';
-      ctx.fillRect(0, 0, 256, 256);
-      ctx.fillStyle = '#D99B26';
-      for (let i = -256; i < 512; i += 40) {
-        ctx.beginPath();
-        ctx.moveTo(i, 0);
-        ctx.lineTo(i + 20, 0);
-        ctx.lineTo(i - 236, 256);
-        ctx.lineTo(i - 256, 256);
-        ctx.closePath();
-        ctx.fill();
+    } else if (kind === 'hazard' || kind === 'warning_sign') {
+      if (kind === 'warning_sign') {
+        const sCanvas = getSignageCanvas({
+          title: 'JANGAN LIPAT JIKA ADA ORANG',
+          icon: 'no_fold_occupied',
+          bgHex: '#E0B547',
+          accentHex: '#B8423D',
+          textHex: '#1E1A14',
+        });
+        if (sCanvas) {
+          ctx.drawImage(sCanvas, 0, 0, baseCanvas.width, baseCanvas.height);
+        }
+      } else {
+        ctx.fillStyle = '#2A2312';
+        ctx.fillRect(0, 0, 256, 256);
+        ctx.fillStyle = '#D99B26';
+        for (let i = -256; i < 512; i += 40) {
+          ctx.beginPath();
+          ctx.moveTo(i, 0);
+          ctx.lineTo(i + 20, 0);
+          ctx.lineTo(i - 236, 256);
+          ctx.lineTo(i - 256, 256);
+          ctx.closePath();
+          ctx.fill();
+        }
+        ctx.fillStyle = 'rgba(12,12,14,0.88)';
+        ctx.fillRect(20, 96, 216, 64);
+        ctx.fillStyle = '#FFD670';
+        ctx.font = 'bold 26px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('ASET HILANG', 128, 128);
       }
-      ctx.fillStyle = 'rgba(12,12,14,0.88)';
-      ctx.fillRect(20, 96, 216, 64);
-      ctx.fillStyle = '#FFD670';
-      ctx.font = 'bold 26px sans-serif';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText('ASET HILANG', 128, 128);
     }
 
     const baseTex = new THREE.CanvasTexture(baseCanvas);
@@ -334,11 +352,137 @@ function getProceduralTexture(kind: WorldTextureKind | 'hazard' | 'alarm_dial_of
 
   const tex = new THREE.CanvasTexture(baseCanvas);
   tex.colorSpace = THREE.SRGBColorSpace;
-  tex.wrapS = kind === 'alarm_dial' || kind === 'alarm_dial_off' || kind === 'hazard' ? THREE.ClampToEdgeWrapping : THREE.RepeatWrapping;
+  tex.wrapS =
+    kind === 'alarm_dial' || kind === 'alarm_dial_off' || kind === 'hazard' || kind === 'warning_sign'
+      ? THREE.ClampToEdgeWrapping
+      : THREE.RepeatWrapping;
   tex.wrapT = tex.wrapS;
   if (tex.wrapS === THREE.RepeatWrapping) {
     tex.repeat.set(Math.max(1, repeatX), Math.max(1, repeatY));
   }
+  tex.anisotropy = worldTextureAnisotropy;
+  tex.minFilter = THREE.LinearMipmapLinearFilter;
+  tex.generateMipmaps = true;
+  tex.needsUpdate = true;
+  textureCache.set(key, tex);
+  return tex;
+}
+
+/** Renders high-contrast procedural warning signage (e.g. crossed-out person-in-house icon + readable label). */
+function getSignageCanvas(signage: WorldPropSignage): HTMLCanvasElement | null {
+  const W = 1024;
+  const H = 688;
+  const canvas = makeCanvas(W, H);
+  if (!canvas) return null;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return null;
+
+  const bg = signage.bgHex ?? '#E0B547';
+  const accent = signage.accentHex ?? '#B8423D';
+  const textCol = signage.textHex ?? '#1E1A14';
+
+  // High-contrast glare-resistant matte background
+  ctx.fillStyle = bg;
+  ctx.fillRect(0, 0, W, H);
+
+  // Outer dark hairline + bold warning border
+  ctx.strokeStyle = textCol;
+  ctx.lineWidth = 10;
+  ctx.strokeRect(10, 10, W - 20, H - 20);
+  ctx.strokeStyle = accent;
+  ctx.lineWidth = 28;
+  ctx.strokeRect(32, 32, W - 64, H - 64);
+
+  // Icon area (left-center or top-center)
+  if (signage.icon === 'no_fold_occupied') {
+    const cx = W * 0.5;
+    const cy = 248;
+    const r = 160;
+
+    // House outline inside prohibition circle
+    ctx.fillStyle = '#F5ECD6';
+    ctx.beginPath();
+    ctx.arc(cx, cy, r - 18, 0, Math.PI * 2);
+    ctx.fill();
+
+    // House body + gable roof
+    ctx.fillStyle = textCol;
+    ctx.beginPath();
+    ctx.moveTo(cx - 98, cy + 4);
+    ctx.lineTo(cx, cy - 88);
+    ctx.lineTo(cx + 98, cy + 4);
+    ctx.closePath();
+    ctx.fill();
+    ctx.fillRect(cx - 72, cy + 2, 144, 86);
+
+    // Interior cutout showing person standing inside
+    ctx.fillStyle = bg;
+    ctx.fillRect(cx - 48, cy + 16, 96, 70);
+
+    // Person silhouette (head + torso)
+    ctx.fillStyle = textCol;
+    ctx.beginPath();
+    ctx.arc(cx, cy + 36, 16, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.beginPath();
+    ctx.roundRect(cx - 22, cy + 54, 44, 34, 8);
+    ctx.fill();
+
+    // Bold prohibition ring & diagonal slash
+    ctx.strokeStyle = accent;
+    ctx.lineWidth = 26;
+    ctx.beginPath();
+    ctx.arc(cx, cy, r - 10, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(cx - 108, cy - 108);
+    ctx.lineTo(cx + 108, cy + 108);
+    ctx.stroke();
+  }
+
+  // Wrapped crisp uppercase signage text
+  const words = signage.title.toUpperCase().split(/\s+/).filter(Boolean);
+  const lines: string[] = [];
+  let cur = '';
+  for (const w of words) {
+    const next = cur ? `${cur} ${w}` : w;
+    if (next.length > 16 && cur) {
+      lines.push(cur);
+      cur = w;
+    } else {
+      cur = next;
+    }
+  }
+  if (cur) lines.push(cur);
+
+  ctx.fillStyle = textCol;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.font = lines.length <= 2 ? '900 72px sans-serif' : '900 62px sans-serif';
+  const lineH = lines.length <= 2 ? 84 : 72;
+  const startY = signage.icon ? 492 : H * 0.5 - ((lines.length - 1) * lineH) * 0.5;
+  lines.forEach((line, idx) => {
+    ctx.fillText(line, W * 0.5, startY + idx * lineH);
+  });
+
+  if (signage.subtitle) {
+    ctx.fillStyle = accent;
+    ctx.font = 'bold 34px sans-serif';
+    ctx.fillText(signage.subtitle, W * 0.5, H - 72);
+  }
+  return canvas;
+}
+
+function getSignageTexture(signage: WorldPropSignage): THREE.CanvasTexture | null {
+  const key = `signage_${signage.icon ?? 'none'}_${signage.bgHex ?? ''}_${signage.accentHex ?? ''}_${signage.title}`;
+  const cached = textureCache.get(key);
+  if (cached) return cached;
+  const canvas = getSignageCanvas(signage);
+  if (!canvas) return null;
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.wrapS = THREE.ClampToEdgeWrapping;
+  tex.wrapT = THREE.ClampToEdgeWrapping;
   tex.anisotropy = worldTextureAnisotropy;
   tex.minFilter = THREE.LinearMipmapLinearFilter;
   tex.generateMipmaps = true;
@@ -746,7 +890,8 @@ export function buildLocationGroup(loc: WorldLocationDef): THREE.Group {
     0.02,
     loc.floorTextureKind ?? (loc.kind === 'exterior' ? 'grass' : 'wood'),
     Math.max(1, W / 180),
-    Math.max(1, D / 180)
+    Math.max(1, D / 180),
+    { polygonOffset: true, polygonOffsetFactor: 3, polygonOffsetUnits: 3 }
   );
   const floorMesh = new THREE.Mesh(
     new THREE.BoxGeometry(cmToRig(W + t * 2), cmToRig(floorThickCm), cmToRig(D + t * 2)),
@@ -759,7 +904,11 @@ export function buildLocationGroup(loc: WorldLocationDef): THREE.Group {
 
   // Exterior ground skirt so the horizon never ends in a hard floating void
   if (loc.kind === 'exterior' || loc.kind === 'hybrid') {
-    const skirtMat = makeOpaqueMat(pal.groundHex ?? '#6B7E58', 0.96, 0.0, 'grass', 18, 18);
+    const skirtMat = makeOpaqueMat(pal.groundHex ?? '#6B7E58', 0.96, 0.0, 'grass', 18, 18, {
+      polygonOffset: true,
+      polygonOffsetFactor: 5,
+      polygonOffsetUnits: 5,
+    });
     const skirt = new THREE.Mesh(
       new THREE.PlaneGeometry(cmToRig(Math.max(18000, W * 4)), cmToRig(Math.max(18000, D * 4))),
       skirtMat
@@ -1007,6 +1156,28 @@ function addPart(
   return m;
 }
 
+function getCoplanarPolygonOffset(prop: EvaluatedPropInstance): { factor: number; units: number } | null {
+  if (prop.category === 'road') return { factor: -1, units: -1 };
+  if (prop.category === 'sidewalk') return { factor: -2, units: -2 };
+  if (prop.def?.visualYOffsetCm !== undefined) {
+    return prop.def.visualYOffsetCm < 0 ? { factor: 2, units: 2 } : { factor: -1, units: -1 };
+  }
+  const hasFlatFootprint = prop.dimensionsCm.x >= 5000 && prop.dimensionsCm.z >= 3000 && prop.dimensionsCm.y <= 220;
+  if (hasFlatFootprint) {
+    return prop.dimensionsCm.y <= 30 ? { factor: 2, units: 2 } : { factor: 1, units: 1 };
+  }
+  return null;
+}
+
+function getVisualLayerYOffsetCm(prop: EvaluatedPropInstance): number {
+  if (typeof prop.def?.visualYOffsetCm === 'number') return prop.def.visualYOffsetCm;
+  if (prop.category === 'road') return 0.8;
+  if (prop.category === 'sidewalk') return 1.2;
+  const hasFlatFootprint = prop.dimensionsCm.x >= 5000 && prop.dimensionsCm.z >= 3000 && prop.dimensionsCm.y <= 30;
+  if (hasFlatFootprint) return -0.6;
+  return 0;
+}
+
 export function buildParametricPropGroup(prop: EvaluatedPropInstance): THREE.Group {
   const root = new THREE.Group();
   root.name = `prop_${prop.instanceId}`;
@@ -1018,14 +1189,35 @@ export function buildParametricPropGroup(prop: EvaluatedPropInstance): THREE.Gro
   const secondary = def?.secondaryColorHex ?? '#D5C1A1';
   const rBase = def?.material?.roughness ?? 0.78;
   const mBase = def?.material?.metalness ?? 0.02;
+  const polyOffset = getCoplanarPolygonOffset(prop);
 
   if (prop.isMissingAsset) {
     root.add(buildMissingAssetPlaceholder(prop));
     return root;
   }
 
-  // Custom explicit parts list from JSON
+  root.userData.visualYOffsetCm = getVisualLayerYOffsetCm(prop);
+
+  // Custom explicit parts list from JSON (supports articulated rigid foldRig, signage canvas, clamshell lid)
   if (def?.parts && def.parts.length > 0) {
+    const contentRoot = new THREE.Group();
+    contentRoot.name = `content_${prop.instanceId}`;
+    root.add(contentRoot);
+    root.userData.contentRoot = contentRoot;
+    const foldParts: Array<{ pivot: THREE.Group; rig: WorldPropPartFoldRig }> = [];
+    const clamshellPivotPos = def.foldConfig?.mode === 'clamshell'
+      ? def.foldConfig.lidPivotCm ?? { x: 0, y: H * 0.54, z: D * 0.5 }
+      : null;
+    const clamshellPivot = clamshellPivotPos ? new THREE.Group() : null;
+    if (clamshellPivot && clamshellPivotPos) {
+      clamshellPivot.name = `lid_pivot_${prop.instanceId}`;
+      clamshellPivot.position.set(cmToRig(clamshellPivotPos.x), cmToRig(clamshellPivotPos.y), cmToRig(clamshellPivotPos.z));
+      contentRoot.add(clamshellPivot);
+      root.userData.lidPivot = clamshellPivot;
+      root.userData.lidAxis = def.foldConfig?.lidAxis ?? 'x';
+      root.userData.lidOpenAngleDeg = def.foldConfig?.lidOpenAngleDeg ?? 105;
+    }
+
     for (const part of def.parts) {
       const pw = cmToRig(part.sizeCm.x);
       const ph = cmToRig(part.sizeCm.y);
@@ -1037,15 +1229,62 @@ export function buildParametricPropGroup(prop: EvaluatedPropInstance): THREE.Gro
       else if (part.shape === 'torus') geo = new THREE.TorusGeometry(pw * 0.42, Math.max(0.01, ph * 0.2), 10, 20);
       else geo = new THREE.BoxGeometry(pw, ph, pd);
       const isGlass = part.partRole === 'glass' || (part.material?.opacity !== undefined && part.material.opacity < 0.95);
-      const mat = isGlass
-        ? makeGlassMat(part.colorHex ?? '#C6E2F5', part.material?.opacity ?? 0.3)
-        : makeOpaqueMat(
-            part.colorHex ?? primary,
-            part.material?.roughness ?? rBase,
-            part.material?.metalness ?? mBase,
-            part.material?.textureKind ?? 'none'
-          );
-      const mesh = addPart(root, geo, mat, part.positionCm.x, part.positionCm.y, part.positionCm.z, !isGlass, !isGlass);
+      const extraMat: Partial<THREE.MeshStandardMaterialParameters> | undefined = polyOffset
+        ? { polygonOffset: true, polygonOffsetFactor: polyOffset.factor, polygonOffsetUnits: polyOffset.units }
+        : undefined;
+      let mat: THREE.MeshStandardMaterial;
+      if (part.signage) {
+        const signTex = getSignageTexture(part.signage);
+        mat = makeOpaqueMat(
+          signTex ? '#FFFFFF' : part.colorHex ?? primary,
+          part.material?.roughness ?? 0.72,
+          part.material?.metalness ?? 0.02,
+          'none',
+          1,
+          1,
+          { ...(signTex ? { map: signTex } : {}), ...extraMat }
+        );
+      } else if (isGlass) {
+        mat = makeGlassMat(part.colorHex ?? '#C6E2F5', part.material?.opacity ?? 0.3);
+      } else {
+        mat = makeOpaqueMat(
+          part.colorHex ?? primary,
+          part.material?.roughness ?? rBase,
+          part.material?.metalness ?? mBase,
+          part.material?.textureKind ?? 'none',
+          1,
+          1,
+          {
+            ...(part.material?.emissiveHex ? { emissive: new THREE.Color(part.material.emissiveHex), emissiveIntensity: part.material.emissiveIntensity ?? 0.5 } : {}),
+            ...extraMat,
+          }
+        );
+      }
+
+      let targetParent: THREE.Object3D = contentRoot;
+      let localX = part.positionCm.x;
+      let localY = part.positionCm.y;
+      let localZ = part.positionCm.z;
+
+      if (part.foldRig) {
+        const pivot = new THREE.Group();
+        pivot.name = `fold_pivot_${part.name}`;
+        pivot.position.set(cmToRig(part.foldRig.pivotCm.x), cmToRig(part.foldRig.pivotCm.y), cmToRig(part.foldRig.pivotCm.z));
+        contentRoot.add(pivot);
+        foldParts.push({ pivot, rig: part.foldRig });
+        targetParent = pivot;
+        localX = part.positionCm.x - part.foldRig.pivotCm.x;
+        localY = part.positionCm.y - part.foldRig.pivotCm.y;
+        localZ = part.positionCm.z - part.foldRig.pivotCm.z;
+      } else if (clamshellPivot && clamshellPivotPos && part.partRole === 'lid') {
+        targetParent = clamshellPivot;
+        localX = part.positionCm.x - clamshellPivotPos.x;
+        localY = part.positionCm.y - clamshellPivotPos.y;
+        localZ = part.positionCm.z - clamshellPivotPos.z;
+      }
+
+      const mesh = addPart(targetParent, geo, mat, localX, localY, localZ, !isGlass, !isGlass);
+      mesh.name = part.name;
       if (part.rotationDeg) {
         mesh.rotation.set(
           THREE.MathUtils.degToRad(part.rotationDeg.x),
@@ -1053,10 +1292,20 @@ export function buildParametricPropGroup(prop: EvaluatedPropInstance): THREE.Gro
           THREE.MathUtils.degToRad(part.rotationDeg.z)
         );
       }
-      if (part.partRole === 'button') root.userData.alarmButton = mesh;
-      if (part.partRole === 'drawer') root.userData.drawer = mesh;
+      if (part.partRole === 'button') {
+        mesh.userData.restY = mesh.position.y;
+        root.userData.alarmButton = mesh;
+        root.userData.alarmButtonMat = mat;
+      }
+      if (part.partRole === 'drawer') {
+        mesh.userData.restZ = mesh.position.z;
+        root.userData.drawer = mesh;
+      }
       if (part.partRole === 'foliage') root.userData.foliagePivot = mesh;
+      if (part.partRole === 'lamp_glow') root.userData.lampGlowMat = mat;
     }
+
+    if (foldParts.length > 0) root.userData.foldParts = foldParts;
     return root;
   }
 
@@ -1605,7 +1854,7 @@ export function syncWorldSceneGraph(
       }
     }
 
-    const sig = `${prop.propId}|${prop.dimensionsCm.x.toFixed(1)},${prop.dimensionsCm.y.toFixed(1)},${prop.dimensionsCm.z.toFixed(1)}|${prop.colorHex}|${prop.isMissingAsset ? 'M' : 'O'}|${glbStatus}`;
+    const sig = `${prop.propId}|${prop.dimensionsCm.x.toFixed(1)},${prop.dimensionsCm.y.toFixed(1)},${prop.dimensionsCm.z.toFixed(1)}|${prop.colorHex}|${prop.isMissingAsset ? 'M' : 'O'}|${glbStatus}|p${prop.def?.parts?.length ?? 0}|f${prop.def?.foldConfig?.mode ?? ''}`;
     let entry = handle.propNodes.get(prop.instanceId);
 
     if (!entry || entry.signature !== sig) {
@@ -1638,12 +1887,13 @@ export function syncWorldSceneGraph(
       handle.propNodes.set(prop.instanceId, entry);
     }
 
-    // Apply live deterministic transforms & animated sub-parts
+    // Apply live deterministic transforms & animated sub-parts (with visual-only coplanar Y separation)
     const g = entry.group;
+    const visYOff = typeof g.userData.visualYOffsetCm === 'number' ? g.userData.visualYOffsetCm : 0;
     g.visible = prop.visible;
     g.position.set(
       cmToRig(prop.positionCm.x + prop.secondaryOffsetCm.x),
-      cmToRig(prop.positionCm.y + prop.secondaryOffsetCm.y),
+      cmToRig(prop.positionCm.y + prop.secondaryOffsetCm.y + visYOff),
       cmToRig(prop.positionCm.z + prop.secondaryOffsetCm.z)
     );
     g.rotation.set(
@@ -1651,6 +1901,46 @@ export function syncWorldSceneGraph(
       THREE.MathUtils.degToRad(prop.rotationDeg.y),
       THREE.MathUtils.degToRad(prop.rotationDeg.z)
     );
+
+    // Rigid articulated fold/unfold pivots & post-fold fantasy compression
+    const foldRatio = prop.state.foldRatio ?? 0;
+    const foldParts = g.userData.foldParts as Array<{ pivot: THREE.Group; rig: WorldPropPartFoldRig }> | undefined;
+    if (foldParts) {
+      for (const fp of foldParts) {
+        const localP = computeLocalFoldProgress(foldRatio, fp.rig);
+        const rad = THREE.MathUtils.degToRad(fp.rig.foldedAngleDeg * localP);
+        fp.pivot.rotation.set(
+          fp.rig.axis === 'x' ? rad : 0,
+          fp.rig.axis === 'y' ? rad : 0,
+          fp.rig.axis === 'z' ? rad : 0
+        );
+      }
+    }
+    const contentRoot = g.userData.contentRoot as THREE.Group | undefined;
+    if (contentRoot && prop.def?.foldConfig?.compactBoxCm) {
+      const compactRatio = prop.state.compactRatio ?? 0;
+      const refBase = compactRatio > 0.0001 ? evaluateFoldedReferenceSize(prop.def, prop.def.dimensionsCm) : prop.dimensionsCm;
+      const refScaled = { x: refBase.x * prop.scale.x, y: refBase.y * prop.scale.y, z: refBase.z * prop.scale.z };
+      const compactScale = computeCompactScale(
+        refScaled,
+        compactRatio,
+        prop.def.foldConfig.compactBoxCm
+      );
+      contentRoot.scale.set(compactScale.x, compactScale.y, compactScale.z);
+    }
+
+    // Clamshell lid pivot (e.g. suitcase opening 105° toward +Z)
+    if (g.userData.lidPivot) {
+      const lidPivot = g.userData.lidPivot as THREE.Object3D;
+      const lidOpenDeg = prop.state.openAngleDeg ?? (prop.state.openRatio ?? 0) * (g.userData.lidOpenAngleDeg ?? 105);
+      const lidRad = THREE.MathUtils.degToRad(lidOpenDeg);
+      const axis = g.userData.lidAxis ?? 'x';
+      lidPivot.rotation.set(
+        axis === 'x' ? lidRad : 0,
+        axis === 'y' ? lidRad : 0,
+        axis === 'z' ? lidRad : 0
+      );
+    }
 
     if (g.userData.doorHingePivot) {
       const openAngle = prop.state.openAngleDeg ?? (prop.state.openRatio ?? 0) * 90;
@@ -1666,7 +1956,7 @@ export function syncWorldSceneGraph(
       btn.position.y = (btn.userData.restY ?? 0) - cmToRig(pr * 0.95);
       const isOff = prop.state.ringing === false || prop.state.active === false;
       const btnMat = g.userData.alarmButtonMat as THREE.MeshStandardMaterial | undefined;
-      if (btnMat) {
+      if (btnMat && prop.category === 'alarm_clock') {
         btnMat.color.setHex(isOff ? 0x5c6470 : 0xd9483b);
       }
       const dialMat = g.userData.alarmDialMat as THREE.MeshStandardMaterial | undefined;

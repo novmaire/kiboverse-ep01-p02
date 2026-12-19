@@ -1,7 +1,7 @@
 {
   "episodeId": "ep_kiboverse_001_kota_dilipat",
-  "stage": "Paket 02 / 07 — Denah & properti inti (melanjutkan Paket 01)",
-  "generatedAt": "2026-12-19T00:54:44.627Z",
+  "stage": "Paket 03 / 07 — Properti lanjutan & rig lipat (melanjutkan Paket 01 & 02)",
+  "generatedAt": "2026-12-19T03:35:26.572Z",
   "summary": {
     "totalCast": 12,
     "validCount": 1,
@@ -13,12 +13,13 @@
     "permanentLibraryHashUnchanged": true,
     "otherEpisodeUnchanged": true,
     "worldLocationCount": 1,
-    "worldPropDefinitionCount": 14,
-    "worldPropInstanceCount": 30,
+    "worldPropDefinitionCount": 15,
+    "worldPropInstanceCount": 59,
     "worldValidationOk": true,
     "worldValidationErrors": 0,
     "worldValidationWarnings": 0,
-    "paket02PendingCustomFoldRigs": 14
+    "paket02PendingCustomFoldRigs": 0,
+    "paket03ArticulatedFoldRigsActive": 8
   },
   "items": [
     {
@@ -576,114 +577,168 @@
     {
       "propId": "custom_p_terrain",
       "name": "Lahan lembah kontinu",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_parametric_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Geometri solid PBR & pencegahan Z-fighting aktif di worldEngine + worldBuilder."
     },
     {
       "propId": "custom_p_deck",
       "name": "Platform kota lama",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_reusable_articulated_rig_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Rig panel rigid berengsel/clamshell & kompresi pasca-lipat aktif melalui foldRig/foldConfig data-driven di worldEngine + worldBuilder (tanpa hardcode episode)."
     },
     {
       "propId": "custom_p_home",
       "name": "Rumah lipat Banu",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_reusable_articulated_rig_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Rig panel rigid berengsel/clamshell & kompresi pasca-lipat aktif melalui foldRig/foldConfig data-driven di worldEngine + worldBuilder (tanpa hardcode episode)."
     },
     {
       "propId": "custom_p_store",
       "name": "Toko lipat Mira",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_reusable_articulated_rig_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Rig panel rigid berengsel/clamshell & kompresi pasca-lipat aktif melalui foldRig/foldConfig data-driven di worldEngine + worldBuilder (tanpa hardcode episode)."
     },
     {
       "propId": "custom_p_school",
       "name": "Sekolah lipat",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_reusable_articulated_rig_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Rig panel rigid berengsel/clamshell & kompresi pasca-lipat aktif melalui foldRig/foldConfig data-driven di worldEngine + worldBuilder (tanpa hardcode episode)."
     },
     {
       "propId": "custom_p_hotel",
       "name": "Hotel lipat tiga bintang",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_reusable_articulated_rig_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Rig panel rigid berengsel/clamshell & kompresi pasca-lipat aktif melalui foldRig/foldConfig data-driven di worldEngine + worldBuilder (tanpa hardcode episode)."
     },
     {
       "propId": "custom_p_hotel_new",
       "name": "Hotel dipulihkan di lahan baru",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_reusable_articulated_rig_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Rig panel rigid berengsel/clamshell & kompresi pasca-lipat aktif melalui foldRig/foldConfig data-driven di worldEngine + worldBuilder (tanpa hardcode episode)."
     },
     {
       "propId": "custom_p_switch",
       "name": "Tombol lipat hotel",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_parametric_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Geometri solid PBR & pencegahan Z-fighting aktif di worldEngine + worldBuilder."
     },
     {
       "propId": "custom_p_warning",
       "name": "Papan larangan",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_parametric_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Tekstur canvas prosedural warning_sign (ikon manusia-dalam-rumah dicoret + \"JANGAN LIPAT JIKA ADA ORANG\") terpasang."
     },
     {
       "propId": "custom_p_podium",
       "name": "Podium wali kota",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_parametric_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Geometri solid PBR & pencegahan Z-fighting aktif di worldEngine + worldBuilder."
     },
     {
       "propId": "custom_p_truck",
       "name": "Truk angkut kotak",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_parametric_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Geometri solid PBR & pencegahan Z-fighting aktif di worldEngine + worldBuilder."
     },
     {
       "propId": "custom_p_box_4",
       "name": "Kotak hotel",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_parametric_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Geometri solid PBR & pencegahan Z-fighting aktif di worldEngine + worldBuilder."
     },
     {
       "propId": "custom_p_case",
       "name": "Koper wali kota",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_reusable_articulated_rig_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Rig panel rigid berengsel/clamshell & kompresi pasca-lipat aktif melalui foldRig/foldConfig data-driven di worldEngine + worldBuilder (tanpa hardcode episode)."
     },
     {
       "propId": "custom_p_new_city",
       "name": "Platform kota cadangan",
-      "category": "custom_procedural_fold_rig_pending_paket_03",
-      "status": "requires_resolution_parametric_active",
+      "category": "resolved_reusable_articulated_rig_paket_03",
+      "status": "resolved_data_driven_parametric",
       "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
-      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+      "notes": "Rig panel rigid berengsel/clamshell & kompresi pasca-lipat aktif melalui foldRig/foldConfig data-driven di worldEngine + worldBuilder (tanpa hardcode episode)."
     }
-  ]
+  ],
+  "paket03WorldChecks": {
+    "validationReport": {
+      "ok": true,
+      "locationCount": 1,
+      "propDefinitionCount": 15,
+      "propInstanceCount": 59,
+      "propCueCount": 0,
+      "missingAssetCount": 0,
+      "invalidRefCount": 0,
+      "errorCount": 0,
+      "warningCount": 0,
+      "issues": []
+    },
+    "counts": {
+      "cast": 12,
+      "narrationCues": 12,
+      "scenes": 0,
+      "propDefinitions": 15,
+      "propInstances": 59,
+      "groundedCount": 59,
+      "glassParts": 34,
+      "opaqueParts": 166
+    },
+    "fixesVerified": {
+      "roadGapCm": 0,
+      "warningSignageTitle": "JANGAN LIPAT JIKA ADA ORANG",
+      "warningSignageIcon": "no_fold_occupied",
+      "hotelNewGapCm": 2304,
+      "daytimeLampsOff": 7
+    },
+    "prototype14sSummary": {
+      "fps": 30,
+      "framesTested": 421,
+      "maxPrematureCompression": 0,
+      "sawRoofBeforeWall": true,
+      "sawWallBeforeBack": true,
+      "sawOuterDeckBeforeInner": true,
+      "seekBackwardsAndReplayDeterministic": true,
+      "hotelOccupancyPreservedWhileHidden": true,
+      "caseOpenAngleDeg": 105,
+      "openHomeHeightCm": 620,
+      "midFoldHomeHeightCm": 148.5,
+      "restoredHomeHeightCm": 620,
+      "zeroHumanScaling": true
+    },
+    "pNewCityUnfoldedGapCheck": {
+      "topY": 0,
+      "minX": 4500,
+      "maxX": 18500,
+      "minZ": 2100,
+      "maxZ": 6300,
+      "gapVsHotelNewCm": 225
+    }
+  }
 }

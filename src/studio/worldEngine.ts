@@ -11,7 +11,11 @@ import {
   type WorldPropCategory,
   type WorldPropCue,
   type WorldPropDef,
+  type WorldPropFoldConfig,
   type WorldPropInstance,
+  type WorldPropPart,
+  type WorldPropPartFoldRig,
+  type WorldPropSignage,
   type WorldPropState,
   type WorldSecondaryMotionCue,
   type WorldWallSide,
@@ -537,6 +541,8 @@ const VALID_CUE_OPS = new Set([
   'press',
   'release',
   'slide',
+  'fold',
+  'unfold',
   'attach',
   'detach',
   'set_state',
@@ -701,6 +707,8 @@ function sanitizePropState(raw: unknown): WorldPropState | undefined {
   if (isFiniteNum(o.openAngleDeg)) out.openAngleDeg = clampNum(o.openAngleDeg, -180, 180);
   if (isFiniteNum(o.pressedRatio)) out.pressedRatio = clamp01Num(o.pressedRatio);
   if (isFiniteNum(o.slideRatio)) out.slideRatio = clamp01Num(o.slideRatio);
+  if (isFiniteNum(o.foldRatio)) out.foldRatio = clamp01Num(o.foldRatio);
+  if (isFiniteNum(o.compactRatio)) out.compactRatio = clamp01Num(o.compactRatio);
   if (typeof o.active === 'boolean') out.active = o.active;
   if (typeof o.ringing === 'boolean') out.ringing = o.ringing;
   if (typeof o.visible === 'boolean') out.visible = o.visible;
@@ -978,15 +986,72 @@ export function sanitizeEpisodeWorldState(raw: unknown): EpisodeWorldState {
             }
           : undefined,
         parts: Array.isArray(d.parts)
-          ? (d.parts as WorldPropDef['parts'])!.filter((p) => p && typeof p === 'object').map((p, pIdx) => ({
-              ...p,
-              name: typeof p.name === 'string' && p.name.trim() ? p.name.trim() : `part_${pIdx + 1}`,
-              positionCm: sanitizeVec3(p.positionCm, { x: 0, y: 0, z: 0 }),
-              sizeCm: sanitizePositiveVec3(p.sizeCm, { x: 10, y: 10, z: 10 }),
-              rotationDeg: p.rotationDeg ? sanitizeVec3(p.rotationDeg, { x: 0, y: 0, z: 0 }) : undefined,
-              colorHex: p.colorHex ? sanitizeHexColor(p.colorHex, '#C8C2B8') : undefined,
-            }))
+          ? (d.parts as WorldPropDef['parts'])!
+              .filter((p) => p && typeof p === 'object')
+              .map((p, pIdx) => {
+                const frRaw =
+                  p.foldRig && typeof p.foldRig === 'object'
+                    ? (p.foldRig as unknown as Record<string, unknown>)
+                    : undefined;
+                const foldRig: WorldPropPartFoldRig | undefined = frRaw
+                  ? {
+                      pivotCm: sanitizeVec3(frRaw.pivotCm, { x: 0, y: 0, z: 0 }),
+                      axis: frRaw.axis === 'x' || frRaw.axis === 'y' || frRaw.axis === 'z' ? frRaw.axis : 'x',
+                      foldedAngleDeg: isFiniteNum(frRaw.foldedAngleDeg) ? clampNum(frRaw.foldedAngleDeg, -360, 360) : 90,
+                      phaseStart: isFiniteNum(frRaw.phaseStart) ? clamp01Num(frRaw.phaseStart) : 0,
+                      phaseEnd: isFiniteNum(frRaw.phaseEnd) ? clamp01Num(frRaw.phaseEnd) : 0.72,
+                      group: typeof frRaw.group === 'string' ? frRaw.group.slice(0, 48) : undefined,
+                      staggerOrder: isFiniteNum(frRaw.staggerOrder) ? Math.max(0, Math.floor(frRaw.staggerOrder)) : undefined,
+                    }
+                  : undefined;
+                const sgRaw =
+                  p.signage && typeof p.signage === 'object'
+                    ? (p.signage as unknown as Record<string, unknown>)
+                    : undefined;
+                const signage: WorldPropSignage | undefined =
+                  sgRaw && typeof sgRaw.title === 'string' && sgRaw.title.trim()
+                    ? {
+                        title: sgRaw.title.trim().slice(0, 140),
+                        subtitle: typeof sgRaw.subtitle === 'string' ? sgRaw.subtitle.slice(0, 140) : undefined,
+                        icon: sgRaw.icon === 'no_fold_occupied' || sgRaw.icon === 'warning' ? sgRaw.icon : undefined,
+                        bgHex: sgRaw.bgHex ? sanitizeHexColor(sgRaw.bgHex, '#E0B547') : undefined,
+                        accentHex: sgRaw.accentHex ? sanitizeHexColor(sgRaw.accentHex, '#B8423D') : undefined,
+                        textHex: sgRaw.textHex ? sanitizeHexColor(sgRaw.textHex, '#1E1A14') : undefined,
+                      }
+                    : undefined;
+                return {
+                  ...p,
+                  name: typeof p.name === 'string' && p.name.trim() ? p.name.trim() : `part_${pIdx + 1}`,
+                  positionCm: sanitizeVec3(p.positionCm, { x: 0, y: 0, z: 0 }),
+                  sizeCm: sanitizePositiveVec3(p.sizeCm, { x: 10, y: 10, z: 10 }),
+                  rotationDeg: p.rotationDeg ? sanitizeVec3(p.rotationDeg, { x: 0, y: 0, z: 0 }) : undefined,
+                  colorHex: p.colorHex ? sanitizeHexColor(p.colorHex, '#C8C2B8') : undefined,
+                  ...(foldRig ? { foldRig } : {}),
+                  ...(signage ? { signage } : {}),
+                };
+              })
           : undefined,
+        foldConfig:
+          d.foldConfig && typeof d.foldConfig === 'object'
+            ? (() => {
+                const fc = d.foldConfig as Record<string, unknown>;
+                const mode: WorldPropFoldConfig['mode'] =
+                  fc.mode === 'panel_sequence' || fc.mode === 'deck_grid' || fc.mode === 'clamshell'
+                    ? fc.mode
+                    : 'panel_sequence';
+                return {
+                  mode,
+                  compactBoxCm: fc.compactBoxCm ? sanitizePositiveVec3(fc.compactBoxCm, { x: 40, y: 40, z: 40 }) : undefined,
+                  compressStartRatio: isFiniteNum(fc.compressStartRatio) ? clampNum(fc.compressStartRatio, 0.35, 0.99) : 0.72,
+                  swapToBoxAt: isFiniteNum(fc.swapToBoxAt) ? clamp01Num(fc.swapToBoxAt) : undefined,
+                  hideChildrenAt: isFiniteNum(fc.hideChildrenAt) ? clamp01Num(fc.hideChildrenAt) : undefined,
+                  lidOpenAngleDeg: isFiniteNum(fc.lidOpenAngleDeg) ? clampNum(fc.lidOpenAngleDeg, 1, 180) : undefined,
+                  lidPivotCm: fc.lidPivotCm ? sanitizeVec3(fc.lidPivotCm, { x: 0, y: 0, z: 0 }) : undefined,
+                  lidAxis: fc.lidAxis === 'x' || fc.lidAxis === 'y' || fc.lidAxis === 'z' ? fc.lidAxis : undefined,
+                };
+              })()
+            : undefined,
+        visualYOffsetCm: isFiniteNum(d.visualYOffsetCm) ? clampNum(d.visualYOffsetCm, -10, 10) : undefined,
         collider: colRaw
           ? {
               enabled: colRaw.enabled !== false && colRaw.shape !== 'none',
@@ -2015,6 +2080,141 @@ export interface EvaluatedWorldState {
   missingAssets: Array<{ instanceId: string; propId: string; name: string; reason: string }>;
 }
 
+// ---------- Reusable Rigid Panel Fold & Fantasy Compression Helpers ----------
+
+export const DEFAULT_FOLD_COMPRESS_START = 0.72;
+
+/**
+ * Computes fantasy compression ratio [0..1] from a prop's foldRatio [0..1].
+ * Guaranteed to remain strictly 0 until panels have finished folding at compressStartRatio.
+ */
+export function computeCompactRatio(foldRatio: number, compressStartRatio = DEFAULT_FOLD_COMPRESS_START): number {
+  const f = clamp01Num(foldRatio);
+  const start = clampNum(compressStartRatio, 0.35, 0.99);
+  if (f <= start) return 0;
+  return applyWorldEasing((f - start) / (1 - start), 'ease_in_out');
+}
+
+/** Computes a rigid panel's normalized local fold progress [0..1] within its phase window. */
+export function computeLocalFoldProgress(foldRatio: number, rig: WorldPropPartFoldRig): number {
+  const f = clamp01Num(foldRatio);
+  const start = clamp01Num(rig.phaseStart);
+  const end = Math.max(start + 0.001, clamp01Num(rig.phaseEnd));
+  if (f <= start) return 0;
+  if (f >= end) return 1;
+  return applyWorldEasing((f - start) / (end - start), 'ease_in_out');
+}
+
+function rotatePointAroundAxis(v: Vec3Cm, axis: 'x' | 'y' | 'z', rad: number): Vec3Cm {
+  const c = Math.cos(rad);
+  const s = Math.sin(rad);
+  if (axis === 'x') return { x: v.x, y: v.y * c - v.z * s, z: v.y * s + v.z * c };
+  if (axis === 'y') return { x: v.x * c + v.z * s, y: v.y, z: -v.x * s + v.z * c };
+  return { x: v.x * c - v.y * s, y: v.x * s + v.y * c, z: v.z };
+}
+
+/**
+ * Evaluates a single rigid articulated part's local position and hinge angle at foldRatio.
+ * Shared verbatim by headless Node tests and Three.js worldBuilder pivot playback.
+ */
+export function evaluateFoldPartTransform(
+  part: WorldPropPart,
+  foldRatio: number
+): { positionCm: Vec3Cm; axis: 'x' | 'y' | 'z'; angleDeg: number; angleRad: number; localProgress01: number } {
+  const rig = part.foldRig;
+  if (!rig) {
+    return { positionCm: { ...part.positionCm }, axis: 'x', angleDeg: 0, angleRad: 0, localProgress01: 0 };
+  }
+  const localProgress01 = computeLocalFoldProgress(foldRatio, rig);
+  const angleDeg = rig.foldedAngleDeg * localProgress01;
+  const angleRad = (angleDeg * Math.PI) / 180;
+  const rel: Vec3Cm = {
+    x: part.positionCm.x - rig.pivotCm.x,
+    y: part.positionCm.y - rig.pivotCm.y,
+    z: part.positionCm.z - rig.pivotCm.z,
+  };
+  const rotated = rotatePointAroundAxis(rel, rig.axis, angleRad);
+  return {
+    positionCm: {
+      x: rig.pivotCm.x + rotated.x,
+      y: rig.pivotCm.y + rotated.y,
+      z: rig.pivotCm.z + rotated.z,
+    },
+    axis: rig.axis,
+    angleDeg,
+    angleRad,
+    localProgress01,
+  };
+}
+
+/** Measures a prop's bounding box dimensions right after panels finish folding (at compressStartRatio). */
+export function evaluateFoldedReferenceSize(def: WorldPropDef | null | undefined, baseDimsCm: Vec3Cm): Vec3Cm {
+  if (!def?.foldConfig || !def.parts || !def.parts.some((p) => p.foldRig)) {
+    return baseDimsCm;
+  }
+  const refFold = clampNum(def.foldConfig.compressStartRatio ?? DEFAULT_FOLD_COMPRESS_START, 0.35, 0.99);
+  let bMinX = Infinity;
+  let bMaxX = -Infinity;
+  let bMinY = Infinity;
+  let bMaxY = -Infinity;
+  let bMinZ = Infinity;
+  let bMaxZ = -Infinity;
+  for (const part of def.parts) {
+    if (part.partRole === 'glass') continue;
+    const pt = evaluateFoldPartTransform(part, refFold);
+    const hx = part.sizeCm.x * 0.5;
+    const hy = part.sizeCm.y * 0.5;
+    const hz = part.sizeCm.z * 0.5;
+    const c = Math.abs(Math.cos(pt.angleRad));
+    const s = Math.abs(Math.sin(pt.angleRad));
+    let rx = hx;
+    let ry = hy;
+    let rz = hz;
+    if (part.foldRig) {
+      if (pt.axis === 'x') {
+        ry = hy * c + hz * s;
+        rz = hy * s + hz * c;
+      } else if (pt.axis === 'y') {
+        rx = hx * c + hz * s;
+        rz = hx * s + hz * c;
+      } else {
+        rx = hx * c + hy * s;
+        ry = hx * s + hy * c;
+      }
+    }
+    bMinX = Math.min(bMinX, pt.positionCm.x - rx);
+    bMaxX = Math.max(bMaxX, pt.positionCm.x + rx);
+    bMinY = Math.min(bMinY, pt.positionCm.y - ry);
+    bMaxY = Math.max(bMaxY, pt.positionCm.y + ry);
+    bMinZ = Math.min(bMinZ, pt.positionCm.z - rz);
+    bMaxZ = Math.max(bMaxZ, pt.positionCm.z + rz);
+  }
+  if (!Number.isFinite(bMinX)) return baseDimsCm;
+  return {
+    x: Math.max(1, bMaxX - bMinX),
+    y: Math.max(1, bMaxY - bMinY),
+    z: Math.max(1, bMaxZ - bMinZ),
+  };
+}
+
+/** Computes post-fold compact scale multiplier for a prop (strictly 1,1,1 when compactRatio === 0). */
+export function computeCompactScale(
+  dimsCm: Vec3Cm,
+  compactRatio: number,
+  compactBoxCm?: Vec3Cm
+): Vec3Cm {
+  const cr = clamp01Num(compactRatio);
+  if (cr <= 0.0001 || !compactBoxCm) return { x: 1, y: 1, z: 1 };
+  const tx = Math.max(0.001, compactBoxCm.x / Math.max(1, dimsCm.x));
+  const ty = Math.max(0.001, compactBoxCm.y / Math.max(1, dimsCm.y));
+  const tz = Math.max(0.001, compactBoxCm.z / Math.max(1, dimsCm.z));
+  return {
+    x: lerpNum(1, tx, cr),
+    y: lerpNum(1, ty, cr),
+    z: lerpNum(1, tz, cr),
+  };
+}
+
 function resolvePropCueAbsTimes(
   cue: WorldPropCue,
   shotSpanById: Map<string, ShotTimeSpanRef>
@@ -2256,6 +2456,8 @@ export function evaluateWorldState(
         (inst.initialState?.openRatio ? inst.initialState.openRatio * 90 : 0),
       pressedRatio: inst.initialState?.pressedRatio ?? 0,
       slideRatio: inst.initialState?.slideRatio ?? 0,
+      foldRatio: inst.initialState?.foldRatio,
+      compactRatio: inst.initialState?.compactRatio,
       active: inst.initialState?.active,
       ringing: inst.initialState?.ringing,
       visible: inst.initialState?.visible ?? inst.visible ?? true,
@@ -2357,7 +2559,7 @@ export function evaluateWorldState(
         case 'open': {
           const fromR = cue.from ?? state.openRatio ?? 0;
           const toR = cue.to ?? 1;
-          const targetAngle = cue.openAngleDeg ?? 90;
+          const targetAngle = cue.openAngleDeg ?? def?.foldConfig?.lidOpenAngleDeg ?? 90;
           const ratio = lerpNum(fromR, toR, u);
           state.openRatio = clamp01Num(ratio);
           state.openAngleDeg = ratio * targetAngle;
@@ -2366,10 +2568,26 @@ export function evaluateWorldState(
         case 'close': {
           const fromR = cue.from ?? state.openRatio ?? 1;
           const toR = cue.to ?? 0;
-          const targetAngle = cue.openAngleDeg ?? (state.openAngleDeg || 90);
+          const targetAngle = cue.openAngleDeg ?? def?.foldConfig?.lidOpenAngleDeg ?? (state.openAngleDeg || 90);
           const ratio = lerpNum(fromR, toR, u);
           state.openRatio = clamp01Num(ratio);
           state.openAngleDeg = ratio * targetAngle;
+          break;
+        }
+        case 'fold': {
+          const fromF = cue.from ?? state.foldRatio ?? 0;
+          const toF = cue.to ?? 1;
+          const ratio = clamp01Num(lerpNum(fromF, toF, u));
+          state.foldRatio = ratio;
+          state.compactRatio = computeCompactRatio(ratio, def?.foldConfig?.compressStartRatio);
+          break;
+        }
+        case 'unfold': {
+          const fromF = cue.from ?? state.foldRatio ?? 1;
+          const toF = cue.to ?? 0;
+          const ratio = clamp01Num(lerpNum(fromF, toF, u));
+          state.foldRatio = ratio;
+          state.compactRatio = computeCompactRatio(ratio, def?.foldConfig?.compressStartRatio);
           break;
         }
         case 'press': {
@@ -2503,7 +2721,16 @@ export function evaluateWorldState(
       }
     }
 
-    // Apply parent hierarchy transform (when not carried by an actor)
+    // Synchronize derived compactRatio even when foldRatio comes from initialState or set_state
+    if (isFiniteNum(state.foldRatio)) {
+      state.foldRatio = clamp01Num(state.foldRatio);
+      state.compactRatio = computeCompactRatio(state.foldRatio, def?.foldConfig?.compressStartRatio);
+    } else if (def?.foldConfig) {
+      state.foldRatio = 0;
+      state.compactRatio = 0;
+    }
+
+    // Apply parent hierarchy transform & visibility propagation (when not carried by an actor)
     let worldPos: Vec3Cm = { ...localPos };
     let worldRot: Vec3Cm = { ...localRot };
     if (inst.parentId && !state.ownerActorId && propsById[inst.parentId]) {
@@ -2520,6 +2747,11 @@ export function evaluateWorldState(
         y: parent.rotationDeg.y + localRot.y,
         z: parent.rotationDeg.z + localRot.z,
       };
+      const parentHideAt = parent.def?.foldConfig?.hideChildrenAt;
+      const parentFold = parent.state.foldRatio ?? 0;
+      if (!parent.visible || (isFiniteNum(parentHideAt) && parentFold >= parentHideAt)) {
+        visible = false;
+      }
     }
 
     // Deterministic secondary motion (ONLY when an explicit cue targets this instance or location+kind)
@@ -2615,35 +2847,122 @@ export function evaluateWorldState(
         colliders.push(collider);
       }
     } else {
-      const cSize: Vec3Cm = colDef?.sizeCm
+      const foldRatio = state.foldRatio ?? 0;
+      const compactRatio = state.compactRatio ?? 0;
+      const refDimsBase = compactRatio > 0.0001 ? evaluateFoldedReferenceSize(def, dims) : dims;
+      const refDimsScaled: Vec3Cm = { x: refDimsBase.x * scale.x, y: refDimsBase.y * scale.y, z: refDimsBase.z * scale.z };
+      const compactScale = computeCompactScale(refDimsScaled, compactRatio, def?.foldConfig?.compactBoxCm);
+      const hasActiveFold = Boolean(def?.foldConfig && def.parts?.some((p) => p.foldRig) && (foldRatio > 0.001 || compactRatio > 0.001));
+
+      let localMinX = -scaledDims.x * 0.5;
+      let localMaxX = scaledDims.x * 0.5;
+      let localMinY = pivot === 'center' ? -scaledDims.y * 0.5 : 0;
+      let localMaxY = pivot === 'center' ? scaledDims.y * 0.5 : scaledDims.y;
+      let localMinZ = -scaledDims.z * 0.5;
+      let localMaxZ = scaledDims.z * 0.5;
+
+      if (hasActiveFold && def?.parts) {
+        let found = false;
+        let bMinX = Infinity;
+        let bMaxX = -Infinity;
+        let bMinY = Infinity;
+        let bMaxY = -Infinity;
+        let bMinZ = Infinity;
+        let bMaxZ = -Infinity;
+        for (const part of def.parts) {
+          if (part.partRole === 'glass') continue;
+          const pt = evaluateFoldPartTransform(part, foldRatio);
+          const halfX = part.sizeCm.x * 0.5 * scale.x;
+          const halfY = part.sizeCm.y * 0.5 * scale.y;
+          const halfZ = part.sizeCm.z * 0.5 * scale.z;
+          const c = Math.abs(Math.cos(pt.angleRad));
+          const s = Math.abs(Math.sin(pt.angleRad));
+          let rx = halfX;
+          let ry = halfY;
+          let rz = halfZ;
+          if (part.foldRig) {
+            if (pt.axis === 'x') {
+              ry = halfY * c + halfZ * s;
+              rz = halfY * s + halfZ * c;
+            } else if (pt.axis === 'y') {
+              rx = halfX * c + halfZ * s;
+              rz = halfX * s + halfZ * c;
+            } else {
+              rx = halfX * c + halfY * s;
+              ry = halfX * s + halfY * c;
+            }
+          }
+          const cx = pt.positionCm.x * scale.x * compactScale.x;
+          const cy = pt.positionCm.y * scale.y * compactScale.y;
+          const cz = pt.positionCm.z * scale.z * compactScale.z;
+          const exPart = rx * compactScale.x;
+          const eyPart = ry * compactScale.y;
+          const ezPart = rz * compactScale.z;
+          bMinX = Math.min(bMinX, cx - exPart);
+          bMaxX = Math.max(bMaxX, cx + exPart);
+          bMinY = Math.min(bMinY, cy - eyPart);
+          bMaxY = Math.max(bMaxY, cy + eyPart);
+          bMinZ = Math.min(bMinZ, cz - ezPart);
+          bMaxZ = Math.max(bMaxZ, cz + ezPart);
+          found = true;
+        }
+        if (found) {
+          localMinX = bMinX;
+          localMaxX = bMaxX;
+          localMinY = bMinY;
+          localMaxY = bMaxY;
+          localMinZ = bMinZ;
+          localMaxZ = bMaxZ;
+        }
+      } else if (compactRatio > 0.001) {
+        localMinX *= compactScale.x;
+        localMaxX *= compactScale.x;
+        localMinY *= compactScale.y;
+        localMaxY *= compactScale.y;
+        localMinZ *= compactScale.z;
+        localMaxZ *= compactScale.z;
+      }
+
+      const cSizeBase: Vec3Cm = colDef?.sizeCm
         ? { x: colDef.sizeCm.x * scale.x, y: colDef.sizeCm.y * scale.y, z: colDef.sizeCm.z * scale.z }
         : scaledDims;
-      const cOff = colDef?.offsetCm ?? { x: 0, y: 0, z: 0 };
-      const pivotYOffset = pivot === 'center' ? 0 : cSize.y * 0.5;
-      const rotOff = rotateXZ(cOff.x * scale.x, cOff.z * scale.z, baseYawRad);
+      const cSize: Vec3Cm = hasActiveFold || compactRatio > 0.001
+        ? {
+            x: Math.max(1, localMaxX - localMinX),
+            y: Math.max(1, localMaxY - localMinY),
+            z: Math.max(1, localMaxZ - localMinZ),
+          }
+        : cSizeBase;
+      const localCenterX = hasActiveFold || compactRatio > 0.001 ? (localMinX + localMaxX) * 0.5 : (colDef?.offsetCm?.x ?? 0) * scale.x;
+      const localCenterY = hasActiveFold || compactRatio > 0.001
+        ? (localMinY + localMaxY) * 0.5
+        : (pivot === 'center' ? 0 : cSize.y * 0.5) + (colDef?.offsetCm?.y ?? 0) * scale.y;
+      const localCenterZ = hasActiveFold || compactRatio > 0.001 ? (localMinZ + localMaxZ) * 0.5 : (colDef?.offsetCm?.z ?? 0) * scale.z;
+      const rotOff = rotateXZ(localCenterX, localCenterZ, baseYawRad);
       const centerCm: Vec3Cm = {
         x: worldPos.x + rotOff.x + secondaryOffsetCm.x,
-        y: worldPos.y + pivotYOffset + cOff.y * scale.y + secondaryOffsetCm.y,
+        y: worldPos.y + localCenterY + secondaryOffsetCm.y,
         z: worldPos.z + rotOff.z + secondaryOffsetCm.z,
       };
       const hx = cSize.x * 0.5;
       const hy = cSize.y * 0.5;
       const hz = cSize.z * 0.5;
-      const fullHx = scaledDims.x * 0.5;
-      const fullHy = scaledDims.y * 0.5;
-      const fullHz = scaledDims.z * 0.5;
+      const fullHx = (localMaxX - localMinX) * 0.5;
+      const fullHy = (localMaxY - localMinY) * 0.5;
+      const fullHz = (localMaxZ - localMinZ) * 0.5;
       const ex = Math.abs(fullHx * Math.cos(baseYawRad)) + Math.abs(fullHz * Math.sin(baseYawRad));
       const ez = Math.abs(fullHx * Math.sin(baseYawRad)) + Math.abs(fullHz * Math.cos(baseYawRad));
-      const geomCenterY = worldPos.y + (pivot === 'center' ? 0 : fullHy) + secondaryOffsetCm.y;
+      const geomRotOff = rotateXZ((localMinX + localMaxX) * 0.5, (localMinZ + localMaxZ) * 0.5, baseYawRad);
+      const geomCenterY = worldPos.y + (localMinY + localMaxY) * 0.5 + secondaryOffsetCm.y;
       worldMinCm = {
-        x: worldPos.x + secondaryOffsetCm.x - ex,
+        x: worldPos.x + geomRotOff.x + secondaryOffsetCm.x - ex,
         y: geomCenterY - fullHy,
-        z: worldPos.z + secondaryOffsetCm.z - ez,
+        z: worldPos.z + geomRotOff.z + secondaryOffsetCm.z - ez,
       };
       worldMaxCm = {
-        x: worldPos.x + secondaryOffsetCm.x + ex,
+        x: worldPos.x + geomRotOff.x + secondaryOffsetCm.x + ex,
         y: geomCenterY + fullHy,
-        z: worldPos.z + secondaryOffsetCm.z + ez,
+        z: worldPos.z + geomRotOff.z + secondaryOffsetCm.z + ez,
       };
       if (visible && colEnabled && !isCarried && !colDef?.isTrigger) {
         collider = {

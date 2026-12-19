@@ -1,0 +1,976 @@
+{
+  "schema": "kiboverse-episode-stage-fragment-v1",
+  "stage": 3,
+  "totalStages": 7,
+  "episodeId": "ep_kiboverse_001_kota_dilipat",
+  "requiresStages": [
+    1,
+    2
+  ],
+  "mode": "stage_merge_not_direct_import",
+  "scope": "Tambahkan registry properti 31–59 dan kemampuan reusable fold/unfold panel rigid, collider, parent-child, kompresi fantasi dan state deterministik. Jangan menulis episode hardcode ke renderer.",
+  "test": "Uji prototipe 10–15 detik: rumah, tombol, box dan fold/unfold. Verifikasi seek/replay, pivot, collider, tidak ada scaling manusia. Jika effect belum didukung, berhenti dan catat blocker spesifik.",
+  "operations": [
+    {
+      "op": "append",
+      "path": "/world/propInstances",
+      "value": [
+        {
+          "instanceId": "p_new_module_07",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Modul kota baru 07",
+          "positionCm": {
+            "x": 13000,
+            "y": 0,
+            "z": 5100
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "visible": false,
+            "parent": "p_new_city"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 760,
+              "y": 620,
+              "z": 640
+            },
+            "material": "Plaster #E5D6C2; atap #65747C; kaca #A3C2CB",
+            "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "NEW"
+          }
+        },
+        {
+          "instanceId": "p_new_module_08",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Modul kota baru 08",
+          "positionCm": {
+            "x": 15000,
+            "y": 0,
+            "z": 5100
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "visible": false,
+            "parent": "p_new_city"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 760,
+              "y": 620,
+              "z": 640
+            },
+            "material": "Plaster #C9D1D6; atap #65747C; kaca #A3C2CB",
+            "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "NEW"
+          }
+        },
+        {
+          "instanceId": "p_new_module_09",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Modul kota baru 09",
+          "positionCm": {
+            "x": 7500,
+            "y": 0,
+            "z": 5100
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "visible": false,
+            "parent": "p_new_city"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 650,
+              "y": 330,
+              "z": 520
+            },
+            "material": "Plaster #D6BB97; atap #65747C; kaca #A3C2CB",
+            "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "NEW"
+          }
+        },
+        {
+          "instanceId": "p_new_module_10",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Modul kota baru 10",
+          "positionCm": {
+            "x": 9500,
+            "y": 0,
+            "z": 5100
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "visible": false,
+            "parent": "p_new_city"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 650,
+              "y": 330,
+              "z": 520
+            },
+            "material": "Plaster #BECABB; atap #65747C; kaca #A3C2CB",
+            "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "NEW"
+          }
+        },
+        {
+          "instanceId": "p_new_module_11",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Modul kota baru 11",
+          "positionCm": {
+            "x": 11500,
+            "y": 0,
+            "z": 5100
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "visible": false,
+            "parent": "p_new_city"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 650,
+              "y": 330,
+              "z": 520
+            },
+            "material": "Plaster #CDB9A7; atap #65747C; kaca #A3C2CB",
+            "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "NEW"
+          }
+        },
+        {
+          "instanceId": "p_new_module_12",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Modul kota baru 12",
+          "positionCm": {
+            "x": 16500,
+            "y": 0,
+            "z": 5700
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "visible": false,
+            "parent": "p_new_city"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 1000,
+              "y": 520,
+              "z": 800
+            },
+            "material": "Plaster #D6CBB6; atap #65747C; kaca #A3C2CB",
+            "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "NEW"
+          }
+        },
+        {
+          "instanceId": "p_new_module_13",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Modul kota baru 13",
+          "positionCm": {
+            "x": 17700,
+            "y": 0,
+            "z": 2700
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "visible": false,
+            "parent": "p_new_city"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 1450,
+              "y": 720,
+              "z": 900
+            },
+            "material": "Plaster #D0D6C4; atap #65747C; kaca #A3C2CB",
+            "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "NEW"
+          }
+        },
+        {
+          "instanceId": "p_old_module_01",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Bangunan latar lama 01",
+          "positionCm": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "parent": "p_deck"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 740,
+              "y": 600,
+              "z": 600
+            },
+            "material": "#D4BEA8 plaster; atap #59646B",
+            "shape": "Rumah 2 lantai, pintu 100x210, jendela 120x100; parent platform, dilipat dengan kota.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "OLD"
+          }
+        },
+        {
+          "instanceId": "p_old_module_02",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Bangunan latar lama 02",
+          "positionCm": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "parent": "p_deck"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 740,
+              "y": 600,
+              "z": 600
+            },
+            "material": "#CDD6CF plaster; atap #59646B",
+            "shape": "Rumah 2 lantai, pintu 100x210, jendela 120x100; parent platform, dilipat dengan kota.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "OLD"
+          }
+        },
+        {
+          "instanceId": "p_old_module_03",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Bangunan latar lama 03",
+          "positionCm": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "parent": "p_deck"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 740,
+              "y": 600,
+              "z": 600
+            },
+            "material": "#E5D6C2 plaster; atap #59646B",
+            "shape": "Rumah 2 lantai, pintu 100x210, jendela 120x100; parent platform, dilipat dengan kota.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "OLD"
+          }
+        },
+        {
+          "instanceId": "p_old_module_04",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Bangunan latar lama 04",
+          "positionCm": {
+            "x": -10000,
+            "y": 0,
+            "z": -3100
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "parent": "p_deck"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 740,
+              "y": 600,
+              "z": 600
+            },
+            "material": "#D4BEA8 plaster; atap #59646B",
+            "shape": "Rumah 2 lantai, pintu 100x210, jendela 120x100; parent platform, dilipat dengan kota.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "OLD"
+          }
+        },
+        {
+          "instanceId": "p_old_module_05",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Bangunan latar lama 05",
+          "positionCm": {
+            "x": -8500,
+            "y": 0,
+            "z": -3100
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "parent": "p_deck"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 740,
+              "y": 600,
+              "z": 600
+            },
+            "material": "#CDD6CF plaster; atap #59646B",
+            "shape": "Rumah 2 lantai, pintu 100x210, jendela 120x100; parent platform, dilipat dengan kota.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "OLD"
+          }
+        },
+        {
+          "instanceId": "p_old_module_06",
+          "propId": "prop_building_block",
+          "locationId": "loc_valley",
+          "name": "Bangunan latar lama 06",
+          "positionCm": {
+            "x": -6000,
+            "y": 0,
+            "z": -3000
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "parent": "p_deck"
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 740,
+              "y": 600,
+              "z": 600
+            },
+            "material": "#E5D6C2 plaster; atap #59646B",
+            "shape": "Rumah 2 lantai, pintu 100x210, jendela 120x100; parent platform, dilipat dengan kota.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "OLD"
+          }
+        },
+        {
+          "instanceId": "p_lamp_01",
+          "propId": "prop_street_lamp",
+          "locationId": "loc_valley",
+          "name": "Lampu jalan 01",
+          "positionCm": {
+            "x": -16300,
+            "y": 0,
+            "z": 540
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "on": false
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 35,
+              "y": 310,
+              "z": 35
+            },
+            "material": "Logam #60676D, kaca #DFE4D9",
+            "shape": "Tiang 12 cm diameter, lengan 50 cm, lamp 22x12x15; mati siang.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "OLD"
+          }
+        },
+        {
+          "instanceId": "p_lamp_02",
+          "propId": "prop_street_lamp",
+          "locationId": "loc_valley",
+          "name": "Lampu jalan 02",
+          "positionCm": {
+            "x": -13400,
+            "y": 0,
+            "z": 540
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "on": false
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 35,
+              "y": 310,
+              "z": 35
+            },
+            "material": "Logam #60676D, kaca #DFE4D9",
+            "shape": "Tiang 12 cm diameter, lengan 50 cm, lamp 22x12x15; mati siang.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "OLD"
+          }
+        },
+        {
+          "instanceId": "p_lamp_03",
+          "propId": "prop_street_lamp",
+          "locationId": "loc_valley",
+          "name": "Lampu jalan 03",
+          "positionCm": {
+            "x": -10500,
+            "y": 0,
+            "z": 540
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "on": false
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 35,
+              "y": 310,
+              "z": 35
+            },
+            "material": "Logam #60676D, kaca #DFE4D9",
+            "shape": "Tiang 12 cm diameter, lengan 50 cm, lamp 22x12x15; mati siang.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "OLD"
+          }
+        },
+        {
+          "instanceId": "p_lamp_04",
+          "propId": "prop_street_lamp",
+          "locationId": "loc_valley",
+          "name": "Lampu jalan 04",
+          "positionCm": {
+            "x": -7600,
+            "y": 0,
+            "z": 540
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "on": false
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 35,
+              "y": 310,
+              "z": 35
+            },
+            "material": "Logam #60676D, kaca #DFE4D9",
+            "shape": "Tiang 12 cm diameter, lengan 50 cm, lamp 22x12x15; mati siang.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "OLD"
+          }
+        },
+        {
+          "instanceId": "p_lamp_05",
+          "propId": "prop_street_lamp",
+          "locationId": "loc_valley",
+          "name": "Lampu jalan 05",
+          "positionCm": {
+            "x": 7000,
+            "y": 0,
+            "z": 540
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "on": false
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 35,
+              "y": 310,
+              "z": 35
+            },
+            "material": "Logam #60676D, kaca #DFE4D9",
+            "shape": "Tiang 12 cm diameter, lengan 50 cm, lamp 22x12x15; mati siang.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "NEW"
+          }
+        },
+        {
+          "instanceId": "p_lamp_06",
+          "propId": "prop_street_lamp",
+          "locationId": "loc_valley",
+          "name": "Lampu jalan 06",
+          "positionCm": {
+            "x": 11500,
+            "y": 0,
+            "z": 540
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "on": false
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 35,
+              "y": 310,
+              "z": 35
+            },
+            "material": "Logam #60676D, kaca #DFE4D9",
+            "shape": "Tiang 12 cm diameter, lengan 50 cm, lamp 22x12x15; mati siang.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "NEW"
+          }
+        },
+        {
+          "instanceId": "p_lamp_07",
+          "propId": "prop_street_lamp",
+          "locationId": "loc_valley",
+          "name": "Lampu jalan 07",
+          "positionCm": {
+            "x": 16000,
+            "y": 0,
+            "z": 540
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "on": false
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 35,
+              "y": 310,
+              "z": 35
+            },
+            "material": "Logam #60676D, kaca #DFE4D9",
+            "shape": "Tiang 12 cm diameter, lengan 50 cm, lamp 22x12x15; mati siang.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "NEW"
+          }
+        },
+        {
+          "instanceId": "p_tree_01",
+          "propId": "prop_tree_stylized",
+          "locationId": "loc_valley",
+          "name": "Pohon tepi lembah 01",
+          "positionCm": {
+            "x": -19100,
+            "y": 0,
+            "z": 4700
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {},
+          "productionDetail": {
+            "sizeCm": {
+              "x": 330,
+              "y": 520,
+              "z": 330
+            },
+            "material": "Batang #765D45; kanopi #688A64 dan #819C69",
+            "shape": "Silinder batang diameter 36cm tinggi 290; kanopi 3 kelompok bulat blocky 160-220 cm.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "ALL"
+          }
+        },
+        {
+          "instanceId": "p_tree_02",
+          "propId": "prop_tree_stylized",
+          "locationId": "loc_valley",
+          "name": "Pohon tepi lembah 02",
+          "positionCm": {
+            "x": -17300,
+            "y": 0,
+            "z": 6500
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {},
+          "productionDetail": {
+            "sizeCm": {
+              "x": 330,
+              "y": 520,
+              "z": 330
+            },
+            "material": "Batang #765D45; kanopi #688A64 dan #819C69",
+            "shape": "Silinder batang diameter 36cm tinggi 290; kanopi 3 kelompok bulat blocky 160-220 cm.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "ALL"
+          }
+        },
+        {
+          "instanceId": "p_tree_03",
+          "propId": "prop_tree_stylized",
+          "locationId": "loc_valley",
+          "name": "Pohon tepi lembah 03",
+          "positionCm": {
+            "x": -9500,
+            "y": 0,
+            "z": 6900
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {},
+          "productionDetail": {
+            "sizeCm": {
+              "x": 330,
+              "y": 520,
+              "z": 330
+            },
+            "material": "Batang #765D45; kanopi #688A64 dan #819C69",
+            "shape": "Silinder batang diameter 36cm tinggi 290; kanopi 3 kelompok bulat blocky 160-220 cm.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "ALL"
+          }
+        },
+        {
+          "instanceId": "p_tree_04",
+          "propId": "prop_tree_stylized",
+          "locationId": "loc_valley",
+          "name": "Pohon tepi lembah 04",
+          "positionCm": {
+            "x": -4200,
+            "y": 0,
+            "z": 6400
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {},
+          "productionDetail": {
+            "sizeCm": {
+              "x": 330,
+              "y": 520,
+              "z": 330
+            },
+            "material": "Batang #765D45; kanopi #688A64 dan #819C69",
+            "shape": "Silinder batang diameter 36cm tinggi 290; kanopi 3 kelompok bulat blocky 160-220 cm.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "ALL"
+          }
+        },
+        {
+          "instanceId": "p_tree_05",
+          "propId": "prop_tree_stylized",
+          "locationId": "loc_valley",
+          "name": "Pohon tepi lembah 05",
+          "positionCm": {
+            "x": 3500,
+            "y": 0,
+            "z": 5200
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {},
+          "productionDetail": {
+            "sizeCm": {
+              "x": 330,
+              "y": 520,
+              "z": 330
+            },
+            "material": "Batang #765D45; kanopi #688A64 dan #819C69",
+            "shape": "Silinder batang diameter 36cm tinggi 290; kanopi 3 kelompok bulat blocky 160-220 cm.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "ALL"
+          }
+        },
+        {
+          "instanceId": "p_tree_06",
+          "propId": "prop_tree_stylized",
+          "locationId": "loc_valley",
+          "name": "Pohon tepi lembah 06",
+          "positionCm": {
+            "x": 6800,
+            "y": 0,
+            "z": 6500
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {},
+          "productionDetail": {
+            "sizeCm": {
+              "x": 330,
+              "y": 520,
+              "z": 330
+            },
+            "material": "Batang #765D45; kanopi #688A64 dan #819C69",
+            "shape": "Silinder batang diameter 36cm tinggi 290; kanopi 3 kelompok bulat blocky 160-220 cm.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "ALL"
+          }
+        },
+        {
+          "instanceId": "p_tree_07",
+          "propId": "prop_tree_stylized",
+          "locationId": "loc_valley",
+          "name": "Pohon tepi lembah 07",
+          "positionCm": {
+            "x": 13000,
+            "y": 0,
+            "z": 6900
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {},
+          "productionDetail": {
+            "sizeCm": {
+              "x": 330,
+              "y": 520,
+              "z": 330
+            },
+            "material": "Batang #765D45; kanopi #688A64 dan #819C69",
+            "shape": "Silinder batang diameter 36cm tinggi 290; kanopi 3 kelompok bulat blocky 160-220 cm.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "ALL"
+          }
+        },
+        {
+          "instanceId": "p_tree_08",
+          "propId": "prop_tree_stylized",
+          "locationId": "loc_valley",
+          "name": "Pohon tepi lembah 08",
+          "positionCm": {
+            "x": 18400,
+            "y": 0,
+            "z": 6400
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {},
+          "productionDetail": {
+            "sizeCm": {
+              "x": 330,
+              "y": 520,
+              "z": 330
+            },
+            "material": "Batang #765D45; kanopi #688A64 dan #819C69",
+            "shape": "Silinder batang diameter 36cm tinggi 290; kanopi 3 kelompok bulat blocky 160-220 cm.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {},
+            "parts": [],
+            "zone": "ALL"
+          }
+        },
+        {
+          "instanceId": "p_suitcase_guest",
+          "propId": "custom_p_suitcase_guest",
+          "locationId": "loc_valley",
+          "name": "Koper tamu Rafi",
+          "positionCm": {
+            "x": 8520,
+            "y": 0,
+            "z": 850
+          },
+          "rotationDeg": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "initialState": {
+            "visible": false
+          },
+          "productionDetail": {
+            "sizeCm": {
+              "x": 46,
+              "y": 60,
+              "z": 26
+            },
+            "material": "Hard shell abu #6C7780; roda #303438",
+            "shape": "Koper tegak, dua roda radius 4, handle 88cm ketika ditarik.",
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+            "anchors": {
+              "handle": {
+                "x": 0,
+                "y": 88,
+                "z": 0
+              }
+            },
+            "parts": [],
+            "zone": "NEW"
+          }
+        }
+      ]
+    },
+    {
+      "op": "append",
+      "path": "/world/propDefinitions",
+      "value": [
+        {
+          "propId": "custom_p_suitcase_guest",
+          "name": "Koper tamu Rafi",
+          "shape": "parametric",
+          "sizeCm": {
+            "x": 46,
+            "y": 60,
+            "z": 26
+          },
+          "productionGeometry": {
+            "description": "Koper tegak, dua roda radius 4, handle 88cm ketika ditarik.",
+            "material": "Hard shell abu #6C7780; roda #303438",
+            "parts": [],
+            "anchors": {
+              "handle": {
+                "x": 0,
+                "y": 88,
+                "z": 0
+              }
+            },
+            "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+          },
+          "assetStatus": "requires_resolution"
+        }
+      ]
+    }
+  ]
+}

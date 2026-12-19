@@ -2,52 +2,65 @@
 
 - **Episode ID**: `ep_kiboverse_001_kota_dilipat`
 - **Draft ID**: `draft_ep_kiboverse_001_kota_dilipat`
-- **Tahap selesai**: **Paket 01 / 07** & **Paket 02 / 07 — Denah & properti inti (properti 01–30)**
+- **Tahap selesai**: **Paket 01 / 07**, **Paket 02 / 07**, & **Paket 03 / 07 — Properti lanjutan & rig lipat (properti 01–59)**
 - **Status tahap**:
-  - **Paket 01**: Tersimpan & dipertahankan utuh (`missing_asset` tetap dicatat jujur: 1 celah bundle Kibo + 10 aset kustom NPC + VO `waiting_vo`).
-  - **Paket 02**: Lokasi `loc_valley` + 14 definisi properti kustom parametrik solid PBR + **30 instance properti inti (01–30)** tersimpan & lulus validasi skala, grounding, opacity, serta round-trip. Rig artikulasi lipat/panel berengsel penuh dijadwalkan pada **Paket 03**.
+  - **Paket 01**: Tersimpan & dipertahankan utuh (`missing_asset` tetap dicatat jujur: 1 celah bundle Kibo + 10 aset kustom NPC + 12 VO `waiting_vo`).
+  - **Paket 02**: Lokasi `loc_valley` + 14 definisi kustom + 30 instance inti (01–30) tersimpan & dipertahankan utuh.
+  - **Paket 03**: **59 instance properti (01–59)** lengkap, **rig artikulasi lipat/buka reusable & data-driven** (tanpa hardcode episode di renderer), tekstur canvas papan larangan (`p_warning`), penyambungan jalan (`p_road_old` → `p_road_link`), pencegahan Z-fighting koplanar, dan **prototipe uji 14 detik (421 frame @ 30 FPS)** lulus penuh.
 - **Format target**: `9:16` · `1080×1920` · `30 FPS` · `R15` · unit dunia `cm` · target durasi `105 detik`
-- **Tahap berikutnya**: **Paket 03 — Properti lanjutan dan rig lipat**
+- **Tahap berikutnya**: **Paket 04 — Adegan 01–04** (belum dimulai).
 
 ---
 
-## 1. Ringkasan yang Dikerjakan pada Paket 02
+## 1. Ringkasan yang Dikerjakan pada Paket 03
 
-1. **Seluruh hasil Paket 01 dipertahankan utuh** (`cast` 12 karakter termasuk profil terkunci Kibo & Lumi + 10 NPC, `scriptText` 206 kata, 12 segmen `cues` narasi `0..105s`, `visualSpec`, `subtitleConfig`, `audioStudio`, `coverConfig`, `socialCaptions`, `scenes: []`, `motionCues: []`, `expressionCues: []`).
-2. **Lokasi lembah `loc_valley`** dibangun sesuai denah PDF halaman 2:
-   - Ukuran `62.000 × 8.000 × 62.000 cm`, `originCm: {-31000, 0, -31000}`, `floorLevelCm: 0`, `kind: "exterior"`, `defaultLightingProfileId: "siang_outdoor"`.
-   - 4 zona produksi (`OLD`, `ROAD`, `NEW`, `SAFE OVERLOOK`), 4 `walkableAreas`, palet lembah (`#789B6E` / `#8D785F`), `lightAnchors` siang outdoor, dan **5 kamera diagnostik** (`cam_diag_overview`, `cam_diag_old_street`, `cam_diag_hotel_switch`, `cam_diag_truck_boxes`, `cam_diag_new_city_sep`).
-3. **Registry properti 01–30** digabung ke `episode.world`:
-   - **14 definisi properti parametrik kustom (`custom_*`)** diberi geometri `parts[]` solid opaque PBR sesuai dimensi & hex PDF (tidak ada dinding/struktur transparan; transparansi hanya pada 34 panel kaca jendela/etalase/windshield).
-   - **4 ID registry existing dipakai ulang** (`prop_road_segment`, `prop_sidewalk_segment`, `prop_box_storage`, `prop_building_block`) dengan `dimensionsOverrideCm` dan `colorOverrideHex`.
-   - **30 instance properti** (`p_terrain` s/d `p_new_module_06`) dengan posisi dasar, rotasi, collider, interaction anchors (`switch`, `entry`, `button`, `speaker`, `cargoGrip`, `seat`, `left`/`right`, `handle`, `latch`), dan state awal lengkap (`foldState`, `foldRatio`, `occupants`, `pressed`, `cargoDoor`, `driving`, `owner`, `neverRenderSimultaneously`).
-   - **Visibilitas awal**: 15 instance aktif (`p_terrain`, `p_deck`, `p_road_old`, `p_road_link`, `p_path_1`, `p_path_2`, `p_home`, `p_store`, `p_school`, `p_hotel`, `p_switch`, `p_warning`, `p_podium`, `p_truck`, `p_case`) dan 15 instance tersembunyi (`p_road_new`, `p_path_3`, `p_path_4`, `p_hotel_new`, `p_box_1..4`, `p_new_city`, `p_new_module_01..06`).
-   - **Cakupan ketat Paket 02 dipatuhi**: `propCues: []`, `secondaryCues: []` (belum membangun seluruh motion lipat), `scenes: []`, karakter tidak dibangun ulang.
-
-### Penyesuaian Teknis terhadap Engine Aktif (Penting)
-1. **Normalisasi yaw jalan & trotoar (`90° → 0°`)**: `worldBuilder.ts` merender `W` (`sizeCm.x = 12000` / `8000`) sejajar sumbu **+X**. Bila `rotationDeg.y: 90` dari fragment dipakai mentah, jalan akan berputar sejajar Z. Oleh karena itu `rotationDeg.y` pada `p_road_old`, `p_road_link`, `p_road_new`, dan `p_path_1..4` dinormalisasi ke **`0`** (dengan penanda `custom.specYawNormalizedFrom90To0: true`) agar seluruh jalan lurus sejajar **+X** sesuai denah PDF.
-2. **Koordinat lokal child `p_new_module_01..06`**: `evaluateWorldState()` menjumlahkan `parent.positionCm + localPos`. Agar posisi dunia evaluasi 6 modul tetap persis sesuai PDF (`{6500,0,2600}`, `{8000,0,2600}`, `{10000,0,2700}`, `{12500,0,2700}`, `{14500,0,2700}`, `{16000,0,2700}`), posisi yang disimpan di child dikonversi ke offset lokal relatif terhadap `p_new_city` (`{11500, -180, 4200}`).
-3. **Format `occupants` pada `p_hotel`**: `sanitizePropState()` hanya mengizinkan tipe primitif di `custom`, sehingga array occupant disimpan sebagai string `"cast_dara,cast_rafi,cast_vina,cast_nino"` + `occupantCount: 4`.
+1. **Seluruh hasil Paket 01 & Paket 02 dipertahankan utuh**: `cast` 12 karakter (profil terkunci Kibo & Lumi tidak diubah), `scriptText` 206 kata, 12 segmen narasi `0..105s`, `scenes: []`, `motionCues: []`, `expressionCues: []`, `unresolvedCount: 11`, dan episode lama `ep_mxsqjqeh_4gwfa` tidak disentuh.
+2. **Properti 31–59 (`stage-03.json`) digabung → total 59 instance unik**:
+   - `p_new_module_07..13` (`visible: false`, koordinat lokal relatif terhadap `p_new_city` `{11500, -180, 4200}`, berada dalam batas `X 4500..18500`, `Z 2100..6300`).
+   - `p_old_module_01..06` (`parentId: p_deck`, koordinat lokal relatif terhadap `p_deck` `{-11000, -180, 0}`, `y: +180` agar dasar tepat di `Y=0`).
+   - `p_lamp_01..07` (`35×310×35`, `active: false` / mati siang).
+   - `p_tree_01..08` (`330×520×330`, posisi tepi lembah sesuai PDF).
+   - `p_suitcase_guest` + definisi `custom_p_suitcase_guest` (`46×60×26`, `visible: false`, hard shell `#6C7780`, roda `#303438`, anchor `handle {0,88,0}`).
+3. **Kemampuan reusable data-driven di engine (tanpa hardcode episode ID)**:
+   - `src/types/productionLayout.ts`: menambah `WorldPropSignage`, `WorldPropPartFoldRig`, `WorldPropFoldConfig`, `'warning_sign'`, `'lid'`, `'sign_board'`, `foldRatio`, `compactRatio`, dan operasi cue `'fold'`/`'unfold'`.
+   - `src/studio/worldEngine.ts`:
+     - Helper reusable: `computeCompactRatio()`, `computeLocalFoldProgress()`, `evaluateFoldPartTransform()`, `evaluateFoldedReferenceSize()`, dan `computeCompactScale()`.
+     - Operasi `'fold'` & `'unfold'` deterministik pada clock tunggal; `compactRatio` **terjamin `0` sebelum panel selesai menutup** (`compressStartRatio`).
+     - Inisialisasi `foldRatio`/`compactRatio` dari `initialState` (agar `p_new_city` tetap terlipat `foldRatio: 1` di `t=0`).
+     - Propagasi visibilitas parent→child saat `parent.foldRatio >= hideChildrenAt` tanpa menghapus state/posisi child.
+     - Perhitungan collider dinamis mengikuti transformasi panel & kompresi pasca-lipat (dan otomatis `null` saat hidden/swapped).
+     - `open`/`close` clamshell mendukung `lidOpenAngleDeg: 105°`.
+   - `src/studio/worldBuilder.ts`:
+     - Tekstur canvas prosedural `warning_sign` / `getSignageCanvas()` resolusi tinggi (latar `#E0B547`, bingkai `#B8423D`, ikon manusia-dalam-rumah dicoret, teks `"JANGAN LIPAT JIKA ADA ORANG"`).
+     - **Pencegahan Z-fighting koplanar `Y=0`**: `polygonOffset` bertingkat pada `floor_slab`, `exterior_skirt`, terrain, deck, road, dan sidewalk + render-offset Y visual kecil (`terrain -0.6 cm`, `road +0.8 cm`, `sidewalk +1.2 cm`) sementara data dunia & collision tetap tepat di `Y=0`.
+     - Pivot grup lokal berengsel (`foldParts[]`), `lidPivot` clamshell (`105°` ke arah `+Z`), serta `contentRoot.scale` untuk kompresi fantasi pasca-lipat (tidak pernah membuat dinding opaque menjadi transparan).
+     - Perbaikan agar warna tombol `p_switch` tidak tertimpa logika warna `alarm_clock`.
+4. **Penyelesaian carry-forward Paket 02**:
+   - **Celah jalan `p_road_old` → `p_road_link` (`1500 cm`) ditutup**: `p_road_old` diperpanjang sisi timurnya flush ke `X = -3500` (`posX: -10250`, `sizeX: 13500`, total instance tetap tepat **59**).
+   - **Tekstur papan larangan `p_warning`**: diganti board prosedural `sign_board` berikon + tulisan `"JANGAN LIPAT JIKA ADA ORANG"`.
+   - **Rig artikulasi lipat terpasang** pada `custom_p_home`, `custom_p_store`, `custom_p_school`, `custom_p_hotel`, `custom_p_hotel_new` (`panel_sequence`), `custom_p_deck` & `custom_p_new_city` (`deck_grid` 4×4 perimeter→pusat), dan `custom_p_case` (`clamshell` `105°`).
 
 ---
 
 ## 2. Perubahan File
 
-### File Dibuat / Diperbarui
-- `/production/kiboverse/ep01/stage-02.json` — fragment JSON tertanam hasil ekstraksi dari PDF Paket 02 (50,799 byte).
-- `/production/kiboverse/ep01/stage-02-merged.json` — record `KiboverseEpisodeRecord` v2 hasil penggabungan Paket 01 + Paket 02.
-- `/production/kiboverse/ep01/missing-assets-report.json` — laporan lengkap Paket 01 (utuh) + pemeriksaan dunia & daftar 14 custom fold-rig pending Paket 03.
-- `/production/kiboverse/ep01/CHECKPOINT.md` — checkpoint ini.
-- `/public/assets/episodes/ep_kiboverse_001_kota_dilipat/episode.json` — diperbarui melalui `POST /api/episodes/save` (399,797 byte).
-- `/public/assets/episodes/ep_kiboverse_001_kota_dilipat/manifest.json` — diperbarui & diverifikasi atomik oleh server (5,286 byte).
+### Kode Engine (Reusable, Non-Hardcoded)
+- `src/types/productionLayout.ts`
+- `src/studio/worldEngine.ts`
+- `src/studio/worldBuilder.ts`
 
-### File Utama yang Dijaga Utuh (Tidak Diubah)
-- `src/studio/permanentCharacters.json` (hash SHA-256 tidak berubah)
-- `src/studio/permanentLibrary.json` (hash SHA-256 tidak berubah)
+### Artefak & Data Episode
+- `/production/kiboverse/ep01/stage-03.json` — fragment sumber ekstraksi PDF Paket 03 (29,360 byte).
+- `/production/kiboverse/ep01/stage-03-merged.json` — snapshot gabungan Paket 01 + 02 + 03.
+- `/production/kiboverse/ep01/fold-prototype-test.json` — laporan pengujian prototipe animasi lipat/buka 14 detik @ 30 FPS.
+- `/production/kiboverse/ep01/missing-assets-report.json` — diperbarui (seluruh item `missing_asset` Paket 01 dipertahankan utuh; status resolver Paket 03 diperbarui).
+- `/production/kiboverse/ep01/CHECKPOINT.md` — file ini.
+- `/public/assets/episodes/ep_kiboverse_001_kota_dilipat/episode.json` & `manifest.json` — diperbarui lewat `POST /api/episodes/save`.
+
+### File Utama yang Dijaga Utuh
+- `src/studio/permanentCharacters.json`, `src/studio/permanentLibrary.json`
 - `public/assets/characters/builtin-lumi-standar-utama/`
-- `public/assets/episodes/ep_mxsqjqeh_4gwfa/` (hash SHA-256 tidak berubah)
-- Kode aplikasi utama (`src/`, `server.ts`) tidak dimodifikasi pada Paket 02.
-- File Paket 01 sebelumnya (`stage-01.json`, `stage-01-merged.json`) tetap utuh.
+- `public/assets/episodes/ep_mxsqjqeh_4gwfa/`
 
 ---
 
@@ -55,35 +68,29 @@
 
 | Uji | Hasil | Detail |
 | --- | --- | --- |
-| `validateEpisodeWorld()` | **PASS** | `ok: true`, `locationCount: 1`, `propDefinitionCount: 14`, `propInstanceCount: 30`, `propCueCount: 0`, `invalidRefCount: 0`, `errorCount: 0`, `warningCount: 0` |
-| `POST /api/episodes/save` | **PASS** | HTTP 200 `{ ok: true, persistedToSource: true, verified: true }` |
-| `GET /api/episodes/list` (round-trip) | **PASS** | `ep_kiboverse_001_kota_dilipat` + `ep_mxsqjqeh_4gwfa` utuh; 30 instance, 5 kamera diagnostik, 15 visible / 15 hidden, `worldValidation` 0 error / 0 warning |
-| Preservasi Paket 01 | **PASS** | `cast` (12), `cues` (12), `scriptText` (206 kata), `durationSec: 105`, `scenes: 0`, `unresolvedCount: 11` tidak berubah |
-| Uji grounding (30 properti) | **PASS** | **30 lulus, 0 gagal** — semua slab atas `Y=0`, semua bangunan/properti dasar `Y=0` (tidak melayang) |
-| Uji opacity / transparansi | **PASS** | **0 dinding/struktur transparan**; 34 part kaca (`win`/`glass`/`display`/`windshield`) memakai material glass |
-| Skala pintu vs NPC tertinggi (Bram 182 cm) | **PASS** | `p_home` 100×210 (+28 cm), `p_store` 105×210 (+28 cm), `p_school` 190×220 (+38 cm), `p_hotel` 200×230 (+48 cm) |
-| Skala jalan vs truk | **PASS** | Lebar jalan 700 cm vs lebar truk 230 cm (+470 cm ruang dua arah) |
-| Pemisahan fisik hotel baru & kota cadangan | **PASS** | `p_hotel_new` maxZ `1875 cm` vs `p_new_city` minZ `2100 cm` (**jarak bersih 225 cm**) |
-| Posisi dunia 6 modul kota baru (`parentId: p_new_city`) | **PASS** | Semua 6 evaluasi `evaluateWorldState()` tepat di `Y=0` sesuai koordinat PDF dan `visible: false` |
-| Aset Paket 01 (`missing_asset`) | **DIJAGA** | Tetap `unresolvedCount: 11` (bundle Kibo + 10 NPC) & 12 VO `waiting_vo` |
-| Custom fold-rig artikulasi Paket 02 | **PENDING (Paket 03)** | 14 definisi `custom_*` saat ini direpresentasikan sebagai part parametrik solid PBR; belum memiliki rig artikulasi lipat penuh |
+| `validateEpisodeWorld()` | **PASS** | `ok: true`, `propDefinitionCount: 15`, `propInstanceCount: 59`, `propCueCount: 0`, `errorCount: 0`, `warningCount: 0` |
+| Round-trip API `GET /api/episodes/list` | **PASS** | `ep_kiboverse_001_kota_dilipat` (`cast: 12`, `propInstances: 59`) & `ep_mxsqjqeh_4gwfa` utuh |
+| Penyambungan jalan (`p_road_old` → `p_road_link`) | **PASS** | Celah **`0 cm`** (sebelumnya 1500 cm) |
+| Grounding 59 properti | **PASS** | Semua slab terbuka top `Y=0`, properti base `Y=0`; `p_new_city` saat terlipat `58×22×42 cm` tepat & saat terbuka top `Y=0` jarak `225 cm` dari `p_hotel_new` |
+| Opacity & material | **PASS** | `0` dinding/struktur transparan (hanya part kaca) |
+| Lampu siang (`p_lamp_01..07`) | **PASS** | Semua 7 lampu `active: false` |
+| Prototipe 14 detik (`421` frame @ 30 FPS) | **PASS** | `maxPrematureCompression: 0`; urutan atap → dinding samping → fasad → belakang; `p_deck` perimeter → pusat; tombol tidak tertekan sebelum kontak `2.4s` |
+| Swap box & occupancy | **PASS** | `p_home` ↔ `p_box_1`, `p_hotel` ↔ `p_box_4`; `occupants` (`cast_dara,cast_rafi,cast_vina,cast_nino`, count `4`) utuh saat hotel invisible; `p_hotel` & `p_hotel_new` tidak pernah tampil bersamaan |
+| Dynamic collider | **PASS** | Tinggi collider `p_home`: `620 cm` → `148.5 cm` (t=5.6s) → `~35 cm` (t=5.95s) → `620 cm` setelah unfold |
+| Seek mundur & replay deterministik | **PASS** | Identik di `t=1.5s`, `6.5s`, `12.0s`, dan reset `t=0s` |
+| Clamshell `p_case` | **PASS** | Tutup terbuka tepat **`105°`** ke arah `+Z` |
+| Skala aktor manusia | **PASS** | **Tidak ada scaling manusia** selama lipat/buka |
+| Build (`compile_applet`) & Typecheck (`lint_applet`) | **VERIFIED** | Dijalankan bersama setelah patch akhir |
 
 ---
 
-## 4. Catatan Teknis & Issue yang Belum Selesai
+## 4. Issue yang Masih Belum Selesai (Tetap Jujur & Terjaga)
 
-### Dipertahankan dari Paket 01 (`missing_asset`)
-1. **Kibo (`char-1797480322252-b4imh`)**: 7 file bundle karakter di `public/assets/characters/char-1797480322252-b4imh/` belum ada di disk (binary rambut `/assets/hair/Rambut_Perak.glb` tetap terverifikasi HTTP 200).
-2. **10 NPC**: rambut GLB, outfit kustom, dan aksesori sesuai PDF Paket 01 belum tersedia di library aktif (tetap memakai outfit sementara tanpa meniru Kibo/Lumi; `externalConfig.enabled: false`).
-3. **Audio VO final**: 12 segmen narasi masih `waiting_vo`.
+1. **Dipertahankan dari Paket 01 (`missing_asset`, `unresolvedCount: 11`)**:
+   - **Kibo (`char-1797480322252-b4imh`)**: 7 file bundle karakter di `public/assets/characters/char-1797480322252-b4imh/` belum ada di disk (binary rambut `/assets/hair/Rambut_Perak.glb` tetap tersedia).
+   - **10 NPC**: rambut GLB, outfit kustom, dan aksesori sesuai PDF Paket 01 belum tersedia di library aktif.
+   - **12 segmen narasi VO**: masih `waiting_vo`.
+2. **Catatan visual runtime WebGL**: Pengujian prototipe Paket 03 dilakukan menyeluruh pada math & evaluator deterministik 421 frame (`worldEngine.ts`); verifikasi tangkapan layar WebGL 3D penuh terhadap seluruh shot & pencahayaan siang/bayangan akan dilakukan bersamaan dengan penyusunan adegan pada **Paket 04–07**.
+3. **Catatan keamanan/backup**: Tidak ada token/API key dalam repo. Lakukan backup/export terpisah untuk GLB, profil permanen, dan data episode sebelum commit/push.
 
-### Temuan & Catatan dari Paket 02 (untuk Paket 03–04)
-1. **Celah visual `p_road_old` vs `p_road_link` (`1500 cm`)**: Sesuai angka literal PDF, `p_road_old` (center `-11000`, panjang `12000`) membentang `-17000..-5000`, sedangkan `p_road_link` (center `500`, panjang `8000`) membentang `-3500..4500`. Terdapat jarak `1500 cm` di ujung timur platform kota lama (`-5000..-3500`). Diperiksa pada Paket 03/04 apakah perlu disambung segmen pendek atau diberi apron/transisi platform.
-2. **Potensi Z-fighting koplanar `Y=0`**: `buildLocationGroup()` membuat `floor_slab` tepat di `Y=0`, sementara `p_terrain`, `p_deck`, `p_road_*`, dan `p_path_*` sesuai spesifikasi juga memiliki permukaan atas tepat di `Y=0`. Saat tahap visual/render (Paket 03+/04), beri sedikit render-offset Y visual atau `polygonOffset` agar tidak berkedip.
-3. **14 `custom_*` properti menunggu rig artikulasi lipat penuh (Paket 03)**: `custom_p_terrain`, `custom_p_deck`, `custom_p_home`, `custom_p_store`, `custom_p_school`, `custom_p_hotel`, `custom_p_hotel_new`, `custom_p_switch`, `custom_p_warning`, `custom_p_podium`, `custom_p_truck`, `custom_p_box_4`, `custom_p_case`, `custom_p_new_city`. Saat ini semua sudah tampil solid opaque PBR pada ukuran cm akurat di `worldEngine` / `worldBuilder`.
-4. **Catatan teks naskah pada `p_warning`**: panel kuning berborder merah dan garis silang diagonal sudah dimodelkan solid; tekstur tulisan `"JANGAN LIPAT JIKA ADA ORANG"` & ikon manusia-dalam-rumah dicoret perlu ditambahkan via canvas texture pada Paket 03.
-
-### Catatan Bawaan Lintas Tahap
-- **Revisi naskah final**: Panel 6 — aktor yang menekan saklar/tombol hotel adalah **Lumi** (bukan Kibo). Hotel baru dan kota cadangan **dipisah fisik**.
-- Jangan menimpa data Paket 01 & 02 tanpa konfirmasi. Lakukan backup terpisah untuk GLB, profil permanen, dan data episode sebelum commit/push (tanpa token/API key dalam repo).
-- **Langkah selanjutnya**: Lanjutkan ke **Paket 03 — Properti lanjutan dan rig lipat**.
+- **Langkah selanjutnya**: Lanjutkan ke **Paket 04 — Adegan 01–04** (hanya setelah diminta/disetujui).
