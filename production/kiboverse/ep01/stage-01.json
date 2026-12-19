@@ -1,0 +1,357 @@
+{
+  "schema": "kiboverse-episode-stage-fragment-v1",
+  "stage": 1,
+  "totalStages": 7,
+  "episodeId": "ep_kiboverse_001_kota_dilipat",
+  "requiresStages": [],
+  "mode": "stage_merge_not_direct_import",
+  "scope": "Susun baseline episode, profil Kibo/Lumi terkunci dan 10 NPC berbeda, metadata dan narasi. Jangan mulai build seluruh dunia atau seluruh shot.",
+  "test": "Karakter NPC terlihat berbeda, tinggi dan outfit sesuai rig, fitting rambut aman. Kibo dan Lumi tidak berubah. Catat missing_asset yang harus di-resolve, jangan klaim lulus bila belum tersedia.",
+  "operations": [
+    {
+      "op": "set",
+      "path": "/$comment",
+      "value": "Kiboverse Animation Master P2.6 — Template & Kontrak Resmi Storyboard v2. Semua unit posisi/dimensi dunia menggunakan sentimeter (cm), Y+ ke atas, waktu dalam detik episode (0..durasi). Karakter terkunci: Kibo (\"char-1797480322252-b4imh\") dan Lumi (\"builtin-lumi-standar-utama\")."
+    },
+    {
+      "op": "set",
+      "path": "/schema",
+      "value": "kiboverse-structured-storyboard-v2"
+    },
+    {
+      "op": "set",
+      "path": "/schemaVersion",
+      "value": 2
+    },
+    {
+      "op": "set",
+      "path": "/episodeId",
+      "value": "ep_kiboverse_001_kota_dilipat"
+    },
+    {
+      "op": "set",
+      "path": "/episodeTitle",
+      "value": "Kota yang Bisa Dilipat"
+    },
+    {
+      "op": "set",
+      "path": "/slug",
+      "value": "kota-yang-bisa-dilipat"
+    },
+    {
+      "op": "set",
+      "path": "/genre",
+      "value": "Fantasi / Petualangan / Komedi Ringan"
+    },
+    {
+      "op": "set",
+      "path": "/language",
+      "value": "id"
+    },
+    {
+      "op": "set",
+      "path": "/hook",
+      "value": "Di dunia ini, semua bangunan bisa dilipat menjadi sebuah kotak kecil."
+    },
+    {
+      "op": "set",
+      "path": "/premise",
+      "value": "Larangan melipat bangunan berpenghuni dilanggar secara tidak sengaja saat relokasi kota. Setelah hotel dipulihkan, Kibo dan Lumi melihat bahwa seluruh platform kota dan kota cadangan juga bisa dilipat."
+    },
+    {
+      "op": "set",
+      "path": "/targetDurationSec",
+      "value": 105
+    },
+    {
+      "op": "set",
+      "path": "/scriptText",
+      "value": "Di dunia ini, semua bangunan bisa dilipat menjadi sebuah kotak kecil. Orang-orang membawa rumah mereka saat pindah kota. Pedagang membawa tokonya di dalam tas, bahkan sekolah bisa disimpan selama liburan. Tapi ada satu aturan yang harus dipatuhi semua orang. Jangan pernah melipat bangunan yang masih berisi manusia. Suatu hari, pemerintah mengumumkan bahwa seluruh kota akan dipindahkan ke lokasi baru karena akan dibangun sebuah danau. Semua orang mulai berkemas. Aku dan temanku mendapat tugas mengumpulkan bangunan-bangunan kecil itu ke dalam truk. Awalnya kukira pekerjaan ini sangat mudah. Sampai temanku tidak sengaja melipat sebuah hotel yang ternyata masih berisi puluhan tamu. Anehnya, suara mereka masih terdengar dari dalam kotak. Bahkan mereka masih bisa memesan makanan melalui resepsionis. Kami segera membawa kotak itu ke lahan kosong di lokasi baru untuk membukanya kembali. Di sana, sudah ada petugas yang menunggu. Kami membukanya kembali, dan para tamu akhirnya keluar. Untungnya, tidak ada satu pun yang terluka. Seorang petugas meminta semua orang segera turun dari platform kota lama. Saat itulah aku sadar, seluruh kota berdiri di atas benda yang sama. Ternyata, bukan hanya bangunan yang bisa dilipat. Seluruh kota kami bisa. Kota lama kami kini tinggal sebuah kotak raksasa. Dan kota baru kami? Ternyata baru saja dikeluarkan dari koper milik wali kota."
+    },
+    {
+      "op": "set",
+      "path": "/cast",
+      "value": [
+        {
+          "castId": "cast_kibo",
+          "name": "Kibo",
+          "role": "Tokoh utama / VO sudut pandang pertama",
+          "kind": "library",
+          "sourceCharacterId": "char-1797480322252-b4imh",
+          "expression": "netral",
+          "productionNote": "Profil terkunci terbaru; jangan timpa rambut, wajah, pakaian atau rig; tinggi dan proporsi dari profil aktual."
+        },
+        {
+          "castId": "cast_lumi",
+          "name": "Lumi",
+          "role": "Teman Kibo",
+          "kind": "library",
+          "sourceCharacterId": "builtin-lumi-standar-utama",
+          "expression": "netral",
+          "productionNote": "Profil terkunci terbaru; gunakan GLB dan transform fitting asli, tinggi aktual; tanpa override outfit."
+        },
+        {
+          "castId": "cast_banu",
+          "name": "Banu",
+          "role": "Warga pembawa rumah",
+          "kind": "npc",
+          "characterType": "male_adult",
+          "bodyProfile": "male_standard",
+          "heightCm": 176,
+          "skinColor": "#ECC0A3",
+          "headShape": "rounded_top_boxy",
+          "eyeColor": "#40312B",
+          "expression": "netral",
+          "productionAppearance": {
+            "age": 35,
+            "face": "Mata almond medium #40312B; alis tebal lurus #332820; hidung kecil kotak membulat; bibir tipis #A66B59; dagu bulat, senyum santai.",
+            "hair": "Rambut cokelat tua #493B36, pendek side-part kanan, 8 cm tinggi, sisi 2 cm; matte, siluet rapi.",
+            "outfit": "Jaket denim #527489 (panjang 58 cm, lengan 55 cm), kaus krem #E5D6BB, celana chino #71614D, sepatu kanvas #6C4435; jam tangan hitam 4 cm.",
+            "body": "R15; tinggi diukur telapak sampai puncak kepala tanpa rambut. Skala rig seragam mengikuti profil; kepala sekitar 23% tinggi, bahu sesuai tipe, tangan mencapai sekitar pertengahan paha; jangan stretch tulang.",
+            "hairFit": "Aset/susun hair sesuai uraian; fitting XYZ divalidasi pada kepala aktif, tanpa ubah kepala atau skala seragam semua NPC. Rotasi awal 0/0/0; posisi mengikuti crown anchor; tidak ada GLB yang diklaim tersedia.",
+            "skinColor": "#ECC0A3",
+            "shoeScale": "Proporsional ke rig dan kontak lantai."
+          },
+          "assetResolution": "resolve_against_active_library"
+        },
+        {
+          "castId": "cast_mira",
+          "name": "Mira",
+          "role": "Pedagang toko",
+          "kind": "npc",
+          "characterType": "female_adult",
+          "bodyProfile": "female_standard",
+          "heightCm": 163,
+          "skinColor": "#ECC0A3",
+          "headShape": "soft_oval",
+          "eyeColor": "#46322B",
+          "expression": "netral",
+          "productionAppearance": {
+            "age": 29,
+            "face": "Mata bulat kecil #46322B; alis melengkung medium #5B3D2B; hidung pendek; bibir peach #B77965; pipi lembut.",
+            "hair": "Bob sebahu #694637, belah tengah, panjang 28 cm dari puncak, ujung inward; matte.",
+            "outfit": "Blus mustard #B88A42 52 cm, apron kain #C5A58A 65 cm, celana navy #394858, sepatu flat #785D48; topi kanvas #E0C9A0 berdiameter 29 cm.",
+            "body": "R15; tinggi diukur telapak sampai puncak kepala tanpa rambut. Skala rig seragam mengikuti profil; kepala sekitar 23% tinggi, bahu sesuai tipe, tangan mencapai sekitar pertengahan paha; jangan stretch tulang.",
+            "hairFit": "Aset/susun hair sesuai uraian; fitting XYZ divalidasi pada kepala aktif, tanpa ubah kepala atau skala seragam semua NPC. Rotasi awal 0/0/0; posisi mengikuti crown anchor; tidak ada GLB yang diklaim tersedia.",
+            "skinColor": "#ECC0A3",
+            "shoeScale": "Proporsional ke rig dan kontak lantai."
+          },
+          "assetResolution": "resolve_against_active_library"
+        },
+        {
+          "castId": "cast_sinta",
+          "name": "Sinta",
+          "role": "Petugas sekolah",
+          "kind": "npc",
+          "characterType": "female_adult",
+          "bodyProfile": "female_standard",
+          "heightCm": 168,
+          "skinColor": "#ECC0A3",
+          "headShape": "soft_round",
+          "eyeColor": "#51463B",
+          "expression": "netral",
+          "productionAppearance": {
+            "age": 41,
+            "face": "Mata sipit ramah #51463B; alis tipis-tebal sedang #3B2A28; hidung bulat; bibir nude #AA7661; garis senyum tipis.",
+            "hair": "Sanggul rendah hitam kecokelatan #28252A, diameter sanggul 11 cm, poni samping tipis 12 cm.",
+            "outfit": "Kardigan sage #79938A 60 cm, blouse putih gading #F2EBDB, rok lurus #4C5968 65 cm, flat hitam #30323A; kacamata rectangular #4A3A30 13 cm, kartu staf 8x5 cm.",
+            "body": "R15; tinggi diukur telapak sampai puncak kepala tanpa rambut. Skala rig seragam mengikuti profil; kepala sekitar 23% tinggi, bahu sesuai tipe, tangan mencapai sekitar pertengahan paha; jangan stretch tulang.",
+            "hairFit": "Aset/susun hair sesuai uraian; fitting XYZ divalidasi pada kepala aktif, tanpa ubah kepala atau skala seragam semua NPC. Rotasi awal 0/0/0; posisi mengikuti crown anchor; tidak ada GLB yang diklaim tersedia.",
+            "skinColor": "#ECC0A3",
+            "shoeScale": "Proporsional ke rig dan kontak lantai."
+          },
+          "assetResolution": "resolve_against_active_library"
+        },
+        {
+          "castId": "cast_bram",
+          "name": "Bram",
+          "role": "Wali kota",
+          "kind": "npc",
+          "characterType": "male_adult",
+          "bodyProfile": "male_standard",
+          "heightCm": 182,
+          "skinColor": "#ECC0A3",
+          "headShape": "rounded_top_boxy",
+          "faceStyle": "stoic_slit",
+          "eyeColor": "#3A3830",
+          "expression": "netral",
+          "productionAppearance": {
+            "age": 49,
+            "face": "Mata menyipit percaya diri #3A3830; alis penuh lurus #49403C; hidung melebar halus; bibir tipis #A87563; garis senyum ringan.",
+            "hair": "Rambut abu arang #565960 dengan pelipis #A1A4A9, side sweep rapi, tinggi 7 cm, belakang 4 cm.",
+            "outfit": "Setelan jas navy #26364F panjang 70 cm, kemeja #F3F0E9, dasi burgundy #8A3E42, celana navy #26364F, loafer #322B28; pin emas matte #C7A158 2 cm.",
+            "body": "R15; tinggi diukur telapak sampai puncak kepala tanpa rambut. Skala rig seragam mengikuti profil; kepala sekitar 23% tinggi, bahu sesuai tipe, tangan mencapai sekitar pertengahan paha; jangan stretch tulang.",
+            "hairFit": "Aset/susun hair sesuai uraian; fitting XYZ divalidasi pada kepala aktif, tanpa ubah kepala atau skala seragam semua NPC. Rotasi awal 0/0/0; posisi mengikuti crown anchor; tidak ada GLB yang diklaim tersedia.",
+            "skinColor": "#ECC0A3",
+            "shoeScale": "Proporsional ke rig dan kontak lantai."
+          },
+          "assetResolution": "resolve_against_active_library"
+        },
+        {
+          "castId": "cast_jati",
+          "name": "Jati",
+          "role": "Petugas lapangan",
+          "kind": "npc",
+          "characterType": "male_adult",
+          "bodyProfile": "male_standard",
+          "heightCm": 178,
+          "skinColor": "#ECC0A3",
+          "headShape": "soft_round",
+          "eyeColor": "#51443A",
+          "expression": "netral",
+          "productionAppearance": {
+            "age": 36,
+            "face": "Mata almond tajam #51443A; alis tebal miring #342D28; hidung pendek; bibir netral #A96F5D; rahang membulat.",
+            "hair": "Crop pendek #303849, tinggi 4 cm, sisi 1,5 cm; siluet mengikuti kepala, sebagian tertutup helm.",
+            "outfit": "Rompi reflektif oranye #D77E2D 60 cm dengan strip #D8DBCA, kaus abu #555C63, celana kerja #3C4953, sepatu bot #3B332F; helm safety #E2B84B diameter 28 cm.",
+            "body": "R15; tinggi diukur telapak sampai puncak kepala tanpa rambut. Skala rig seragam mengikuti profil; kepala sekitar 23% tinggi, bahu sesuai tipe, tangan mencapai sekitar pertengahan paha; jangan stretch tulang.",
+            "hairFit": "Aset/susun hair sesuai uraian; fitting XYZ divalidasi pada kepala aktif, tanpa ubah kepala atau skala seragam semua NPC. Rotasi awal 0/0/0; posisi mengikuti crown anchor; tidak ada GLB yang diklaim tersedia.",
+            "skinColor": "#ECC0A3",
+            "shoeScale": "Proporsional ke rig dan kontak lantai."
+          },
+          "assetResolution": "resolve_against_active_library"
+        },
+        {
+          "castId": "cast_tegar",
+          "name": "Tegar",
+          "role": "Pengemudi truk",
+          "kind": "npc",
+          "characterType": "male_adult",
+          "bodyProfile": "male_standard",
+          "heightCm": 173,
+          "skinColor": "#ECC0A3",
+          "headShape": "classic_rounded",
+          "eyeColor": "#423930",
+          "expression": "netral",
+          "productionAppearance": {
+            "age": 38,
+            "face": "Mata droop almond #423930; alis lebat horizontal #423831; hidung sedikit lebar; bibir #A67560; kumis pendek #433932.",
+            "hair": "Rambut crew cut #50423A, tinggi 3 cm; topi bill kanvas #6A777D, lingkar sesuai kepala.",
+            "outfit": "Polo biru tua #355D72 58 cm, celana cargo kelabu #686B64, safety shoes #323438; sabuk cokelat #6B4E39.",
+            "body": "R15; tinggi diukur telapak sampai puncak kepala tanpa rambut. Skala rig seragam mengikuti profil; kepala sekitar 23% tinggi, bahu sesuai tipe, tangan mencapai sekitar pertengahan paha; jangan stretch tulang.",
+            "hairFit": "Aset/susun hair sesuai uraian; fitting XYZ divalidasi pada kepala aktif, tanpa ubah kepala atau skala seragam semua NPC. Rotasi awal 0/0/0; posisi mengikuti crown anchor; tidak ada GLB yang diklaim tersedia.",
+            "skinColor": "#ECC0A3",
+            "shoeScale": "Proporsional ke rig dan kontak lantai."
+          },
+          "assetResolution": "resolve_against_active_library"
+        },
+        {
+          "castId": "cast_dara",
+          "name": "Dara",
+          "role": "Resepsionis hotel",
+          "kind": "npc",
+          "characterType": "female_standard",
+          "bodyProfile": "female_standard",
+          "heightCm": 162,
+          "skinColor": "#ECC0A3",
+          "headShape": "soft_oval",
+          "eyeColor": "#45362D",
+          "expression": "netral",
+          "productionAppearance": {
+            "age": 26,
+            "face": "Mata almond tegas #45362D; bulu mata tipis, alis medium arched #4F3630; hidung kecil; bibir peach #C58B72; pipi oval.",
+            "hair": "Rambut auburn #815348, lob rapi 25 cm, belah samping kiri; jepit #D6B36C 4 cm.",
+            "outfit": "Blazer burgundy #73464B 57 cm, blouse ivory #F4EADB, celana tailored #46484F, flat #584548; name tag #D6B36C 6x2 cm.",
+            "body": "R15; tinggi diukur telapak sampai puncak kepala tanpa rambut. Skala rig seragam mengikuti profil; kepala sekitar 23% tinggi, bahu sesuai tipe, tangan mencapai sekitar pertengahan paha; jangan stretch tulang.",
+            "hairFit": "Aset/susun hair sesuai uraian; fitting XYZ divalidasi pada kepala aktif, tanpa ubah kepala atau skala seragam semua NPC. Rotasi awal 0/0/0; posisi mengikuti crown anchor; tidak ada GLB yang diklaim tersedia.",
+            "skinColor": "#ECC0A3",
+            "shoeScale": "Proporsional ke rig dan kontak lantai."
+          },
+          "assetResolution": "resolve_against_active_library"
+        },
+        {
+          "castId": "cast_rafi",
+          "name": "Rafi",
+          "role": "Tamu hotel, pebisnis",
+          "kind": "npc",
+          "characterType": "male_adult",
+          "bodyProfile": "male_standard",
+          "heightCm": 180,
+          "skinColor": "#ECC0A3",
+          "headShape": "soft_oval",
+          "faceStyle": "stoic_slit",
+          "eyeColor": "#3F302A",
+          "expression": "netral",
+          "productionAppearance": {
+            "age": 32,
+            "face": "Mata almond sempit #3F302A; alis tebal sedikit turun #3F312A; hidung sedang; bibir #AE7A67; ekspresi awal datar.",
+            "hair": "Wavy fringe #3B3330, tinggi 9 cm, poni miring 11 cm, sisi 4 cm.",
+            "outfit": "Kemeja biru muda #9EB8C6 lengan panjang 56 cm, celana charcoal #444850, loafer hitam #2D2C30; kacamata kotak gelap 14 cm, koper abu.",
+            "body": "R15; tinggi diukur telapak sampai puncak kepala tanpa rambut. Skala rig seragam mengikuti profil; kepala sekitar 23% tinggi, bahu sesuai tipe, tangan mencapai sekitar pertengahan paha; jangan stretch tulang.",
+            "hairFit": "Aset/susun hair sesuai uraian; fitting XYZ divalidasi pada kepala aktif, tanpa ubah kepala atau skala seragam semua NPC. Rotasi awal 0/0/0; posisi mengikuti crown anchor; tidak ada GLB yang diklaim tersedia.",
+            "skinColor": "#ECC0A3",
+            "shoeScale": "Proporsional ke rig dan kontak lantai."
+          },
+          "assetResolution": "resolve_against_active_library"
+        },
+        {
+          "castId": "cast_vina",
+          "name": "Vina",
+          "role": "Tamu hotel, wisatawan",
+          "kind": "npc",
+          "characterType": "female_standard",
+          "bodyProfile": "female_standard",
+          "heightCm": 166,
+          "skinColor": "#ECC0A3",
+          "headShape": "classic_rounded",
+          "eyeColor": "#554136",
+          "expression": "netral",
+          "productionAppearance": {
+            "age": 27,
+            "face": "Mata besar almond #554136; alis medium melengkung #603F31; hidung bulat; bibir peach hangat #BD856C; senyum lebar.",
+            "hair": "Rambut hitam #292A31 panjang 38 cm, layer tipis dan curtain bangs, ujung matte.",
+            "outfit": "Sweater dusty rose #C18D93 55 cm, rok denim #647889 68 cm, sneakers cream #E8DBBF; sling bag hijau #7D9482 22x16 cm.",
+            "body": "R15; tinggi diukur telapak sampai puncak kepala tanpa rambut. Skala rig seragam mengikuti profil; kepala sekitar 23% tinggi, bahu sesuai tipe, tangan mencapai sekitar pertengahan paha; jangan stretch tulang.",
+            "hairFit": "Aset/susun hair sesuai uraian; fitting XYZ divalidasi pada kepala aktif, tanpa ubah kepala atau skala seragam semua NPC. Rotasi awal 0/0/0; posisi mengikuti crown anchor; tidak ada GLB yang diklaim tersedia.",
+            "skinColor": "#ECC0A3",
+            "shoeScale": "Proporsional ke rig dan kontak lantai."
+          },
+          "assetResolution": "resolve_against_active_library"
+        },
+        {
+          "castId": "cast_nino",
+          "name": "Nino",
+          "role": "Tamu hotel remaja",
+          "kind": "npc",
+          "characterType": "male_standard",
+          "bodyProfile": "male_standard",
+          "heightCm": 158,
+          "skinColor": "#ECC0A3",
+          "headShape": "soft_round",
+          "eyeColor": "#4B3B31",
+          "expression": "netral",
+          "productionAppearance": {
+            "age": 17,
+            "face": "Mata bulat tegas #4B3B31; alis medium agak naik #694A35; hidung kecil; bibir netral #A97161; pipi penuh.",
+            "hair": "Rambut pirang gelap #A38B62, messy fringe tinggi 8 cm, poni 10 cm; sisi 3 cm.",
+            "outfit": "Hoodie olive #778260 52 cm, celana pendek #675C4C 39 cm, kaus kaki gading #E6DCCA, sneakers #72828B; ransel #A7804F 30x23x12 cm.",
+            "body": "R15; tinggi diukur telapak sampai puncak kepala tanpa rambut. Skala rig seragam mengikuti profil; kepala sekitar 23% tinggi, bahu sesuai tipe, tangan mencapai sekitar pertengahan paha; jangan stretch tulang.",
+            "hairFit": "Aset/susun hair sesuai uraian; fitting XYZ divalidasi pada kepala aktif, tanpa ubah kepala atau skala seragam semua NPC. Rotasi awal 0/0/0; posisi mengikuti crown anchor; tidak ada GLB yang diklaim tersedia.",
+            "skinColor": "#ECC0A3",
+            "shoeScale": "Proporsional ke rig dan kontak lantai."
+          },
+          "assetResolution": "resolve_against_active_library"
+        }
+      ]
+    },
+    {
+      "op": "set",
+      "path": "/visualSpec",
+      "value": {
+        "presetId": "kiboverse_cinematic_natural_hd_v1",
+        "presetVersion": 1,
+        "lighting": {
+          "profileId": "siang_outdoor",
+          "aoEnabled": true,
+          "contactShadow": true
+        },
+        "previewQuality": {
+          "renderScale": "auto",
+          "shadowQuality": "auto",
+          "antialias": true,
+          "aoEnabled": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1525 @@
+{
+  "schema": "kiboverse-episode-stage-fragment-v1",
+  "stage": 2,
+  "totalStages": 7,
+  "episodeId": "ep_kiboverse_001_kota_dilipat",
+  "requiresStages": [
+    1
+  ],
+  "mode": "stage_merge_not_direct_import",
+  "scope": "Bangun lokasi lembah dan registry properti 01–30. Ukuran cm, posisi, rotasi, material, collider, anchor, state. Gunakan profil tahap 01, jangan membangun ulang karakter.",
+  "test": "Periksa skala manusia terhadap pintu, jalan, hotel, truk, dan kotak; kamera diagnostik; props tidak transparan atau melayang. Belum perlu seluruh motion lipat.",
+  "operations": [
+    {
+      "op": "set",
+      "path": "/world",
+      "value": {
+        "schemaVersion": 1,
+        "worldUnit": "cm",
+        "upAxis": "+Y",
+        "locations": [
+          {
+            "locationId": "loc_valley",
+            "name": "Lembah kota lipat: kota lama, jalan relokasi, lahan kota baru",
+            "kind": "exterior",
+            "originCm": {
+              "x": -31000,
+              "y": 0,
+              "z": -31000
+            },
+            "sizeCm": {
+              "x": 62000,
+              "y": 8000,
+              "z": 62000
+            },
+            "facingDeg": 0,
+            "floorLevelCm": 0,
+            "wallThicknessCm": 0,
+            "hasCeiling": false,
+            "openings": [],
+            "productionZones": [
+              {
+                "name": "OLD",
+                "boundsXZ": [
+                  -18500,
+                  -3500,
+                  -5800,
+                  5800
+                ],
+                "surfaceY": 0
+              },
+              {
+                "name": "ROAD",
+                "boundsXZ": [
+                  -3500,
+                  4500,
+                  -350,
+                  350
+                ],
+                "surfaceY": 0
+              },
+              {
+                "name": "NEW",
+                "boundsXZ": [
+                  4500,
+                  18500,
+                  -5800,
+                  5800
+                ],
+                "surfaceY": 0
+              },
+              {
+                "name": "SAFE OVERLOOK",
+                "boundsXZ": [
+                  -2900,
+                  -700,
+                  -4900,
+                  -1900
+                ],
+                "surfaceY": 0
+              }
+            ]
+          }
+        ],
+        "propCues": [],
+        "secondaryMotionCues": [],
+        "assetRefs": [],
+        "propInstances": [
+          {
+            "instanceId": "p_terrain",
+            "propId": "custom_p_terrain",
+            "locationId": "loc_valley",
+            "name": "Lahan lembah kontinu",
+            "positionCm": {
+              "x": 0,
+              "y": -20,
+              "z": 0
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {},
+            "productionDetail": {
+              "sizeCm": {
+                "x": 62000,
+                "y": 20,
+                "z": 62000
+              },
+              "material": "Rumput matte #789B6E; tanah #8D785F",
+              "shape": "Bidang terrain rata; bukit rendah di perimeter, tidak menghalangi jalan.",
+              "collider": "plane Y=0, kecuali dekorasi perimeter",
+              "anchors": {},
+              "parts": [],
+              "zone": "ALL"
+            }
+          },
+          {
+            "instanceId": "p_deck",
+            "propId": "custom_p_deck",
+            "locationId": "loc_valley",
+            "name": "Platform kota lama",
+            "positionCm": {
+              "x": -11000,
+              "y": -180,
+              "z": 0
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "foldState": "open",
+              "foldRatio": 0
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 15000,
+                "y": 180,
+                "z": 11600
+              },
+              "material": "Beton #9B9CA0, rangka baja #657078",
+              "shape": "16 panel persegi panjang 3750 x 2900 x 180 cm, kelompok engsel 4 x 4; tepi +Z terlihat.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [
+                "16 panel rigid 3750x180x2900, pivot di sambungan",
+                "Engsel baja radius 35cm; rangka samping 180cm; marka sambungan gelap"
+              ],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_road_old",
+            "propId": "prop_road_segment",
+            "locationId": "loc_valley",
+            "name": "Jalan utama kota lama",
+            "positionCm": {
+              "x": -11000,
+              "y": -12,
+              "z": 0
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            },
+            "initialState": {},
+            "productionDetail": {
+              "sizeCm": {
+                "x": 12000,
+                "y": 12,
+                "z": 700
+              },
+              "material": "Aspal #565B60, marka #E4E0D5",
+              "shape": "Segmen lurus arah X; jalur dua arah, marka putus 270 x 12 cm tiap 450 cm; mengikuti platform.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_road_link",
+            "propId": "prop_road_segment",
+            "locationId": "loc_valley",
+            "name": "Jalan penghubung",
+            "positionCm": {
+              "x": 500,
+              "y": -12,
+              "z": 0
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            },
+            "initialState": {},
+            "productionDetail": {
+              "sizeCm": {
+                "x": 8000,
+                "y": 12,
+                "z": 700
+              },
+              "material": "Aspal #565B60, marka putih gading",
+              "shape": "Segmen lurus arah X; dari batas kota lama ke kota baru.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "ROAD"
+            }
+          },
+          {
+            "instanceId": "p_road_new",
+            "propId": "prop_road_segment",
+            "locationId": "loc_valley",
+            "name": "Jalan kota cadangan",
+            "positionCm": {
+              "x": 11500,
+              "y": -12,
+              "z": 3800
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 12000,
+                "y": 12,
+                "z": 700
+              },
+              "material": "Aspal matte #565B60",
+              "shape": "Segmen dua lajur, muncul hanya setelah koper terbuka; ikut parent kota baru.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "NEW"
+            }
+          },
+          {
+            "instanceId": "p_path_1",
+            "propId": "prop_sidewalk_segment",
+            "locationId": "loc_valley",
+            "name": "Trotoar 1",
+            "positionCm": {
+              "x": -11000,
+              "y": -15,
+              "z": -490
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            },
+            "initialState": {
+              "visible": true
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 12000,
+                "y": 15,
+                "z": 180
+              },
+              "material": "Beton #CAC7BF",
+              "shape": "Segmen trotoar arah X, permukaan Y=0 rata; tidak menggantung.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_path_2",
+            "propId": "prop_sidewalk_segment",
+            "locationId": "loc_valley",
+            "name": "Trotoar 2",
+            "positionCm": {
+              "x": -11000,
+              "y": -15,
+              "z": 490
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            },
+            "initialState": {
+              "visible": true
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 12000,
+                "y": 15,
+                "z": 180
+              },
+              "material": "Beton #CAC7BF",
+              "shape": "Segmen trotoar arah X, permukaan Y=0 rata; tidak menggantung.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_path_3",
+            "propId": "prop_sidewalk_segment",
+            "locationId": "loc_valley",
+            "name": "Trotoar 3",
+            "positionCm": {
+              "x": 11500,
+              "y": -15,
+              "z": 3310
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 12000,
+                "y": 15,
+                "z": 180
+              },
+              "material": "Beton #CAC7BF",
+              "shape": "Segmen trotoar arah X, permukaan Y=0 rata; tidak menggantung.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "NEW"
+            }
+          },
+          {
+            "instanceId": "p_path_4",
+            "propId": "prop_sidewalk_segment",
+            "locationId": "loc_valley",
+            "name": "Trotoar 4",
+            "positionCm": {
+              "x": 11500,
+              "y": -15,
+              "z": 4290
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 12000,
+                "y": 15,
+                "z": 180
+              },
+              "material": "Beton #CAC7BF",
+              "shape": "Segmen trotoar arah X, permukaan Y=0 rata; tidak menggantung.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "NEW"
+            }
+          },
+          {
+            "instanceId": "p_home",
+            "propId": "custom_p_home",
+            "locationId": "loc_valley",
+            "name": "Rumah lipat Banu",
+            "positionCm": {
+              "x": -15800,
+              "y": 0,
+              "z": 1150
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "foldState": "open",
+              "foldRatio": 0
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 760,
+                "y": 620,
+                "z": 640
+              },
+              "material": "Plaster #E5D6C2; atap #4D555A; kayu #A78669; jendela kaca #A3C2CB",
+              "shape": "Rumah dua lantai, 4 dinding panel, atap gable dua sayap, pintu 100x210 cm, jendela 120x100 cm; panel rigid berengsel.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {
+                "switch": {
+                  "x": -400,
+                  "y": 105,
+                  "z": -350
+                }
+              },
+              "parts": [
+                "Dasar 760x20x640; dinding depan 760x600x20; belakang sama; samping 20x600x640 masing-masing; atap dua panel 790x20x400 miring 28 derajat, pivot bubungan dan eaves.",
+                "Kotak akhir 35x35x35 cm; efek kompresi fantasi setelah panel terlipat."
+              ],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_store",
+            "propId": "custom_p_store",
+            "locationId": "loc_valley",
+            "name": "Toko lipat Mira",
+            "positionCm": {
+              "x": -14000,
+              "y": 0,
+              "z": 1150
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "foldState": "open",
+              "foldRatio": 0
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 650,
+                "y": 330,
+                "z": 520
+              },
+              "material": "Plaster #D6BB97; kanopi #AD6758 dan #E8DECC; kaca #B2CAD0",
+              "shape": "Toko satu lantai; fasad etalase dan kanopi garis, pintu 105x210 cm; panel berengsel.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [
+                "Dasar 650x20x520, dua dinding lebar 650x310x18, dua samping 18x310x520, atap 660x20x540. Kanopi 400x15x110 mengikuti fasad."
+              ],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_school",
+            "propId": "custom_p_school",
+            "locationId": "loc_valley",
+            "name": "Sekolah lipat",
+            "positionCm": {
+              "x": -10500,
+              "y": 0,
+              "z": 1850
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "foldState": "open"
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 1450,
+                "y": 720,
+                "z": 900
+              },
+              "material": "Dinding #D0D6C4; atap #65747C; bingkai #EEEEDE",
+              "shape": "Gedung sekolah dua lantai, pintu ganda 190x220, jendela 140x110, tower jam 220x200x220.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [
+                "Dasar 1450x25x900, dinding panel segmented; sayap atap 2 panel; tower jam sebagai module lipat 220x200x220."
+              ],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_hotel",
+            "propId": "custom_p_hotel",
+            "locationId": "loc_valley",
+            "name": "Hotel lipat tiga bintang",
+            "positionCm": {
+              "x": -6800,
+              "y": 0,
+              "z": 1450
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "foldState": "open",
+              "occupants": [
+                "cast_dara",
+                "cast_rafi",
+                "cast_vina",
+                "cast_nino"
+              ]
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 1200,
+                "y": 980,
+                "z": 850
+              },
+              "material": "Bata #B8947B, trim #E9E0CF, kaca #9EB7C4; tiga bintang #C9A55B",
+              "shape": "Hotel tiga lantai; pintu 200x230 cm, jendela 120x130; 3 bintang di atas pintu. Depan ke -Z. Panel fasad / atap rigid.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {
+                "entry": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -445
+                }
+              },
+              "parts": [
+                "Dasar 1200x30x850; fasad 1200x950x25, back sama; side 25x950x850; atap 1220x25x870; modul jendela on parent; semua panel articulated.",
+                "Interior fiksi terisolasi saat kompresi; manusia tidak ikut skala fisik."
+              ],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_hotel_new",
+            "propId": "custom_p_hotel_new",
+            "locationId": "loc_valley",
+            "name": "Hotel dipulihkan di lahan baru",
+            "positionCm": {
+              "x": 8500,
+              "y": 0,
+              "z": 1450
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false,
+              "foldState": "closed"
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 1200,
+                "y": 980,
+                "z": 850
+              },
+              "material": "Identik p_hotel",
+              "shape": "Duplikat geometri dari p_hotel; ID visual tetap, state berpindah; jangan render dua hotel bersamaan.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {
+                "entry": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -445
+                }
+              },
+              "parts": [],
+              "zone": "NEW"
+            }
+          },
+          {
+            "instanceId": "p_switch",
+            "propId": "custom_p_switch",
+            "locationId": "loc_valley",
+            "name": "Tombol lipat hotel",
+            "positionCm": {
+              "x": -7200,
+              "y": 0,
+              "z": 820
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "pressed": false
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 35,
+                "y": 115,
+                "z": 35
+              },
+              "material": "Baja tua #57616B; cincin amber #E2A94E",
+              "shape": "Tiang kotak, tombol bulat 12 cm pada muka -Z, tinggi 105 cm.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {
+                "button": {
+                  "x": 0,
+                  "y": 105,
+                  "z": -18
+                }
+              },
+              "parts": [],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_warning",
+            "propId": "custom_p_warning",
+            "locationId": "loc_valley",
+            "name": "Papan larangan",
+            "positionCm": {
+              "x": -7700,
+              "y": 0,
+              "z": 690
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {},
+            "productionDetail": {
+              "sizeCm": {
+                "x": 110,
+                "y": 225,
+                "z": 25
+              },
+              "material": "Kuning #E0B547; simbol merah #B8423D; tiang #686E73",
+              "shape": "Papan 110x75x4 cm pada tinggi 150-225 cm; ikon manusia dalam rumah dicoret; tulisan JANGAN LIPAT JIKA ADA ORANG.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [
+                "Tiang 8x135x8; panel 110x75x4; huruf kontras tahan silau."
+              ],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_podium",
+            "propId": "custom_p_podium",
+            "locationId": "loc_valley",
+            "name": "Podium wali kota",
+            "positionCm": {
+              "x": -12300,
+              "y": 0,
+              "z": -1450
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {},
+            "productionDetail": {
+              "sizeCm": {
+                "x": 100,
+                "y": 115,
+                "z": 72
+              },
+              "material": "Kayu #82644C; mikrofon hitam #35373A",
+              "shape": "Balok podium 100x115x72; mic gooseneck 30 cm, menghadap penonton -Z.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {
+                "speaker": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 60
+                }
+              },
+              "parts": [
+                "Platform 100x5x72, panel muka, penopang, microphone capsule 3cm."
+              ],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_truck",
+            "propId": "custom_p_truck",
+            "locationId": "loc_valley",
+            "name": "Truk angkut kotak",
+            "positionCm": {
+              "x": -8200,
+              "y": 0,
+              "z": -1050
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            },
+            "initialState": {
+              "cargoDoor": "open",
+              "driving": false
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 230,
+                "y": 285,
+                "z": 590
+              },
+              "material": "Kabin muted blue #577487; box ivory #D7D9D2; ban #343639",
+              "shape": "Truk dua gandar; kabin depan +X ketika yaw 90; box belakang pintu ganda.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {
+                "cargoGrip": {
+                  "x": 0,
+                  "y": 110,
+                  "z": -270
+                },
+                "seat": {
+                  "x": 55,
+                  "y": 115,
+                  "z": 190
+                }
+              },
+              "parts": [
+                "Kabin 230x200x190, box 225x235x360, ban radius 50 lebar 25, pintu belakang dua panel."
+              ],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_box_1",
+            "propId": "prop_box_storage",
+            "locationId": "loc_valley",
+            "name": "Kotak rumah",
+            "positionCm": {
+              "x": -8500,
+              "y": 0,
+              "z": -740
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false,
+              "owner": null
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 35,
+                "y": 35,
+                "z": 35
+              },
+              "material": "Cream #E5D6C2, atap abu #4D555A",
+              "shape": "Kubus kompak dengan panel tutup, detail fasad mini di permukaan. Dua grip samping; massa fiksi dapat dibawa dua tangan.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {
+                "left": {
+                  "x": -17.5,
+                  "y": 19.25,
+                  "z": 0
+                },
+                "right": {
+                  "x": 17.5,
+                  "y": 19.25,
+                  "z": 0
+                }
+              },
+              "parts": [],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_box_2",
+            "propId": "prop_box_storage",
+            "locationId": "loc_valley",
+            "name": "Kotak toko",
+            "positionCm": {
+              "x": -8440,
+              "y": 0,
+              "z": -740
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false,
+              "owner": null
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 35,
+                "y": 35,
+                "z": 35
+              },
+              "material": "Krem #D6BB97, stripe merah #AD6758",
+              "shape": "Kubus kompak dengan panel tutup, detail fasad mini di permukaan. Dua grip samping; massa fiksi dapat dibawa dua tangan.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {
+                "left": {
+                  "x": -17.5,
+                  "y": 19.25,
+                  "z": 0
+                },
+                "right": {
+                  "x": 17.5,
+                  "y": 19.25,
+                  "z": 0
+                }
+              },
+              "parts": [],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_box_3",
+            "propId": "prop_box_storage",
+            "locationId": "loc_valley",
+            "name": "Kotak sekolah",
+            "positionCm": {
+              "x": -8380,
+              "y": 0,
+              "z": -740
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false,
+              "owner": null
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 40,
+                "y": 40,
+                "z": 40
+              },
+              "material": "Sage #D0D6C4, tower abu",
+              "shape": "Kubus kompak dengan panel tutup, detail fasad mini di permukaan. Dua grip samping; massa fiksi dapat dibawa dua tangan.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {
+                "left": {
+                  "x": -20.0,
+                  "y": 22.0,
+                  "z": 0
+                },
+                "right": {
+                  "x": 20.0,
+                  "y": 22.0,
+                  "z": 0
+                }
+              },
+              "parts": [],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_box_4",
+            "propId": "custom_p_box_4",
+            "locationId": "loc_valley",
+            "name": "Kotak hotel",
+            "positionCm": {
+              "x": -6800,
+              "y": 0,
+              "z": 1450
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false,
+              "owner": null
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 45,
+                "y": 45,
+                "z": 45
+              },
+              "material": "Bata #B8947B, tiga bintang emas #C9A55B",
+              "shape": "Kubus kompak dengan panel tutup, detail fasad mini di permukaan. Dua grip samping; massa fiksi dapat dibawa dua tangan.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {
+                "left": {
+                  "x": -22.5,
+                  "y": 24.750000000000004,
+                  "z": 0
+                },
+                "right": {
+                  "x": 22.5,
+                  "y": 24.750000000000004,
+                  "z": 0
+                }
+              },
+              "parts": [],
+              "zone": "OLD"
+            }
+          },
+          {
+            "instanceId": "p_case",
+            "propId": "custom_p_case",
+            "locationId": "loc_valley",
+            "name": "Koper wali kota",
+            "positionCm": {
+              "x": 11000,
+              "y": 0,
+              "z": -1600
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "openRatio": 0
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 58,
+                "y": 22,
+                "z": 42
+              },
+              "material": "Kulit cokelat #7B5940; pengunci kuningan #C5A36B; liner #DBC8A3",
+              "shape": "Koper rigid dua shell, bukaan 105 derajat ke +Z. Pegangan 15cm.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {
+                "handle": {
+                  "x": 0,
+                  "y": 22,
+                  "z": -20
+                },
+                "latch": {
+                  "x": 0,
+                  "y": 12,
+                  "z": -21
+                }
+              },
+              "parts": [
+                "Bawah 58x12x42; tutup 58x10x42 pivot rear; 2 latch; handle."
+              ],
+              "zone": "NEW"
+            }
+          },
+          {
+            "instanceId": "p_new_city",
+            "propId": "custom_p_new_city",
+            "locationId": "loc_valley",
+            "name": "Platform kota cadangan",
+            "positionCm": {
+              "x": 11500,
+              "y": -180,
+              "z": 4200
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false,
+              "foldRatio": 1
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 14000,
+                "y": 180,
+                "z": 4200
+              },
+              "material": "Beton #9B9CA0; jalan #565B60; rumah cream/sage/brick",
+              "shape": "Parent 4x4 panel. Rumah/toko/gedung cadangan muncul dari koper secara procedural; tidak menyentuh hotel atau pemeran.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [
+                "16 panel ukuran 3500x180x1050; tiap panel mengandung jalan/gedung prop terikat.",
+                "8 rumah 760x620x640; 3 toko 650x330x520; 1 balai 1000x520x800; 1 sekolah 1450x720x900. Posisi modul tercantum di p_new_module."
+              ],
+              "zone": "NEW"
+            }
+          },
+          {
+            "instanceId": "p_new_module_01",
+            "propId": "prop_building_block",
+            "locationId": "loc_valley",
+            "name": "Modul kota baru 01",
+            "positionCm": {
+              "x": 6500,
+              "y": 0,
+              "z": 2600
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false,
+              "parent": "p_new_city"
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 760,
+                "y": 620,
+                "z": 640
+              },
+              "material": "Plaster #E5D6C2; atap #65747C; kaca #A3C2CB",
+              "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "NEW"
+            }
+          },
+          {
+            "instanceId": "p_new_module_02",
+            "propId": "prop_building_block",
+            "locationId": "loc_valley",
+            "name": "Modul kota baru 02",
+            "positionCm": {
+              "x": 8000,
+              "y": 0,
+              "z": 2600
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false,
+              "parent": "p_new_city"
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 760,
+                "y": 620,
+                "z": 640
+              },
+              "material": "Plaster #D0D6C4; atap #65747C; kaca #A3C2CB",
+              "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "NEW"
+            }
+          },
+          {
+            "instanceId": "p_new_module_03",
+            "propId": "prop_building_block",
+            "locationId": "loc_valley",
+            "name": "Modul kota baru 03",
+            "positionCm": {
+              "x": 10000,
+              "y": 0,
+              "z": 2700
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false,
+              "parent": "p_new_city"
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 760,
+                "y": 620,
+                "z": 640
+              },
+              "material": "Plaster #DFD1BC; atap #65747C; kaca #A3C2CB",
+              "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "NEW"
+            }
+          },
+          {
+            "instanceId": "p_new_module_04",
+            "propId": "prop_building_block",
+            "locationId": "loc_valley",
+            "name": "Modul kota baru 04",
+            "positionCm": {
+              "x": 12500,
+              "y": 0,
+              "z": 2700
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false,
+              "parent": "p_new_city"
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 760,
+                "y": 620,
+                "z": 640
+              },
+              "material": "Plaster #B8947B; atap #65747C; kaca #A3C2CB",
+              "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "NEW"
+            }
+          },
+          {
+            "instanceId": "p_new_module_05",
+            "propId": "prop_building_block",
+            "locationId": "loc_valley",
+            "name": "Modul kota baru 05",
+            "positionCm": {
+              "x": 14500,
+              "y": 0,
+              "z": 2700
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false,
+              "parent": "p_new_city"
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 760,
+                "y": 620,
+                "z": 640
+              },
+              "material": "Plaster #E3D9CA; atap #65747C; kaca #A3C2CB",
+              "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "NEW"
+            }
+          },
+          {
+            "instanceId": "p_new_module_06",
+            "propId": "prop_building_block",
+            "locationId": "loc_valley",
+            "name": "Modul kota baru 06",
+            "positionCm": {
+              "x": 16000,
+              "y": 0,
+              "z": 2700
+            },
+            "rotationDeg": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "initialState": {
+              "visible": false,
+              "parent": "p_new_city"
+            },
+            "productionDetail": {
+              "sizeCm": {
+                "x": 760,
+                "y": 620,
+                "z": 640
+              },
+              "material": "Plaster #CFD8C7; atap #65747C; kaca #A3C2CB",
+              "shape": "Balok bangunan dengan pintu 100x210 cm, jendela 120x100 cm, atap gable atau flat mengikuti fungsi; parent p_new_city.",
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel",
+              "anchors": {},
+              "parts": [],
+              "zone": "NEW"
+            }
+          }
+        ],
+        "propDefinitions": [
+          {
+            "propId": "custom_p_terrain",
+            "name": "Lahan lembah kontinu",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 62000,
+              "y": 20,
+              "z": 62000
+            },
+            "productionGeometry": {
+              "description": "Bidang terrain rata; bukit rendah di perimeter, tidak menghalangi jalan.",
+              "material": "Rumput matte #789B6E; tanah #8D785F",
+              "parts": [],
+              "anchors": {},
+              "collider": "plane Y=0, kecuali dekorasi perimeter"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_deck",
+            "name": "Platform kota lama",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 15000,
+              "y": 180,
+              "z": 11600
+            },
+            "productionGeometry": {
+              "description": "16 panel persegi panjang 3750 x 2900 x 180 cm, kelompok engsel 4 x 4; tepi +Z terlihat.",
+              "material": "Beton #9B9CA0, rangka baja #657078",
+              "parts": [
+                "16 panel rigid 3750x180x2900, pivot di sambungan",
+                "Engsel baja radius 35cm; rangka samping 180cm; marka sambungan gelap"
+              ],
+              "anchors": {},
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_home",
+            "name": "Rumah lipat Banu",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 760,
+              "y": 620,
+              "z": 640
+            },
+            "productionGeometry": {
+              "description": "Rumah dua lantai, 4 dinding panel, atap gable dua sayap, pintu 100x210 cm, jendela 120x100 cm; panel rigid berengsel.",
+              "material": "Plaster #E5D6C2; atap #4D555A; kayu #A78669; jendela kaca #A3C2CB",
+              "parts": [
+                "Dasar 760x20x640; dinding depan 760x600x20; belakang sama; samping 20x600x640 masing-masing; atap dua panel 790x20x400 miring 28 derajat, pivot bubungan dan eaves.",
+                "Kotak akhir 35x35x35 cm; efek kompresi fantasi setelah panel terlipat."
+              ],
+              "anchors": {
+                "switch": {
+                  "x": -400,
+                  "y": 105,
+                  "z": -350
+                }
+              },
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_store",
+            "name": "Toko lipat Mira",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 650,
+              "y": 330,
+              "z": 520
+            },
+            "productionGeometry": {
+              "description": "Toko satu lantai; fasad etalase dan kanopi garis, pintu 105x210 cm; panel berengsel.",
+              "material": "Plaster #D6BB97; kanopi #AD6758 dan #E8DECC; kaca #B2CAD0",
+              "parts": [
+                "Dasar 650x20x520, dua dinding lebar 650x310x18, dua samping 18x310x520, atap 660x20x540. Kanopi 400x15x110 mengikuti fasad."
+              ],
+              "anchors": {},
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_school",
+            "name": "Sekolah lipat",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 1450,
+              "y": 720,
+              "z": 900
+            },
+            "productionGeometry": {
+              "description": "Gedung sekolah dua lantai, pintu ganda 190x220, jendela 140x110, tower jam 220x200x220.",
+              "material": "Dinding #D0D6C4; atap #65747C; bingkai #EEEEDE",
+              "parts": [
+                "Dasar 1450x25x900, dinding panel segmented; sayap atap 2 panel; tower jam sebagai module lipat 220x200x220."
+              ],
+              "anchors": {},
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_hotel",
+            "name": "Hotel lipat tiga bintang",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 1200,
+              "y": 980,
+              "z": 850
+            },
+            "productionGeometry": {
+              "description": "Hotel tiga lantai; pintu 200x230 cm, jendela 120x130; 3 bintang di atas pintu. Depan ke -Z. Panel fasad / atap rigid.",
+              "material": "Bata #B8947B, trim #E9E0CF, kaca #9EB7C4; tiga bintang #C9A55B",
+              "parts": [
+                "Dasar 1200x30x850; fasad 1200x950x25, back sama; side 25x950x850; atap 1220x25x870; modul jendela on parent; semua panel articulated.",
+                "Interior fiksi terisolasi saat kompresi; manusia tidak ikut skala fisik."
+              ],
+              "anchors": {
+                "entry": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -445
+                }
+              },
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_hotel_new",
+            "name": "Hotel dipulihkan di lahan baru",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 1200,
+              "y": 980,
+              "z": 850
+            },
+            "productionGeometry": {
+              "description": "Duplikat geometri dari p_hotel; ID visual tetap, state berpindah; jangan render dua hotel bersamaan.",
+              "material": "Identik p_hotel",
+              "parts": [],
+              "anchors": {
+                "entry": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -445
+                }
+              },
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_switch",
+            "name": "Tombol lipat hotel",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 35,
+              "y": 115,
+              "z": 35
+            },
+            "productionGeometry": {
+              "description": "Tiang kotak, tombol bulat 12 cm pada muka -Z, tinggi 105 cm.",
+              "material": "Baja tua #57616B; cincin amber #E2A94E",
+              "parts": [],
+              "anchors": {
+                "button": {
+                  "x": 0,
+                  "y": 105,
+                  "z": -18
+                }
+              },
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_warning",
+            "name": "Papan larangan",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 110,
+              "y": 225,
+              "z": 25
+            },
+            "productionGeometry": {
+              "description": "Papan 110x75x4 cm pada tinggi 150-225 cm; ikon manusia dalam rumah dicoret; tulisan JANGAN LIPAT JIKA ADA ORANG.",
+              "material": "Kuning #E0B547; simbol merah #B8423D; tiang #686E73",
+              "parts": [
+                "Tiang 8x135x8; panel 110x75x4; huruf kontras tahan silau."
+              ],
+              "anchors": {},
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_podium",
+            "name": "Podium wali kota",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 100,
+              "y": 115,
+              "z": 72
+            },
+            "productionGeometry": {
+              "description": "Balok podium 100x115x72; mic gooseneck 30 cm, menghadap penonton -Z.",
+              "material": "Kayu #82644C; mikrofon hitam #35373A",
+              "parts": [
+                "Platform 100x5x72, panel muka, penopang, microphone capsule 3cm."
+              ],
+              "anchors": {
+                "speaker": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 60
+                }
+              },
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_truck",
+            "name": "Truk angkut kotak",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 230,
+              "y": 285,
+              "z": 590
+            },
+            "productionGeometry": {
+              "description": "Truk dua gandar; kabin depan +X ketika yaw 90; box belakang pintu ganda.",
+              "material": "Kabin muted blue #577487; box ivory #D7D9D2; ban #343639",
+              "parts": [
+                "Kabin 230x200x190, box 225x235x360, ban radius 50 lebar 25, pintu belakang dua panel."
+              ],
+              "anchors": {
+                "cargoGrip": {
+                  "x": 0,
+                  "y": 110,
+                  "z": -270
+                },
+                "seat": {
+                  "x": 55,
+                  "y": 115,
+                  "z": 190
+                }
+              },
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_box_4",
+            "name": "Kotak hotel",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 45,
+              "y": 45,
+              "z": 45
+            },
+            "productionGeometry": {
+              "description": "Kubus kompak dengan panel tutup, detail fasad mini di permukaan. Dua grip samping; massa fiksi dapat dibawa dua tangan.",
+              "material": "Bata #B8947B, tiga bintang emas #C9A55B",
+              "parts": [],
+              "anchors": {
+                "left": {
+                  "x": -22.5,
+                  "y": 24.750000000000004,
+                  "z": 0
+                },
+                "right": {
+                  "x": 22.5,
+                  "y": 24.750000000000004,
+                  "z": 0
+                }
+              },
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_case",
+            "name": "Koper wali kota",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 58,
+              "y": 22,
+              "z": 42
+            },
+            "productionGeometry": {
+              "description": "Koper rigid dua shell, bukaan 105 derajat ke +Z. Pegangan 15cm.",
+              "material": "Kulit cokelat #7B5940; pengunci kuningan #C5A36B; liner #DBC8A3",
+              "parts": [
+                "Bawah 58x12x42; tutup 58x10x42 pivot rear; 2 latch; handle."
+              ],
+              "anchors": {
+                "handle": {
+                  "x": 0,
+                  "y": 22,
+                  "z": -20
+                },
+                "latch": {
+                  "x": 0,
+                  "y": 12,
+                  "z": -21
+                }
+              },
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          },
+          {
+            "propId": "custom_p_new_city",
+            "name": "Platform kota cadangan",
+            "shape": "parametric",
+            "sizeCm": {
+              "x": 14000,
+              "y": 180,
+              "z": 4200
+            },
+            "productionGeometry": {
+              "description": "Parent 4x4 panel. Rumah/toko/gedung cadangan muncul dari koper secara procedural; tidak menyentuh hotel atau pemeran.",
+              "material": "Beton #9B9CA0; jalan #565B60; rumah cream/sage/brick",
+              "parts": [
+                "16 panel ukuran 3500x180x1050; tiap panel mengandung jalan/gedung prop terikat.",
+                "8 rumah 760x620x640; 3 toko 650x330x520; 1 balai 1000x520x800; 1 sekolah 1450x720x900. Posisi modul tercantum di p_new_module."
+              ],
+              "anchors": {},
+              "collider": "solid AABB, kecuali bagian bergerak menggunakan collider per panel"
+            },
+            "assetStatus": "requires_resolution"
+          }
+        ]
+      }
+    }
+  ]
+}

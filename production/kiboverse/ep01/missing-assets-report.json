@@ -1,0 +1,689 @@
+{
+  "episodeId": "ep_kiboverse_001_kota_dilipat",
+  "stage": "Paket 02 / 07 — Denah & properti inti (melanjutkan Paket 01)",
+  "generatedAt": "2026-12-19T00:54:44.627Z",
+  "summary": {
+    "totalCast": 12,
+    "validCount": 1,
+    "missingAssetCastCount": 11,
+    "unresolvedCountManifest": 11,
+    "conflictCountManifest": 0,
+    "voAudioStatus": "waiting_vo (12 planned narration segments; audio VO file not provided yet)",
+    "permanentCharactersHashUnchanged": true,
+    "permanentLibraryHashUnchanged": true,
+    "otherEpisodeUnchanged": true,
+    "worldLocationCount": 1,
+    "worldPropDefinitionCount": 14,
+    "worldPropInstanceCount": 30,
+    "worldValidationOk": true,
+    "worldValidationErrors": 0,
+    "worldValidationWarnings": 0,
+    "paket02PendingCustomFoldRigs": 14
+  },
+  "items": [
+    {
+      "castId": "cast_kibo",
+      "name": "Kibo",
+      "category": "character_bundle_disk_gap",
+      "status": "missing_asset",
+      "lockedSourceId": "char-1797480322252-b4imh",
+      "missingFiles": [
+        "characters/char-1797480322252-b4imh/character.json",
+        "characters/char-1797480322252-b4imh/manifest.json",
+        "characters/char-1797480322252-b4imh/materials/material-config.json",
+        "characters/char-1797480322252-b4imh/clothing/clothing-spec.json",
+        "characters/char-1797480322252-b4imh/accessories/accessory-spec.json",
+        "characters/char-1797480322252-b4imh/r15/r15-rig-spec.json",
+        "characters/char-1797480322252-b4imh/hair.glb"
+      ],
+      "verifiedFallbackBinary": "/assets/hair/Rambut_Perak.glb",
+      "notes": "Master profile in src/studio/permanentCharacters.json is intact and untouched; hair GLB binary exists at /assets/hair/Rambut_Perak.glb and /assets/library/hair/glb-1797412896135-izpaf/glb-1797412896135-izpaf_Rambut_Perak.glb."
+    },
+    {
+      "castId": "cast_banu",
+      "name": "Banu",
+      "role": "Warga pembawa rumah",
+      "category": "npc_custom_assets",
+      "status": "missing_asset",
+      "missingHairSpec": "Rambut cokelat tua #493B36, pendek side-part kanan, tinggi 8 cm, sisi 2 cm, matte",
+      "missingOutfitSpec": "Jaket denim #527489 (panjang 58 cm, lengan 55 cm), kaus krem #E5D6BB, celana chino #71614D, sepatu kanvas #6C4435",
+      "missingAccessories": [
+        "Jam tangan hitam 4 cm"
+      ],
+      "temporaryFallback": {
+        "outfitStyle": "vintage_plaid_streetwear",
+        "hairGlbEnabled": false,
+        "note": "Does not reuse Kibo/Lumi outfits or GLB hairs."
+      }
+    },
+    {
+      "castId": "cast_mira",
+      "name": "Mira",
+      "role": "Pedagang toko",
+      "category": "npc_custom_assets",
+      "status": "missing_asset",
+      "missingHairSpec": "Bob sebahu #694637, belah tengah, panjang 28 cm dari puncak, ujung inward, matte",
+      "missingOutfitSpec": "Blus mustard #B88A42 52 cm, apron kain #C5A58A 65 cm, celana navy #394858, sepatu flat #785D48",
+      "missingAccessories": [
+        "Topi kanvas #E0C9A0 diameter 29 cm"
+      ],
+      "temporaryFallback": {
+        "outfitStyle": "yellow_blue_raglan_88",
+        "hairGlbEnabled": false,
+        "note": "Does not reuse Kibo/Lumi outfits or GLB hairs."
+      }
+    },
+    {
+      "castId": "cast_sinta",
+      "name": "Sinta",
+      "role": "Petugas sekolah",
+      "category": "npc_custom_assets",
+      "status": "missing_asset",
+      "missingHairSpec": "Sanggul rendah hitam kecokelatan #28252A, diameter sanggul 11 cm, poni samping tipis 12 cm",
+      "missingOutfitSpec": "Kardigan sage #79938A 60 cm, blouse putih gading #F2EBDB, rok lurus #4C5968 65 cm, flat hitam #30323A",
+      "missingAccessories": [
+        "Kacamata rectangular #4A3A30 13 cm",
+        "Kartu staf 8x5 cm"
+      ],
+      "temporaryFallback": {
+        "outfitStyle": "navy_hoodie_soft_wide_pants",
+        "hairGlbEnabled": false,
+        "note": "Does not reuse Kibo/Lumi outfits or GLB hairs."
+      }
+    },
+    {
+      "castId": "cast_bram",
+      "name": "Bram",
+      "role": "Wali kota",
+      "category": "npc_custom_assets",
+      "status": "missing_asset",
+      "missingHairSpec": "Rambut abu arang #565960 dengan pelipis #A1A4A9, side sweep rapi, tinggi 7 cm, belakang 4 cm",
+      "missingOutfitSpec": "Setelan jas navy #26364F panjang 70 cm, kemeja #F3F0E9, dasi burgundy #8A3E42, celana navy #26364F, loafer #322B28",
+      "missingAccessories": [
+        "Pin emas matte #C7A158 2 cm"
+      ],
+      "temporaryFallback": {
+        "outfitStyle": "black_ny_layered_streetwear",
+        "hairGlbEnabled": false,
+        "note": "Does not reuse Kibo/Lumi outfits or GLB hairs."
+      }
+    },
+    {
+      "castId": "cast_jati",
+      "name": "Jati",
+      "role": "Petugas lapangan",
+      "category": "npc_custom_assets",
+      "status": "missing_asset",
+      "missingHairSpec": "Crop pendek #303849, tinggi 4 cm, sisi 1,5 cm (sebagian tertutup helm)",
+      "missingOutfitSpec": "Rompi reflektif oranye #D77E2D 60 cm strip #D8DBCA, kaus abu #555C63, celana kerja #3C4953, sepatu bot #3B332F",
+      "missingAccessories": [
+        "Helm safety #E2B84B diameter 28 cm"
+      ],
+      "temporaryFallback": {
+        "outfitStyle": "black_flame_hoodie",
+        "hairGlbEnabled": false,
+        "note": "Does not reuse Kibo/Lumi outfits or GLB hairs."
+      }
+    },
+    {
+      "castId": "cast_tegar",
+      "name": "Tegar",
+      "role": "Pengemudi truk",
+      "category": "npc_custom_assets",
+      "status": "missing_asset",
+      "missingHairSpec": "Crew cut #50423A, tinggi 3 cm",
+      "missingOutfitSpec": "Polo biru tua #355D72 58 cm, celana cargo kelabu #686B64, safety shoes #323438",
+      "missingAccessories": [
+        "Topi bill kanvas #6A777D",
+        "Sabuk cokelat #6B4E39"
+      ],
+      "temporaryFallback": {
+        "outfitStyle": "navy_hoodie_soft_wide_pants",
+        "hairGlbEnabled": false,
+        "note": "Does not reuse Kibo/Lumi outfits or GLB hairs."
+      }
+    },
+    {
+      "castId": "cast_dara",
+      "name": "Dara",
+      "role": "Resepsionis hotel",
+      "category": "npc_custom_assets",
+      "status": "missing_asset",
+      "missingHairSpec": "Rambut auburn #815348, lob rapi 25 cm, belah samping kiri",
+      "missingOutfitSpec": "Blazer burgundy #73464B 57 cm, blouse ivory #F4EADB, celana tailored #46484F, flat #584548",
+      "missingAccessories": [
+        "Jepit #D6B36C 4 cm",
+        "Name tag #D6B36C 6x2 cm"
+      ],
+      "temporaryFallback": {
+        "outfitStyle": "pink_sweater_baggy_denim",
+        "hairGlbEnabled": false,
+        "note": "Does not reuse Kibo/Lumi outfits or GLB hairs."
+      }
+    },
+    {
+      "castId": "cast_rafi",
+      "name": "Rafi",
+      "role": "Tamu hotel, pebisnis",
+      "category": "npc_custom_assets",
+      "status": "missing_asset",
+      "missingHairSpec": "Wavy fringe #3B3330, tinggi 9 cm, poni miring 11 cm, sisi 4 cm",
+      "missingOutfitSpec": "Kemeja biru muda #9EB8C6 lengan panjang 56 cm, celana charcoal #444850, loafer hitam #2D2C30",
+      "missingAccessories": [
+        "Kacamata kotak gelap 14 cm",
+        "Koper abu"
+      ],
+      "temporaryFallback": {
+        "outfitStyle": "black_ny_layered_streetwear",
+        "hairGlbEnabled": false,
+        "note": "Does not reuse Kibo/Lumi outfits or GLB hairs."
+      }
+    },
+    {
+      "castId": "cast_vina",
+      "name": "Vina",
+      "role": "Tamu hotel, wisatawan",
+      "category": "npc_custom_assets",
+      "status": "missing_asset",
+      "missingHairSpec": "Rambut hitam #292A31 panjang 38 cm, layer tipis dan curtain bangs, ujung matte",
+      "missingOutfitSpec": "Sweater dusty rose #C18D93 55 cm, rok denim #647889 68 cm, sneakers cream #E8DBBF",
+      "missingAccessories": [
+        "Sling bag hijau #7D9482 22x16 cm"
+      ],
+      "temporaryFallback": {
+        "outfitStyle": "pink_sweater_baggy_denim",
+        "hairGlbEnabled": false,
+        "note": "Does not reuse Kibo/Lumi outfits or GLB hairs."
+      }
+    },
+    {
+      "castId": "cast_nino",
+      "name": "Nino",
+      "role": "Tamu hotel remaja",
+      "category": "npc_custom_assets",
+      "status": "missing_asset",
+      "missingHairSpec": "Rambut pirang gelap #A38B62, messy fringe tinggi 8 cm, poni 10 cm, sisi 3 cm",
+      "missingOutfitSpec": "Hoodie olive #778260 52 cm, celana pendek #675C4C 39 cm, kaus kaki gading #E6DCCA, sneakers #72828B",
+      "missingAccessories": [
+        "Ransel #A7804F 30x23x12 cm"
+      ],
+      "temporaryFallback": {
+        "outfitStyle": "yellow_blue_raglan_88",
+        "hairGlbEnabled": false,
+        "note": "Does not reuse Kibo/Lumi outfits or GLB hairs."
+      }
+    }
+  ],
+  "waitingAudio": {
+    "kind": "narration_vo",
+    "speaker": "Kibo (VO male)",
+    "segments": 12,
+    "totalDurationSec": 105,
+    "status": "waiting_vo",
+    "notes": "Rencana pembagian segmen mengikuti halaman 3 master PDF; sesuaikan ulang bila file VO final tersedia."
+  },
+  "rigCalibrationChecks": [
+    {
+      "castId": "cast_kibo",
+      "name": "Kibo",
+      "kind": "library",
+      "bodyProfile": "male_r15_blocky",
+      "heightCm": null,
+      "snapshotScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "calibratedScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "calibratedHeightUnits": 2.964,
+      "validationStatus": "missing_asset"
+    },
+    {
+      "castId": "cast_lumi",
+      "name": "Lumi",
+      "kind": "library",
+      "bodyProfile": "lumi_default",
+      "heightCm": null,
+      "snapshotScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "calibratedScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "calibratedHeightUnits": 2.964,
+      "validationStatus": "valid"
+    },
+    {
+      "castId": "cast_banu",
+      "name": "Banu",
+      "kind": "npc",
+      "bodyProfile": "male_r15_blocky",
+      "heightCm": 176,
+      "snapshotScale": {
+        "x": 1.0476,
+        "y": 1.0476,
+        "z": 1.0476
+      },
+      "calibratedScale": {
+        "x": 1.0416,
+        "y": 1.0416,
+        "z": 1.0416
+      },
+      "calibratedHeightUnits": 3.1051,
+      "validationStatus": "missing_asset"
+    },
+    {
+      "castId": "cast_mira",
+      "name": "Mira",
+      "kind": "npc",
+      "bodyProfile": "lumi_default",
+      "heightCm": 163,
+      "snapshotScale": {
+        "x": 0.9702,
+        "y": 0.9702,
+        "z": 0.9702
+      },
+      "calibratedScale": {
+        "x": 0.9539,
+        "y": 0.9539,
+        "z": 0.9539
+      },
+      "calibratedHeightUnits": 2.8758,
+      "validationStatus": "missing_asset"
+    },
+    {
+      "castId": "cast_sinta",
+      "name": "Sinta",
+      "kind": "npc",
+      "bodyProfile": "lumi_default",
+      "heightCm": 168,
+      "snapshotScale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "calibratedScale": {
+        "x": 1.0035,
+        "y": 1.0035,
+        "z": 1.0035
+      },
+      "calibratedHeightUnits": 2.964,
+      "validationStatus": "missing_asset"
+    },
+    {
+      "castId": "cast_bram",
+      "name": "Bram",
+      "kind": "npc",
+      "bodyProfile": "male_r15_blocky",
+      "heightCm": 182,
+      "snapshotScale": {
+        "x": 1.0833,
+        "y": 1.0833,
+        "z": 1.0833
+      },
+      "calibratedScale": {
+        "x": 1.0771,
+        "y": 1.0771,
+        "z": 1.0771
+      },
+      "calibratedHeightUnits": 3.211,
+      "validationStatus": "missing_asset"
+    },
+    {
+      "castId": "cast_jati",
+      "name": "Jati",
+      "kind": "npc",
+      "bodyProfile": "male_r15_blocky",
+      "heightCm": 178,
+      "snapshotScale": {
+        "x": 1.0595,
+        "y": 1.0595,
+        "z": 1.0595
+      },
+      "calibratedScale": {
+        "x": 1.0632,
+        "y": 1.0632,
+        "z": 1.0632
+      },
+      "calibratedHeightUnits": 3.1404,
+      "validationStatus": "missing_asset"
+    },
+    {
+      "castId": "cast_tegar",
+      "name": "Tegar",
+      "kind": "npc",
+      "bodyProfile": "male_r15_blocky",
+      "heightCm": 173,
+      "snapshotScale": {
+        "x": 1.0298,
+        "y": 1.0298,
+        "z": 1.0298
+      },
+      "calibratedScale": {
+        "x": 1.0298,
+        "y": 1.0298,
+        "z": 1.0298
+      },
+      "calibratedHeightUnits": 3.0522,
+      "validationStatus": "missing_asset"
+    },
+    {
+      "castId": "cast_dara",
+      "name": "Dara",
+      "kind": "npc",
+      "bodyProfile": "lumi_default",
+      "heightCm": 162,
+      "snapshotScale": {
+        "x": 0.9643,
+        "y": 0.9643,
+        "z": 0.9643
+      },
+      "calibratedScale": {
+        "x": 0.9481,
+        "y": 0.9481,
+        "z": 0.9481
+      },
+      "calibratedHeightUnits": 2.8581,
+      "validationStatus": "missing_asset"
+    },
+    {
+      "castId": "cast_rafi",
+      "name": "Rafi",
+      "kind": "npc",
+      "bodyProfile": "male_r15_blocky",
+      "heightCm": 180,
+      "snapshotScale": {
+        "x": 1.0714,
+        "y": 1.0714,
+        "z": 1.0714
+      },
+      "calibratedScale": {
+        "x": 1.0534,
+        "y": 1.0534,
+        "z": 1.0534
+      },
+      "calibratedHeightUnits": 3.1757,
+      "validationStatus": "missing_asset"
+    },
+    {
+      "castId": "cast_vina",
+      "name": "Vina",
+      "kind": "npc",
+      "bodyProfile": "lumi_default",
+      "heightCm": 166,
+      "snapshotScale": {
+        "x": 0.9881,
+        "y": 0.9881,
+        "z": 0.9881
+      },
+      "calibratedScale": {
+        "x": 0.9881,
+        "y": 0.9881,
+        "z": 0.9881
+      },
+      "calibratedHeightUnits": 2.9287,
+      "validationStatus": "missing_asset"
+    },
+    {
+      "castId": "cast_nino",
+      "name": "Nino",
+      "kind": "npc",
+      "bodyProfile": "male_r15_blocky",
+      "heightCm": 158,
+      "snapshotScale": {
+        "x": 0.9405,
+        "y": 0.9405,
+        "z": 0.9405
+      },
+      "calibratedScale": {
+        "x": 0.9437,
+        "y": 0.9437,
+        "z": 0.9437
+      },
+      "calibratedHeightUnits": 2.7876,
+      "validationStatus": "missing_asset"
+    }
+  ],
+  "paket02WorldChecks": {
+    "validationReport": {
+      "ok": true,
+      "locationCount": 1,
+      "propDefinitionCount": 14,
+      "propInstanceCount": 30,
+      "propCueCount": 0,
+      "missingAssetCount": 0,
+      "invalidRefCount": 0,
+      "errorCount": 0,
+      "warningCount": 0,
+      "issues": []
+    },
+    "scaleChecks": {
+      "tallestNpcCm": 182,
+      "shortestNpcCm": 158,
+      "doorsVsActors": {
+        "p_home": {
+          "doorCm": "100x210",
+          "clearanceCm": 28
+        },
+        "p_store": {
+          "doorCm": "105x210",
+          "clearanceCm": 28
+        },
+        "p_school": {
+          "doorCm": "190x220",
+          "clearanceCm": 38
+        },
+        "p_hotel": {
+          "doorCm": "200x230",
+          "clearanceCm": 48
+        }
+      },
+      "roadVsTruck": {
+        "roadWidthCm": 700,
+        "truckWidthCm": 230,
+        "clearanceCm": 470
+      },
+      "newCitySeparation": {
+        "p_hotel_new_maxZ": 1875,
+        "p_new_city_minZ": 2100,
+        "gapCm": 225
+      },
+      "roadSpanAlignmentX": {
+        "p_road_old": [
+          -17000,
+          -5000
+        ],
+        "p_road_link": [
+          -3500,
+          4500
+        ],
+        "p_road_new": [
+          5500,
+          17500
+        ]
+      },
+      "newModulesEvaluatedWorldPos": [
+        {
+          "id": "p_new_module_01",
+          "worldPos": {
+            "x": 6500,
+            "y": 0,
+            "z": 2600
+          },
+          "visible": false
+        },
+        {
+          "id": "p_new_module_02",
+          "worldPos": {
+            "x": 8000,
+            "y": 0,
+            "z": 2600
+          },
+          "visible": false
+        },
+        {
+          "id": "p_new_module_03",
+          "worldPos": {
+            "x": 10000,
+            "y": 0,
+            "z": 2700
+          },
+          "visible": false
+        },
+        {
+          "id": "p_new_module_04",
+          "worldPos": {
+            "x": 12500,
+            "y": 0,
+            "z": 2700
+          },
+          "visible": false
+        },
+        {
+          "id": "p_new_module_05",
+          "worldPos": {
+            "x": 14500,
+            "y": 0,
+            "z": 2700
+          },
+          "visible": false
+        },
+        {
+          "id": "p_new_module_06",
+          "worldPos": {
+            "x": 16000,
+            "y": 0,
+            "z": 2700
+          },
+          "visible": false
+        }
+      ]
+    },
+    "groundingOkCount": 30,
+    "groundingFailCount": 0,
+    "nonGlassTransparentCount": 0,
+    "glassPartsCount": 34
+  },
+  "paket02PendingResolvers": [
+    {
+      "propId": "custom_p_terrain",
+      "name": "Lahan lembah kontinu",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_deck",
+      "name": "Platform kota lama",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_home",
+      "name": "Rumah lipat Banu",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_store",
+      "name": "Toko lipat Mira",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_school",
+      "name": "Sekolah lipat",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_hotel",
+      "name": "Hotel lipat tiga bintang",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_hotel_new",
+      "name": "Hotel dipulihkan di lahan baru",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_switch",
+      "name": "Tombol lipat hotel",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_warning",
+      "name": "Papan larangan",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_podium",
+      "name": "Podium wali kota",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_truck",
+      "name": "Truk angkut kotak",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_box_4",
+      "name": "Kotak hotel",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_case",
+      "name": "Koper wali kota",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    },
+    {
+      "propId": "custom_p_new_city",
+      "name": "Platform kota cadangan",
+      "category": "custom_procedural_fold_rig_pending_paket_03",
+      "status": "requires_resolution_parametric_active",
+      "currentRepresentation": "solid_opaque_parametric_parts_in_worldEngine",
+      "notes": "Geometri solid PBR & anchor skala cm sudah terpasang untuk Paket 02; rig artikulasi lipat/panel berengsel penuh & tekstur khusus diselesaikan pada Paket 03."
+    }
+  ]
+}

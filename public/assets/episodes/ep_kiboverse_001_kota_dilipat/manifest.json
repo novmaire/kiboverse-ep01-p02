@@ -1,0 +1,202 @@
+{
+  "schema": "kiboverse-episode-disk-manifest-v1",
+  "episodeId": "ep_kiboverse_001_kota_dilipat",
+  "updatedAt": 1797641684748,
+  "mediaFiles": [],
+  "dependencyManifest": {
+    "schema": "kiboverse-episode-dependency-manifest-v1",
+    "episodeId": "ep_kiboverse_001_kota_dilipat",
+    "draftId": "draft_ep_kiboverse_001_kota_dilipat",
+    "updatedAt": 1797641684620,
+    "subtitleStandard": {
+      "fontFamily": "Poppins",
+      "fontWeight": 800,
+      "fontStyle": "normal",
+      "uppercase": true,
+      "sizePercent": 70,
+      "positionXPercent": 50,
+      "positionYPercent": 75,
+      "textColor": "#FFFFFF",
+      "outlineColor": "#000000",
+      "outlineWidthPx": 4,
+      "outlineOrder": "outer-stroke-first",
+      "shadowEnabled": false,
+      "goldAccentEnabled": false,
+      "backgroundColor": "transparent",
+      "backgroundOpacity": 0,
+      "letterSpacingPx": 0,
+      "timingOffsetSec": 0,
+      "showNarration": true,
+      "showDialogue": true,
+      "mode": "word-by-word",
+      "maxLines": 1,
+      "maxShortWordsPerChunk": 2,
+      "transition": "instant-vo-sync"
+    },
+    "sourceCharacters": [
+      {
+        "castId": "cast_kibo",
+        "name": "Kibo",
+        "kind": "library",
+        "sourceCharacterId": "char-1797480322252-b4imh",
+        "locked": true,
+        "sourceVersion": 2,
+        "validationStatus": "missing_asset"
+      },
+      {
+        "castId": "cast_lumi",
+        "name": "Lumi",
+        "kind": "library",
+        "sourceCharacterId": "builtin-lumi-standar-utama",
+        "locked": true,
+        "sourceVersion": 6,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "cast_banu",
+        "name": "Banu",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "missing_asset"
+      },
+      {
+        "castId": "cast_mira",
+        "name": "Mira",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "missing_asset"
+      },
+      {
+        "castId": "cast_sinta",
+        "name": "Sinta",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "missing_asset"
+      },
+      {
+        "castId": "cast_bram",
+        "name": "Bram",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "missing_asset"
+      },
+      {
+        "castId": "cast_jati",
+        "name": "Jati",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "missing_asset"
+      },
+      {
+        "castId": "cast_tegar",
+        "name": "Tegar",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "missing_asset"
+      },
+      {
+        "castId": "cast_dara",
+        "name": "Dara",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "missing_asset"
+      },
+      {
+        "castId": "cast_rafi",
+        "name": "Rafi",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "missing_asset"
+      },
+      {
+        "castId": "cast_vina",
+        "name": "Vina",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "missing_asset"
+      },
+      {
+        "castId": "cast_nino",
+        "name": "Nino",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "missing_asset"
+      }
+    ],
+    "assetRefs": [
+      {
+        "castId": "cast_kibo",
+        "assetKind": "hair",
+        "assetId": "glb-zip-1797480322061-qhja",
+        "fileName": "Rambut_Perak.glb",
+        "url": "/assets/hair/Rambut_Perak.glb",
+        "version": 2,
+        "fittingSnapshot": {
+          "posX": 0,
+          "posY": 0.07,
+          "posZ": 0,
+          "rotXDeg": 0,
+          "rotYDeg": -10,
+          "rotZDeg": 0,
+          "scale": 1,
+          "scaleX": 0.88,
+          "scaleY": 0.78,
+          "scaleZ": 1
+        },
+        "status": "ready"
+      },
+      {
+        "castId": "cast_lumi",
+        "assetKind": "hair",
+        "assetId": "glb-1797205760610-y9qq4",
+        "fileName": "ponytail_pink.glb",
+        "url": "/assets/characters/builtin-lumi-standar-utama/hair.glb",
+        "version": 2,
+        "fittingSnapshot": {
+          "posX": 0,
+          "posY": 0.23,
+          "posZ": 0,
+          "rotXDeg": 0,
+          "rotYDeg": 0,
+          "rotZDeg": 0,
+          "scale": 1,
+          "scaleX": 0.8,
+          "scaleY": 0.68,
+          "scaleZ": 0.78
+        },
+        "status": "ready"
+      }
+    ],
+    "unresolvedCount": 11,
+    "conflictCount": 0,
+    "mediaAssetIds": [],
+    "coverMediaIds": [],
+    "motionValidation": {
+      "totalMotionCues": 0,
+      "totalExpressionCues": 0,
+      "invalidMotionIds": [],
+      "missingActorRefs": []
+    },
+    "worldAssetRefs": [],
+    "worldValidation": {
+      "locationCount": 1,
+      "propDefinitionCount": 14,
+      "propInstanceCount": 30,
+      "propCueCount": 0,
+      "missingAssetCount": 0,
+      "invalidRefCount": 0,
+      "errorCount": 0,
+      "warningCount": 0
+    }
+  }
+}
