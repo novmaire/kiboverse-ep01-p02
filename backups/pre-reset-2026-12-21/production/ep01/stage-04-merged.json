@@ -1,0 +1,2468 @@
+{
+  "episodeId": "ep_kiboverse_001_kota_dilipat",
+  "stage": "paket_04",
+  "expressionMappingLog": [
+    {
+      "shotId": "shot_01",
+      "actorId": "cast_banu",
+      "sourceExpression": "senang_lembut",
+      "expressionIntent": "senang",
+      "mappedExpressionId": "senang",
+      "intensity": 72,
+      "reason": "senang_lembut not in active 21 presets -> mapped to confirmed senang (soft intensity 72%)"
+    },
+    {
+      "shotId": "shot_02",
+      "actorId": "cast_banu",
+      "sourceExpression": "senang_lembut",
+      "expressionIntent": "senang",
+      "mappedExpressionId": "senang",
+      "intensity": 72,
+      "reason": "senang_lembut not in active 21 presets -> mapped to confirmed senang (soft intensity 72%)"
+    },
+    {
+      "shotId": "shot_03",
+      "actorId": "cast_banu",
+      "sourceExpression": "senang_lembut",
+      "expressionIntent": "senang",
+      "mappedExpressionId": "senang",
+      "intensity": 72,
+      "reason": "senang_lembut not in active 21 presets -> mapped to confirmed senang (soft intensity 72%)"
+    },
+    {
+      "shotId": "shot_04",
+      "actorId": "cast_mira",
+      "sourceExpression": "senang_lembut",
+      "expressionIntent": "senang",
+      "mappedExpressionId": "senang",
+      "intensity": 72,
+      "reason": "senang_lembut not in active 21 presets -> mapped to confirmed senang (soft intensity 72%)"
+    },
+    {
+      "shotId": "shot_05",
+      "actorId": "cast_sinta",
+      "sourceExpression": "senang_lembut",
+      "expressionIntent": "senang",
+      "mappedExpressionId": "senang",
+      "intensity": 72,
+      "reason": "senang_lembut not in active 21 presets -> mapped to confirmed senang (soft intensity 72%)"
+    },
+    {
+      "shotId": "shot_07",
+      "actorId": "cast_rafi",
+      "sourceExpression": "netral",
+      "expressionIntent": "netral",
+      "mappedExpressionId": "netral",
+      "intensity": 100,
+      "reason": "Intentional neutral per storyboard"
+    },
+    {
+      "shotId": "shot_07",
+      "actorId": "cast_vina",
+      "sourceExpression": "senang_lembut",
+      "expressionIntent": "senang",
+      "mappedExpressionId": "senang",
+      "intensity": 72,
+      "reason": "senang_lembut not in active 21 presets -> mapped to confirmed senang (soft intensity 72%)"
+    },
+    {
+      "shotId": "shot_07",
+      "actorId": "cast_nino",
+      "sourceExpression": "senang_lembut",
+      "expressionIntent": "senang",
+      "mappedExpressionId": "senang",
+      "intensity": 72,
+      "reason": "senang_lembut not in active 21 presets -> mapped to confirmed senang (soft intensity 72%)"
+    },
+    {
+      "shotId": "shot_07",
+      "actorId": "cast_dara",
+      "sourceExpression": "senang_lembut",
+      "expressionIntent": "senang",
+      "mappedExpressionId": "senang",
+      "intensity": 72,
+      "reason": "senang_lembut not in active 21 presets -> mapped to confirmed senang (soft intensity 72%)"
+    },
+    {
+      "shotId": "shot_08",
+      "actorId": "cast_bram",
+      "sourceExpression": "netral",
+      "expressionIntent": "serius",
+      "mappedExpressionId": "berbicara",
+      "intensity": 85,
+      "reason": "serius not in active 21 presets -> deliberately mapped to confirmed berbicara (formal podium speech, no silent fallback to netral)"
+    },
+    {
+      "shotId": "shot_08",
+      "actorId": "cast_banu",
+      "sourceExpression": "netral",
+      "expressionIntent": "netral",
+      "mappedExpressionId": "netral",
+      "intensity": 100,
+      "reason": "Intentional neutral per storyboard"
+    },
+    {
+      "shotId": "shot_08",
+      "actorId": "cast_mira",
+      "sourceExpression": "netral",
+      "expressionIntent": "netral",
+      "mappedExpressionId": "netral",
+      "intensity": 100,
+      "reason": "Intentional neutral per storyboard"
+    },
+    {
+      "shotId": "shot_08",
+      "actorId": "cast_sinta",
+      "sourceExpression": "curiga",
+      "expressionIntent": "curiga",
+      "mappedExpressionId": "curiga",
+      "intensity": 80,
+      "reason": "Exact active catalog match (curiga)"
+    },
+    {
+      "shotId": "shot_08",
+      "actorId": "cast_jati",
+      "sourceExpression": "netral",
+      "expressionIntent": "netral",
+      "mappedExpressionId": "netral",
+      "intensity": 100,
+      "reason": "Intentional neutral per storyboard"
+    },
+    {
+      "shotId": "shot_09",
+      "actorId": "cast_banu",
+      "sourceExpression": "netral",
+      "expressionIntent": "netral",
+      "mappedExpressionId": "netral",
+      "intensity": 100,
+      "reason": "Intentional neutral per storyboard"
+    },
+    {
+      "shotId": "shot_09",
+      "actorId": "cast_mira",
+      "sourceExpression": "netral",
+      "expressionIntent": "netral",
+      "mappedExpressionId": "netral",
+      "intensity": 100,
+      "reason": "Intentional neutral per storyboard"
+    },
+    {
+      "shotId": "shot_09",
+      "actorId": "cast_sinta",
+      "sourceExpression": "netral",
+      "expressionIntent": "netral",
+      "mappedExpressionId": "netral",
+      "intensity": 100,
+      "reason": "Intentional neutral per storyboard"
+    }
+  ],
+  "cueSceneMap": {
+    "cue_narr_01": {
+      "sceneId": "scene_01",
+      "shotIds": [
+        "shot_01",
+        "shot_02"
+      ]
+    },
+    "cue_narr_02": {
+      "sceneId": "scene_02",
+      "shotIds": [
+        "shot_03",
+        "shot_04",
+        "shot_05"
+      ]
+    },
+    "cue_narr_03": {
+      "sceneId": "scene_03",
+      "shotIds": [
+        "shot_06",
+        "shot_07"
+      ]
+    },
+    "cue_narr_04": {
+      "sceneId": "scene_04",
+      "shotIds": [
+        "shot_08",
+        "shot_09"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "order": 1,
+      "title": "Hook: rumah melipat",
+      "locationId": "loc_valley",
+      "timeOfDay": "siang",
+      "durationSec": 5,
+      "startTimecode": "",
+      "lightingSpec": {
+        "presetId": "kiboverse_cinematic_natural_hd_v1",
+        "presetVersion": 1,
+        "profileId": "siang_outdoor",
+        "shadows": true
+      },
+      "shots": [
+        {
+          "id": "shot_01",
+          "sceneId": "scene_01",
+          "order": 1,
+          "title": "Rumah melipat",
+          "framing": "wide",
+          "action": "Mulai dengan rumah normal; panel atap mengayun 0-75°, dinding mengartikulasikan; reveal transform jelas. Banu di kiri dengan jarak aman.",
+          "dialogueCue": "Di dunia ini, semua bangunan bisa dilipat",
+          "durationSec": 3,
+          "startTimecode": "",
+          "startSec": 0,
+          "endSec": 3,
+          "castRefs": [
+            "cast_banu"
+          ],
+          "castPlacements": [
+            {
+              "actorId": "cast_banu",
+              "castId": "cast_banu",
+              "positionCm": {
+                "x": -16400,
+                "y": 0,
+                "z": 580
+              },
+              "facingDeg": 45,
+              "yawDeg": 45,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 3,
+              "motionId": "point",
+              "rootMode": "in_place",
+              "expression": "senang",
+              "expressionIntensity": 72,
+              "lookAtTargetCm": {
+                "x": -15800,
+                "y": 265,
+                "z": 1150
+              },
+              "targetPropInstanceId": "p_home",
+              "preserveContinuity": false,
+              "ikContactNotes": "Lengan kanan menunjuk rumah; mata mengikuti gerak panel, senyum kecil."
+            }
+          ],
+          "motionCues": [
+            {
+              "cueId": "mc_shot_01_cast_banu",
+              "actorId": "cast_banu",
+              "motionId": "point",
+              "startSec": 0,
+              "endSec": 3,
+              "speed": 1,
+              "intensity": 1,
+              "loop": false,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "upper_body",
+              "targetRef": {
+                "propInstanceId": "p_home",
+                "targetCm": {
+                  "x": -15800,
+                  "y": 265,
+                  "z": 1150
+                },
+                "hand": "right"
+              },
+              "timeBase": "shot",
+              "shotId": "shot_01"
+            }
+          ],
+          "expressionCues": [
+            {
+              "cueId": "ec_shot_01_cast_banu",
+              "actorId": "cast_banu",
+              "expressionId": "senang",
+              "intensity": 72,
+              "startSec": 0,
+              "endSec": 3,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "lookAtTargetCm": {
+                "x": -15800,
+                "y": 265,
+                "z": 1150
+              },
+              "timeBase": "shot",
+              "shotId": "shot_01"
+            }
+          ],
+          "cameraSpec": {
+            "cameraId": "cam_shot_01",
+            "shotId": "shot_01",
+            "shotType": "wide",
+            "moveType": "dolly_in",
+            "subjectRef": {
+              "kind": "prop",
+              "id": "p_home",
+              "anchorId": null,
+              "positionCm": null,
+              "offsetCm": null
+            },
+            "secondarySubjectRef": {
+              "kind": "actor",
+              "id": "cast_banu",
+              "anchorId": null,
+              "positionCm": null,
+              "offsetCm": null
+            },
+            "positionCm": {
+              "x": -17050,
+              "y": 380,
+              "z": 200
+            },
+            "targetCm": {
+              "x": -15800,
+              "y": 265,
+              "z": 1150
+            },
+            "endPositionCm": {
+              "x": -16850,
+              "y": 340,
+              "z": 330
+            },
+            "lookAtActorId": null,
+            "lookAtPropInstanceId": null,
+            "lookAtOffsetCm": null,
+            "rollDeg": 0,
+            "aspect": 0.5625,
+            "verticalFovDeg": 69.39030706246794,
+            "lensMm": 26,
+            "focalLengthMm": 26,
+            "sensorGateHeightMm": 36,
+            "nearCm": 4,
+            "farCm": 35000,
+            "dof": null,
+            "easing": "ease_in_out",
+            "interpolation": "linear",
+            "followOffsetCm": null,
+            "cutMode": "hard",
+            "blendDurationSec": 0.35
+          },
+          "lightingSpec": {
+            "presetId": "kiboverse_cinematic_natural_hd_v1",
+            "presetVersion": 1,
+            "profileId": "siang_outdoor",
+            "shadows": true
+          },
+          "planning": {
+            "camera": "wide · dolly_in · 26mm",
+            "cameraPos": "(-17050, 380, 200)",
+            "cameraTarget": "(-15800, 265, 1150)",
+            "cameraLensMm": 26,
+            "cameraMotion": "dolly_in",
+            "lightingSummary": "siang_outdoor konsisten tanpa auto-zoom",
+            "continuity": "t=0.35-2.8: p_home rigid panel fold 0->0.9; pivot engsel; collision panel; rumah tanpa occupant.",
+            "ikContactNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale."
+          }
+        },
+        {
+          "id": "shot_02",
+          "sceneId": "scene_01",
+          "order": 2,
+          "title": "Rumah jadi kotak",
+          "framing": "medium",
+          "action": "Cut medium-wide ke kotak di tanah; Banu membungkuk, tidak mengubah skala tubuh.",
+          "dialogueCue": "menjadi sebuah kotak kecil.",
+          "durationSec": 2,
+          "startTimecode": "",
+          "startSec": 3,
+          "endSec": 5,
+          "castRefs": [
+            "cast_banu"
+          ],
+          "castPlacements": [
+            {
+              "actorId": "cast_banu",
+              "castId": "cast_banu",
+              "positionCm": {
+                "x": -16220,
+                "y": 0,
+                "z": 980
+              },
+              "facingDeg": 70,
+              "yawDeg": 70,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 2,
+              "motionId": "bend",
+              "rootMode": "in_place",
+              "expression": "senang",
+              "expressionIntensity": 72,
+              "lookAtTargetCm": {
+                "x": -15800,
+                "y": 35,
+                "z": 1150
+              },
+              "targetPropInstanceId": "p_box_1",
+              "preserveContinuity": false,
+              "ikContactNotes": "Membungkuk dengan lutut, mata ke kotak, alis rileks; tangan belum mengambil."
+            }
+          ],
+          "motionCues": [
+            {
+              "cueId": "mc_shot_02_cast_banu",
+              "actorId": "cast_banu",
+              "motionId": "bend",
+              "startSec": 0,
+              "endSec": 2,
+              "speed": 1,
+              "intensity": 1,
+              "loop": false,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "base",
+              "targetRef": {
+                "propInstanceId": "p_box_1",
+                "targetCm": {
+                  "x": -15800,
+                  "y": 35,
+                  "z": 1150
+                }
+              },
+              "timeBase": "shot",
+              "shotId": "shot_02"
+            }
+          ],
+          "expressionCues": [
+            {
+              "cueId": "ec_shot_02_cast_banu",
+              "actorId": "cast_banu",
+              "expressionId": "senang",
+              "intensity": 72,
+              "startSec": 0,
+              "endSec": 2,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "lookAtTargetCm": {
+                "x": -15800,
+                "y": 35,
+                "z": 1150
+              },
+              "timeBase": "shot",
+              "shotId": "shot_02"
+            }
+          ],
+          "cameraSpec": {
+            "cameraId": "cam_shot_02",
+            "shotId": "shot_02",
+            "shotType": "medium",
+            "moveType": "static",
+            "subjectRef": {
+              "kind": "actor",
+              "id": "cast_banu",
+              "anchorId": null,
+              "positionCm": null,
+              "offsetCm": null
+            },
+            "secondarySubjectRef": {
+              "kind": "prop",
+              "id": "p_box_1",
+              "anchorId": null,
+              "positionCm": null,
+              "offsetCm": null
+            },
+            "positionCm": {
+              "x": -16671,
+              "y": 195,
+              "z": 209
+            },
+            "targetCm": {
+              "x": -15800,
+              "y": 40,
+              "z": 1150
+            },
+            "lookAtActorId": null,
+            "lookAtPropInstanceId": null,
+            "lookAtOffsetCm": null,
+            "rollDeg": 0,
+            "aspect": 0.5625,
+            "verticalFovDeg": 54.43222311461495,
+            "lensMm": 35,
+            "focalLengthMm": 35,
+            "sensorGateHeightMm": 36,
+            "nearCm": 4,
+            "farCm": 35000,
+            "dof": null,
+            "easing": "ease_in_out",
+            "interpolation": "linear",
+            "followOffsetCm": null,
+            "cutMode": "hard",
+            "blendDurationSec": 0.35
+          },
+          "lightingSpec": {
+            "presetId": "kiboverse_cinematic_natural_hd_v1",
+            "presetVersion": 1,
+            "profileId": "siang_outdoor",
+            "shadows": true
+          },
+          "planning": {
+            "camera": "medium · static · 35mm",
+            "cameraPos": "(-16671, 195, 209)",
+            "cameraTarget": "(-15800, 40, 1150)",
+            "cameraLensMm": 35,
+            "cameraMotion": "static",
+            "lightingSummary": "siang_outdoor konsisten tanpa auto-zoom",
+            "continuity": "t=3.0-3.5: p_home hidden setelah panel menutup; p_box_1 visible pada posisi rumah, konversi fantasi. Banu tidak masuk collider.",
+            "ikContactNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale."
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "order": 2,
+      "title": "Kehidupan sehari-hari",
+      "locationId": "loc_valley",
+      "timeOfDay": "siang",
+      "durationSec": 11,
+      "startTimecode": "",
+      "lightingSpec": {
+        "presetId": "kiboverse_cinematic_natural_hd_v1",
+        "presetVersion": 1,
+        "profileId": "siang_outdoor",
+        "shadows": true
+      },
+      "shots": [
+        {
+          "id": "shot_03",
+          "sceneId": "scene_02",
+          "order": 1,
+          "title": "Warga membawa rumah",
+          "framing": "wide",
+          "action": "Banu berjalan santai di trotoar membawa kotak 35 cm; grip dua tangan; kaki menapak.",
+          "dialogueCue": "Orang-orang membawa rumah mereka saat pindah kota.",
+          "durationSec": 4,
+          "startTimecode": "",
+          "startSec": 5,
+          "endSec": 9,
+          "castRefs": [
+            "cast_banu"
+          ],
+          "castPlacements": [
+            {
+              "actorId": "cast_banu",
+              "castId": "cast_banu",
+              "positionCm": {
+                "x": -15750,
+                "y": 0,
+                "z": 500
+              },
+              "facingDeg": 90,
+              "yawDeg": 90,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 4,
+              "motionId": "carry",
+              "rootMode": "in_place",
+              "expression": "senang",
+              "expressionIntensity": 72,
+              "carriedPropRef": "p_box_1",
+              "targetPropInstanceId": "p_box_1",
+              "targetAnchorId": "right",
+              "pathWaypointsCm": [
+                {
+                  "x": -15750,
+                  "y": 0,
+                  "z": 500,
+                  "timeSec": 0,
+                  "yawDeg": 90
+                },
+                {
+                  "x": -15490,
+                  "y": 0,
+                  "z": 500,
+                  "timeSec": 3.8,
+                  "yawDeg": 90
+                }
+              ],
+              "preserveContinuity": false,
+              "ikContactNotes": "Kotak di depan dada, siku menekuk; berjalan 260 cm ke +X dengan langkah sinkron, mata arah jalan."
+            }
+          ],
+          "motionCues": [
+            {
+              "cueId": "mc_shot_03_cast_banu_walk",
+              "actorId": "cast_banu",
+              "motionId": "walk_slow",
+              "startSec": 0,
+              "endSec": 3.8,
+              "speed": 1.18,
+              "intensity": 0.9,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "base",
+              "timeBase": "shot",
+              "shotId": "shot_03"
+            },
+            {
+              "cueId": "mc_shot_03_cast_banu_carry",
+              "actorId": "cast_banu",
+              "motionId": "carry",
+              "startSec": 0,
+              "endSec": 4,
+              "speed": 1,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "upper_body",
+              "targetRef": {
+                "propInstanceId": "p_box_1",
+                "anchorId": "right",
+                "hand": "both"
+              },
+              "timeBase": "shot",
+              "shotId": "shot_03"
+            }
+          ],
+          "expressionCues": [
+            {
+              "cueId": "ec_shot_03_cast_banu",
+              "actorId": "cast_banu",
+              "expressionId": "senang",
+              "intensity": 72,
+              "startSec": 0,
+              "endSec": 4,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "timeBase": "shot",
+              "shotId": "shot_03"
+            }
+          ],
+          "cameraSpec": {
+            "cameraId": "cam_shot_03",
+            "shotId": "shot_03",
+            "shotType": "wide",
+            "moveType": "static",
+            "subjectRef": {
+              "kind": "actor",
+              "id": "cast_banu",
+              "anchorId": null,
+              "positionCm": null,
+              "offsetCm": null
+            },
+            "positionCm": {
+              "x": -15414,
+              "y": 382,
+              "z": -1879
+            },
+            "targetCm": {
+              "x": -15150,
+              "y": 100,
+              "z": 500
+            },
+            "lookAtActorId": null,
+            "lookAtPropInstanceId": null,
+            "lookAtOffsetCm": null,
+            "rollDeg": 0,
+            "aspect": 0.5625,
+            "verticalFovDeg": 58.71550708558255,
+            "lensMm": 32,
+            "focalLengthMm": 32,
+            "sensorGateHeightMm": 36,
+            "nearCm": 4,
+            "farCm": 35000,
+            "dof": null,
+            "easing": "ease_in_out",
+            "interpolation": "linear",
+            "followOffsetCm": null,
+            "cutMode": "hard",
+            "blendDurationSec": 0.35
+          },
+          "lightingSpec": {
+            "presetId": "kiboverse_cinematic_natural_hd_v1",
+            "presetVersion": 1,
+            "profileId": "siang_outdoor",
+            "shadows": true
+          },
+          "planning": {
+            "camera": "wide · static · 32mm",
+            "cameraPos": "(-15414, 382, -1879)",
+            "cameraTarget": "(-15150, 100, 500)",
+            "cameraLensMm": 32,
+            "cameraMotion": "static",
+            "lightingSummary": "siang_outdoor konsisten tanpa auto-zoom",
+            "continuity": "Attach box_1 ke dua grip Banu; root carry path perlu resolver layer walk; posisi akhir (-15490,0,500).",
+            "ikContactNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale."
+          }
+        },
+        {
+          "id": "shot_04",
+          "sceneId": "scene_02",
+          "order": 2,
+          "title": "Toko dalam tas",
+          "framing": "wide",
+          "action": "Mira mengambil kotak toko dengan tenang; detail kanopi mini terlihat; latar toko sudah dilipat.",
+          "dialogueCue": "Pedagang membawa tokonya di dalam tas,",
+          "durationSec": 3.5,
+          "startTimecode": "",
+          "startSec": 9,
+          "endSec": 12.5,
+          "castRefs": [
+            "cast_mira"
+          ],
+          "castPlacements": [
+            {
+              "actorId": "cast_mira",
+              "castId": "cast_mira",
+              "positionCm": {
+                "x": -14050,
+                "y": 0,
+                "z": 1000
+              },
+              "facingDeg": 0,
+              "yawDeg": 0,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 3.5,
+              "motionId": "carry",
+              "rootMode": "in_place",
+              "expression": "senang",
+              "expressionIntensity": 72,
+              "carriedPropRef": "p_box_2",
+              "targetPropInstanceId": "p_box_2",
+              "targetAnchorId": "right",
+              "preserveContinuity": false,
+              "ikContactNotes": "Dua telapak di bawah kotak; bahu rileks; senyum ramah."
+            }
+          ],
+          "motionCues": [
+            {
+              "cueId": "mc_shot_04_cast_mira",
+              "actorId": "cast_mira",
+              "motionId": "carry",
+              "startSec": 0,
+              "endSec": 3.5,
+              "speed": 1,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "upper_body",
+              "targetRef": {
+                "propInstanceId": "p_box_2",
+                "anchorId": "right",
+                "hand": "both"
+              },
+              "timeBase": "shot",
+              "shotId": "shot_04"
+            }
+          ],
+          "expressionCues": [
+            {
+              "cueId": "ec_shot_04_cast_mira",
+              "actorId": "cast_mira",
+              "expressionId": "senang",
+              "intensity": 72,
+              "startSec": 0,
+              "endSec": 3.5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "timeBase": "shot",
+              "shotId": "shot_04"
+            }
+          ],
+          "cameraSpec": {
+            "cameraId": "cam_shot_04",
+            "shotId": "shot_04",
+            "shotType": "wide",
+            "moveType": "static",
+            "subjectRef": {
+              "kind": "actor",
+              "id": "cast_mira",
+              "anchorId": null,
+              "positionCm": null,
+              "offsetCm": null
+            },
+            "positionCm": {
+              "x": -14520,
+              "y": 200,
+              "z": -480
+            },
+            "targetCm": {
+              "x": -14000,
+              "y": 130,
+              "z": 1050
+            },
+            "lookAtActorId": null,
+            "lookAtPropInstanceId": null,
+            "lookAtOffsetCm": null,
+            "rollDeg": 0,
+            "aspect": 0.5625,
+            "verticalFovDeg": 61.92751306414704,
+            "lensMm": 30,
+            "focalLengthMm": 30,
+            "sensorGateHeightMm": 36,
+            "nearCm": 4,
+            "farCm": 35000,
+            "dof": null,
+            "easing": "ease_in_out",
+            "interpolation": "linear",
+            "followOffsetCm": null,
+            "cutMode": "hard",
+            "blendDurationSec": 0.35
+          },
+          "lightingSpec": {
+            "presetId": "kiboverse_cinematic_natural_hd_v1",
+            "presetVersion": 1,
+            "profileId": "siang_outdoor",
+            "shadows": true
+          },
+          "planning": {
+            "camera": "wide · static · 30mm",
+            "cameraPos": "(-14520, 200, -480)",
+            "cameraTarget": "(-14000, 130, 1050)",
+            "cameraLensMm": 30,
+            "cameraMotion": "static",
+            "lightingSummary": "siang_outdoor konsisten tanpa auto-zoom",
+            "continuity": "p_store folded off-screen before shot; p_box_2 visible dan attach ke Mira dalam tas/pegangan.",
+            "ikContactNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale."
+          }
+        },
+        {
+          "id": "shot_05",
+          "sceneId": "scene_02",
+          "order": 3,
+          "title": "Sekolah ikut dilipat",
+          "framing": "wide",
+          "action": "Sekolah dan kotaknya terlihat dalam transisi cepat; Sinta melambaikan tangan ke murid di luar frame.",
+          "dialogueCue": "bahkan sekolah bisa disimpan selama liburan.",
+          "durationSec": 3.5,
+          "startTimecode": "",
+          "startSec": 12.5,
+          "endSec": 16,
+          "castRefs": [
+            "cast_sinta"
+          ],
+          "castPlacements": [
+            {
+              "actorId": "cast_sinta",
+              "castId": "cast_sinta",
+              "positionCm": {
+                "x": -11200,
+                "y": 0,
+                "z": 1250
+              },
+              "facingDeg": 30,
+              "yawDeg": 30,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 3.5,
+              "motionId": "wave",
+              "rootMode": "in_place",
+              "expression": "senang",
+              "expressionIntensity": 72,
+              "preserveContinuity": false,
+              "ikContactNotes": "Lambaian satu tangan, senyum hangat; pandangan ke depan, posisi aman."
+            }
+          ],
+          "motionCues": [
+            {
+              "cueId": "mc_shot_05_cast_sinta",
+              "actorId": "cast_sinta",
+              "motionId": "wave",
+              "startSec": 0,
+              "endSec": 3.5,
+              "speed": 1,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "upper_body",
+              "timeBase": "shot",
+              "shotId": "shot_05"
+            }
+          ],
+          "expressionCues": [
+            {
+              "cueId": "ec_shot_05_cast_sinta",
+              "actorId": "cast_sinta",
+              "expressionId": "senang",
+              "intensity": 72,
+              "startSec": 0,
+              "endSec": 3.5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "timeBase": "shot",
+              "shotId": "shot_05"
+            }
+          ],
+          "cameraSpec": {
+            "cameraId": "cam_shot_05",
+            "shotId": "shot_05",
+            "shotType": "wide",
+            "moveType": "static",
+            "subjectRef": {
+              "kind": "prop",
+              "id": "p_school",
+              "anchorId": null,
+              "positionCm": null,
+              "offsetCm": null
+            },
+            "secondarySubjectRef": {
+              "kind": "actor",
+              "id": "cast_sinta",
+              "anchorId": null,
+              "positionCm": null,
+              "offsetCm": null
+            },
+            "positionCm": {
+              "x": -12152,
+              "y": 364,
+              "z": -589
+            },
+            "targetCm": {
+              "x": -10500,
+              "y": 270,
+              "z": 1850
+            },
+            "lookAtActorId": null,
+            "lookAtPropInstanceId": null,
+            "lookAtOffsetCm": null,
+            "rollDeg": 0,
+            "aspect": 0.5625,
+            "verticalFovDeg": 65.4704525442152,
+            "lensMm": 28,
+            "focalLengthMm": 28,
+            "sensorGateHeightMm": 36,
+            "nearCm": 4,
+            "farCm": 35000,
+            "dof": null,
+            "easing": "ease_in_out",
+            "interpolation": "linear",
+            "followOffsetCm": null,
+            "cutMode": "hard",
+            "blendDurationSec": 0.35
+          },
+          "lightingSpec": {
+            "presetId": "kiboverse_cinematic_natural_hd_v1",
+            "presetVersion": 1,
+            "profileId": "siang_outdoor",
+            "shadows": true
+          },
+          "planning": {
+            "camera": "wide · static · 28mm",
+            "cameraPos": "(-12152, 364, -589)",
+            "cameraTarget": "(-10500, 270, 1850)",
+            "cameraLensMm": 28,
+            "cameraMotion": "static",
+            "lightingSummary": "siang_outdoor konsisten tanpa auto-zoom",
+            "continuity": "Lipatan p_school 0->1; kotak 40 cm menggantikan p_school setelah panel tertutup; Sinta di luar.",
+            "ikContactNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale."
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "order": 3,
+      "title": "Satu aturan utama",
+      "locationId": "loc_valley",
+      "timeOfDay": "siang",
+      "durationSec": 9,
+      "startTimecode": "",
+      "lightingSpec": {
+        "presetId": "kiboverse_cinematic_natural_hd_v1",
+        "presetVersion": 1,
+        "profileId": "siang_outdoor",
+        "shadows": true
+      },
+      "shots": [
+        {
+          "id": "shot_06",
+          "sceneId": "scene_03",
+          "order": 1,
+          "title": "Papan peringatan",
+          "framing": "medium",
+          "action": "Papan larangan jelas terbaca beserta hotel di belakang; tanpa aktor.",
+          "dialogueCue": "Tapi ada satu aturan yang harus dipatuhi semua orang.",
+          "durationSec": 4,
+          "startTimecode": "",
+          "startSec": 16,
+          "endSec": 20,
+          "castRefs": [],
+          "castPlacements": [],
+          "motionCues": [],
+          "expressionCues": [],
+          "cameraSpec": {
+            "cameraId": "cam_shot_06",
+            "shotId": "shot_06",
+            "shotType": "medium",
+            "moveType": "static",
+            "subjectRef": {
+              "kind": "prop",
+              "id": "p_warning",
+              "anchorId": null,
+              "positionCm": null,
+              "offsetCm": null
+            },
+            "positionCm": {
+              "x": -8090,
+              "y": 158,
+              "z": 180
+            },
+            "targetCm": {
+              "x": -7700,
+              "y": 160,
+              "z": 690
+            },
+            "lookAtActorId": null,
+            "lookAtPropInstanceId": null,
+            "lookAtOffsetCm": null,
+            "rollDeg": 0,
+            "aspect": 0.5625,
+            "verticalFovDeg": 48.45549063590834,
+            "lensMm": 40,
+            "focalLengthMm": 40,
+            "sensorGateHeightMm": 36,
+            "nearCm": 4,
+            "farCm": 35000,
+            "dof": null,
+            "easing": "ease_in_out",
+            "interpolation": "linear",
+            "followOffsetCm": null,
+            "cutMode": "hard",
+            "blendDurationSec": 0.35
+          },
+          "lightingSpec": {
+            "presetId": "kiboverse_cinematic_natural_hd_v1",
+            "presetVersion": 1,
+            "profileId": "siang_outdoor",
+            "shadows": true
+          },
+          "planning": {
+            "camera": "medium · static · 40mm",
+            "cameraPos": "(-8090, 158, 180)",
+            "cameraTarget": "(-7700, 160, 690)",
+            "cameraLensMm": 40,
+            "cameraMotion": "static",
+            "lightingSummary": "siang_outdoor konsisten tanpa auto-zoom",
+            "continuity": "Tidak ada state baru.",
+            "ikContactNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale."
+          }
+        },
+        {
+          "id": "shot_07",
+          "sceneId": "scene_03",
+          "order": 2,
+          "title": "Penghuni hotel",
+          "framing": "wide",
+          "action": "Rafi, Vina, Nino berjalan masuk lewat pintu hotel; Dara menyambut di ambang. Jangan menunjukkan lipatan sekarang.",
+          "dialogueCue": "Jangan pernah melipat bangunan yang masih berisi manusia.",
+          "durationSec": 5,
+          "startTimecode": "",
+          "startSec": 20,
+          "endSec": 25,
+          "castRefs": [
+            "cast_rafi",
+            "cast_vina",
+            "cast_nino",
+            "cast_dara"
+          ],
+          "castPlacements": [
+            {
+              "actorId": "cast_rafi",
+              "castId": "cast_rafi",
+              "positionCm": {
+                "x": -6950,
+                "y": 0,
+                "z": 840
+              },
+              "facingDeg": 0,
+              "yawDeg": 0,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 5,
+              "motionId": "walk",
+              "rootMode": "root_motion",
+              "expression": "netral",
+              "expressionIntensity": 100,
+              "pathWaypointsCm": [
+                {
+                  "x": -6950,
+                  "y": 0,
+                  "z": 840,
+                  "timeSec": 0
+                },
+                {
+                  "x": -6920,
+                  "y": 0,
+                  "z": 980,
+                  "timeSec": 4.75
+                }
+              ],
+              "preserveContinuity": false,
+              "ikContactNotes": "Langkah teratur menuju pintu; pandangan depan."
+            },
+            {
+              "actorId": "cast_vina",
+              "castId": "cast_vina",
+              "positionCm": {
+                "x": -6740,
+                "y": 0,
+                "z": 800
+              },
+              "facingDeg": 0,
+              "yawDeg": 0,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 5,
+              "motionId": "walk",
+              "rootMode": "root_motion",
+              "expression": "senang",
+              "expressionIntensity": 72,
+              "pathWaypointsCm": [
+                {
+                  "x": -6740,
+                  "y": 0,
+                  "z": 800,
+                  "timeSec": 0
+                },
+                {
+                  "x": -6740,
+                  "y": 0,
+                  "z": 965,
+                  "timeSec": 4.75
+                }
+              ],
+              "preserveContinuity": false,
+              "ikContactNotes": "Langkah santai dengan tas; senyum ringan."
+            },
+            {
+              "actorId": "cast_nino",
+              "castId": "cast_nino",
+              "positionCm": {
+                "x": -6580,
+                "y": 0,
+                "z": 710
+              },
+              "facingDeg": 0,
+              "yawDeg": 0,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 5,
+              "motionId": "walk",
+              "rootMode": "root_motion",
+              "expression": "senang",
+              "expressionIntensity": 72,
+              "pathWaypointsCm": [
+                {
+                  "x": -6580,
+                  "y": 0,
+                  "z": 710,
+                  "timeSec": 0
+                },
+                {
+                  "x": -6580,
+                  "y": 0,
+                  "z": 980,
+                  "timeSec": 4.75
+                }
+              ],
+              "preserveContinuity": false,
+              "ikContactNotes": "Langkah kecil, pandang ke facade lalu pintu."
+            },
+            {
+              "actorId": "cast_dara",
+              "castId": "cast_dara",
+              "positionCm": {
+                "x": -6800,
+                "y": 0,
+                "z": 992
+              },
+              "facingDeg": 180,
+              "yawDeg": 180,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 5,
+              "motionId": "wave",
+              "rootMode": "in_place",
+              "expression": "senang",
+              "expressionIntensity": 72,
+              "lookAtTargetCm": {
+                "x": -6740,
+                "y": 140,
+                "z": 850
+              },
+              "preserveContinuity": false,
+              "ikContactNotes": "Tangan kanan melambai ke tamu; alis ramah."
+            }
+          ],
+          "motionCues": [
+            {
+              "cueId": "mc_shot_07_cast_rafi",
+              "actorId": "cast_rafi",
+              "motionId": "walk",
+              "startSec": 0,
+              "endSec": 5,
+              "speed": 0.52,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "root_motion",
+              "layer": "base",
+              "timeBase": "shot",
+              "shotId": "shot_07"
+            },
+            {
+              "cueId": "mc_shot_07_cast_vina",
+              "actorId": "cast_vina",
+              "motionId": "walk",
+              "startSec": 0,
+              "endSec": 5,
+              "speed": 0.55,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "root_motion",
+              "layer": "base",
+              "timeBase": "shot",
+              "shotId": "shot_07"
+            },
+            {
+              "cueId": "mc_shot_07_cast_nino",
+              "actorId": "cast_nino",
+              "motionId": "walk",
+              "startSec": 0,
+              "endSec": 5,
+              "speed": 0.7,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "root_motion",
+              "layer": "base",
+              "timeBase": "shot",
+              "shotId": "shot_07"
+            },
+            {
+              "cueId": "mc_shot_07_cast_dara",
+              "actorId": "cast_dara",
+              "motionId": "wave",
+              "startSec": 0,
+              "endSec": 5,
+              "speed": 1,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "upper_body",
+              "targetRef": {
+                "targetCm": {
+                  "x": -6740,
+                  "y": 140,
+                  "z": 850
+                },
+                "hand": "right"
+              },
+              "timeBase": "shot",
+              "shotId": "shot_07"
+            }
+          ],
+          "expressionCues": [
+            {
+              "cueId": "ec_shot_07_cast_rafi",
+              "actorId": "cast_rafi",
+              "expressionId": "netral",
+              "intensity": 100,
+              "startSec": 0,
+              "endSec": 5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "timeBase": "shot",
+              "shotId": "shot_07"
+            },
+            {
+              "cueId": "ec_shot_07_cast_vina",
+              "actorId": "cast_vina",
+              "expressionId": "senang",
+              "intensity": 72,
+              "startSec": 0,
+              "endSec": 5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "timeBase": "shot",
+              "shotId": "shot_07"
+            },
+            {
+              "cueId": "ec_shot_07_cast_nino",
+              "actorId": "cast_nino",
+              "expressionId": "senang",
+              "intensity": 72,
+              "startSec": 0,
+              "endSec": 5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "timeBase": "shot",
+              "shotId": "shot_07"
+            },
+            {
+              "cueId": "ec_shot_07_cast_dara",
+              "actorId": "cast_dara",
+              "expressionId": "senang",
+              "intensity": 72,
+              "startSec": 0,
+              "endSec": 5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "lookAtTargetCm": {
+                "x": -6740,
+                "y": 140,
+                "z": 850
+              },
+              "timeBase": "shot",
+              "shotId": "shot_07"
+            }
+          ],
+          "cameraSpec": {
+            "cameraId": "cam_shot_07",
+            "shotId": "shot_07",
+            "shotType": "wide",
+            "moveType": "static",
+            "subjectRef": {
+              "kind": "prop",
+              "id": "p_hotel",
+              "anchorId": null,
+              "positionCm": null,
+              "offsetCm": null
+            },
+            "positionCm": {
+              "x": -8342,
+              "y": 261,
+              "z": -800
+            },
+            "targetCm": {
+              "x": -6800,
+              "y": 230,
+              "z": 1450
+            },
+            "lookAtActorId": null,
+            "lookAtPropInstanceId": null,
+            "lookAtOffsetCm": null,
+            "rollDeg": 0,
+            "aspect": 0.5625,
+            "verticalFovDeg": 61.92751306414704,
+            "lensMm": 30,
+            "focalLengthMm": 30,
+            "sensorGateHeightMm": 36,
+            "nearCm": 4,
+            "farCm": 35000,
+            "dof": null,
+            "easing": "ease_in_out",
+            "interpolation": "linear",
+            "followOffsetCm": null,
+            "cutMode": "hard",
+            "blendDurationSec": 0.35
+          },
+          "lightingSpec": {
+            "presetId": "kiboverse_cinematic_natural_hd_v1",
+            "presetVersion": 1,
+            "profileId": "siang_outdoor",
+            "shadows": true
+          },
+          "planning": {
+            "camera": "wide · static · 30mm",
+            "cameraPos": "(-8342, 261, -800)",
+            "cameraTarget": "(-6800, 230, 1450)",
+            "cameraLensMm": 30,
+            "cameraMotion": "static",
+            "lightingSummary": "siang_outdoor konsisten tanpa auto-zoom",
+            "continuity": "Pada akhir shot, empat aktor masuk/berada di ruang hotel; occupancy tetap 4; bukan scale-down manusia.",
+            "ikContactNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale."
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "order": 4,
+      "title": "Pengumuman relokasi",
+      "locationId": "loc_valley",
+      "timeOfDay": "siang",
+      "durationSec": 10,
+      "startTimecode": "",
+      "lightingSpec": {
+        "presetId": "kiboverse_cinematic_natural_hd_v1",
+        "presetVersion": 1,
+        "profileId": "siang_outdoor",
+        "shadows": true
+      },
+      "shots": [
+        {
+          "id": "shot_08",
+          "sceneId": "scene_04",
+          "order": 1,
+          "title": "Wali kota mengumumkan",
+          "framing": "wide",
+          "action": "Bram di podium; Banu, Mira, Sinta dan Jati menyimak, masing-masing pose berbeda.",
+          "dialogueCue": "Suatu hari, pemerintah mengumumkan bahwa seluruh kota akan dipindahkan",
+          "durationSec": 5,
+          "startTimecode": "",
+          "startSec": 25,
+          "endSec": 30,
+          "castRefs": [
+            "cast_bram",
+            "cast_banu",
+            "cast_mira",
+            "cast_sinta",
+            "cast_jati"
+          ],
+          "castPlacements": [
+            {
+              "actorId": "cast_bram",
+              "castId": "cast_bram",
+              "positionCm": {
+                "x": -12300,
+                "y": 0,
+                "z": -1380
+              },
+              "facingDeg": 180,
+              "yawDeg": 180,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 5,
+              "motionId": "talk",
+              "rootMode": "in_place",
+              "expression": "berbicara",
+              "expressionIntensity": 85,
+              "lookAtTargetCm": {
+                "x": -12300,
+                "y": 145,
+                "z": -1950
+              },
+              "targetPropInstanceId": "p_podium",
+              "preserveContinuity": false,
+              "ikContactNotes": "Kepala tegak; telapak tangan terbuka ke kerumunan, mata fokus, bibir bergerak sesuai gesture; VO utama tetap Kibo."
+            },
+            {
+              "actorId": "cast_banu",
+              "castId": "cast_banu",
+              "positionCm": {
+                "x": -12600,
+                "y": 0,
+                "z": -1900
+              },
+              "facingDeg": 0,
+              "yawDeg": 0,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 5,
+              "motionId": "idle",
+              "rootMode": "in_place",
+              "expression": "netral",
+              "expressionIntensity": 100,
+              "lookAtTargetCm": {
+                "x": -12300,
+                "y": 155,
+                "z": -1380
+              },
+              "preserveContinuity": false,
+              "ikContactNotes": "Tatap podium, tangan rileks."
+            },
+            {
+              "actorId": "cast_mira",
+              "castId": "cast_mira",
+              "positionCm": {
+                "x": -12400,
+                "y": 0,
+                "z": -2070
+              },
+              "facingDeg": 0,
+              "yawDeg": 0,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 5,
+              "motionId": "nod",
+              "rootMode": "in_place",
+              "expression": "netral",
+              "expressionIntensity": 100,
+              "lookAtTargetCm": {
+                "x": -12300,
+                "y": 155,
+                "z": -1380
+              },
+              "preserveContinuity": false,
+              "ikContactNotes": "Mengangguk singkat, alis normal."
+            },
+            {
+              "actorId": "cast_sinta",
+              "castId": "cast_sinta",
+              "positionCm": {
+                "x": -12180,
+                "y": 0,
+                "z": -1970
+              },
+              "facingDeg": 0,
+              "yawDeg": 0,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 5,
+              "motionId": "cross_arms",
+              "rootMode": "in_place",
+              "expression": "curiga",
+              "expressionIntensity": 80,
+              "lookAtTargetCm": {
+                "x": -12300,
+                "y": 155,
+                "z": -1380
+              },
+              "preserveContinuity": false,
+              "ikContactNotes": "Lengan lipat, pandangan fokus; sedikit kerut alis."
+            },
+            {
+              "actorId": "cast_jati",
+              "castId": "cast_jati",
+              "positionCm": {
+                "x": -11970,
+                "y": 0,
+                "z": -1900
+              },
+              "facingDeg": 340,
+              "yawDeg": 340,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 5,
+              "motionId": "idle",
+              "rootMode": "in_place",
+              "expression": "netral",
+              "expressionIntensity": 100,
+              "lookAtTargetCm": {
+                "x": -12300,
+                "y": 155,
+                "z": -1380
+              },
+              "preserveContinuity": false,
+              "ikContactNotes": "Berdiri siap, mata ke Bram."
+            }
+          ],
+          "motionCues": [
+            {
+              "cueId": "mc_shot_08_cast_bram",
+              "actorId": "cast_bram",
+              "motionId": "talk",
+              "startSec": 0,
+              "endSec": 5,
+              "speed": 1,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "upper_body",
+              "targetRef": {
+                "propInstanceId": "p_podium",
+                "targetCm": {
+                  "x": -12300,
+                  "y": 145,
+                  "z": -1950
+                }
+              },
+              "timeBase": "shot",
+              "shotId": "shot_08"
+            },
+            {
+              "cueId": "mc_shot_08_cast_banu",
+              "actorId": "cast_banu",
+              "motionId": "idle",
+              "startSec": 0,
+              "endSec": 5,
+              "speed": 1,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "base",
+              "targetRef": {
+                "targetCm": {
+                  "x": -12300,
+                  "y": 155,
+                  "z": -1380
+                }
+              },
+              "timeBase": "shot",
+              "shotId": "shot_08"
+            },
+            {
+              "cueId": "mc_shot_08_cast_mira",
+              "actorId": "cast_mira",
+              "motionId": "nod",
+              "startSec": 0,
+              "endSec": 5,
+              "speed": 1,
+              "intensity": 1,
+              "loop": false,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "head_only",
+              "targetRef": {
+                "targetCm": {
+                  "x": -12300,
+                  "y": 155,
+                  "z": -1380
+                }
+              },
+              "timeBase": "shot",
+              "shotId": "shot_08"
+            },
+            {
+              "cueId": "mc_shot_08_cast_sinta",
+              "actorId": "cast_sinta",
+              "motionId": "cross_arms",
+              "startSec": 0,
+              "endSec": 5,
+              "speed": 1,
+              "intensity": 1,
+              "loop": false,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "upper_body",
+              "targetRef": {
+                "targetCm": {
+                  "x": -12300,
+                  "y": 155,
+                  "z": -1380
+                }
+              },
+              "timeBase": "shot",
+              "shotId": "shot_08"
+            },
+            {
+              "cueId": "mc_shot_08_cast_jati",
+              "actorId": "cast_jati",
+              "motionId": "idle",
+              "startSec": 0,
+              "endSec": 5,
+              "speed": 1,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "base",
+              "targetRef": {
+                "targetCm": {
+                  "x": -12300,
+                  "y": 155,
+                  "z": -1380
+                }
+              },
+              "timeBase": "shot",
+              "shotId": "shot_08"
+            }
+          ],
+          "expressionCues": [
+            {
+              "cueId": "ec_shot_08_cast_bram",
+              "actorId": "cast_bram",
+              "expressionId": "berbicara",
+              "intensity": 85,
+              "startSec": 0,
+              "endSec": 5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "lookAtTargetCm": {
+                "x": -12300,
+                "y": 145,
+                "z": -1950
+              },
+              "timeBase": "shot",
+              "shotId": "shot_08"
+            },
+            {
+              "cueId": "ec_shot_08_cast_banu",
+              "actorId": "cast_banu",
+              "expressionId": "netral",
+              "intensity": 100,
+              "startSec": 0,
+              "endSec": 5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "lookAtTargetCm": {
+                "x": -12300,
+                "y": 155,
+                "z": -1380
+              },
+              "timeBase": "shot",
+              "shotId": "shot_08"
+            },
+            {
+              "cueId": "ec_shot_08_cast_mira",
+              "actorId": "cast_mira",
+              "expressionId": "netral",
+              "intensity": 100,
+              "startSec": 0,
+              "endSec": 5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "lookAtTargetCm": {
+                "x": -12300,
+                "y": 155,
+                "z": -1380
+              },
+              "timeBase": "shot",
+              "shotId": "shot_08"
+            },
+            {
+              "cueId": "ec_shot_08_cast_sinta",
+              "actorId": "cast_sinta",
+              "expressionId": "curiga",
+              "intensity": 80,
+              "startSec": 0,
+              "endSec": 5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "lookAtTargetCm": {
+                "x": -12300,
+                "y": 155,
+                "z": -1380
+              },
+              "timeBase": "shot",
+              "shotId": "shot_08"
+            },
+            {
+              "cueId": "ec_shot_08_cast_jati",
+              "actorId": "cast_jati",
+              "expressionId": "netral",
+              "intensity": 100,
+              "startSec": 0,
+              "endSec": 5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "lookAtTargetCm": {
+                "x": -12300,
+                "y": 155,
+                "z": -1380
+              },
+              "timeBase": "shot",
+              "shotId": "shot_08"
+            }
+          ],
+          "cameraSpec": {
+            "cameraId": "cam_shot_08",
+            "shotId": "shot_08",
+            "shotType": "wide",
+            "moveType": "static",
+            "subjectRef": {
+              "kind": "actor",
+              "id": "cast_bram",
+              "anchorId": null,
+              "positionCm": null,
+              "offsetCm": null
+            },
+            "positionCm": {
+              "x": -13181,
+              "y": 334,
+              "z": -3477
+            },
+            "targetCm": {
+              "x": -12300,
+              "y": 140,
+              "z": -1450
+            },
+            "lookAtActorId": null,
+            "lookAtPropInstanceId": null,
+            "lookAtOffsetCm": null,
+            "rollDeg": 0,
+            "aspect": 0.5625,
+            "verticalFovDeg": 58.71550708558255,
+            "lensMm": 32,
+            "focalLengthMm": 32,
+            "sensorGateHeightMm": 36,
+            "nearCm": 4,
+            "farCm": 35000,
+            "dof": null,
+            "easing": "ease_in_out",
+            "interpolation": "linear",
+            "followOffsetCm": null,
+            "cutMode": "hard",
+            "blendDurationSec": 0.35
+          },
+          "lightingSpec": {
+            "presetId": "kiboverse_cinematic_natural_hd_v1",
+            "presetVersion": 1,
+            "profileId": "siang_outdoor",
+            "shadows": true
+          },
+          "planning": {
+            "camera": "wide · static · 32mm",
+            "cameraPos": "(-13181, 334, -3477)",
+            "cameraTarget": "(-12300, 140, -1450)",
+            "cameraLensMm": 32,
+            "cameraMotion": "static",
+            "lightingSummary": "siang_outdoor konsisten tanpa auto-zoom",
+            "continuity": "Tidak ada state baru.",
+            "ikContactNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale."
+          }
+        },
+        {
+          "id": "shot_09",
+          "sceneId": "scene_04",
+          "order": 2,
+          "title": "Persiapan seluruh kota",
+          "framing": "establishing",
+          "action": "Wide kota; warga berpindah ke area pengemasan, beberapa modul bangunan kosong terlihat terlipat, latar masih utuh.",
+          "dialogueCue": "ke lokasi baru karena akan dibangun sebuah danau. Semua orang mulai berkemas.",
+          "durationSec": 5,
+          "startTimecode": "",
+          "startSec": 30,
+          "endSec": 35,
+          "castRefs": [
+            "cast_banu",
+            "cast_mira",
+            "cast_sinta"
+          ],
+          "castPlacements": [
+            {
+              "actorId": "cast_banu",
+              "castId": "cast_banu",
+              "positionCm": {
+                "x": -14900,
+                "y": 0,
+                "z": 510
+              },
+              "facingDeg": 90,
+              "yawDeg": 90,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 5,
+              "motionId": "carry",
+              "rootMode": "in_place",
+              "expression": "netral",
+              "expressionIntensity": 100,
+              "carriedPropRef": "p_box_1",
+              "targetPropInstanceId": "p_box_1",
+              "targetAnchorId": "right",
+              "preserveContinuity": false,
+              "ikContactNotes": "Bawa kotak rumah; jalur bebas."
+            },
+            {
+              "actorId": "cast_mira",
+              "castId": "cast_mira",
+              "positionCm": {
+                "x": -14600,
+                "y": 0,
+                "z": 510
+              },
+              "facingDeg": 90,
+              "yawDeg": 90,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 5,
+              "motionId": "walk",
+              "rootMode": "root_motion",
+              "expression": "netral",
+              "expressionIntensity": 100,
+              "pathWaypointsCm": [
+                {
+                  "x": -14600,
+                  "z": 510,
+                  "timeSec": 0
+                },
+                {
+                  "x": -14340,
+                  "z": 510,
+                  "timeSec": 4.75
+                }
+              ],
+              "preserveContinuity": false,
+              "ikContactNotes": "Berjalan 260 cm ke +X setelah menaruh toko."
+            },
+            {
+              "actorId": "cast_sinta",
+              "castId": "cast_sinta",
+              "positionCm": {
+                "x": -10900,
+                "y": 0,
+                "z": 600
+              },
+              "facingDeg": 90,
+              "yawDeg": 90,
+              "visible": true,
+              "visibleFromSec": 0,
+              "visibleToSec": 5,
+              "motionId": "carry",
+              "rootMode": "in_place",
+              "expression": "netral",
+              "expressionIntensity": 100,
+              "carriedPropRef": "p_box_3",
+              "targetPropInstanceId": "p_box_3",
+              "targetAnchorId": "right",
+              "preserveContinuity": false,
+              "ikContactNotes": "Membawa kotak sekolah, pandang jalan."
+            }
+          ],
+          "motionCues": [
+            {
+              "cueId": "mc_shot_09_cast_banu",
+              "actorId": "cast_banu",
+              "motionId": "carry",
+              "startSec": 0,
+              "endSec": 5,
+              "speed": 1,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "upper_body",
+              "targetRef": {
+                "propInstanceId": "p_box_1",
+                "anchorId": "right",
+                "hand": "both"
+              },
+              "timeBase": "shot",
+              "shotId": "shot_09"
+            },
+            {
+              "cueId": "mc_shot_09_cast_mira",
+              "actorId": "cast_mira",
+              "motionId": "walk",
+              "startSec": 0,
+              "endSec": 5,
+              "speed": 0.5,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "root_motion",
+              "layer": "base",
+              "timeBase": "shot",
+              "shotId": "shot_09"
+            },
+            {
+              "cueId": "mc_shot_09_cast_sinta",
+              "actorId": "cast_sinta",
+              "motionId": "carry",
+              "startSec": 0,
+              "endSec": 5,
+              "speed": 1,
+              "intensity": 1,
+              "loop": true,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "rootMode": "in_place",
+              "layer": "upper_body",
+              "targetRef": {
+                "propInstanceId": "p_box_3",
+                "anchorId": "right",
+                "hand": "both"
+              },
+              "timeBase": "shot",
+              "shotId": "shot_09"
+            }
+          ],
+          "expressionCues": [
+            {
+              "cueId": "ec_shot_09_cast_banu",
+              "actorId": "cast_banu",
+              "expressionId": "netral",
+              "intensity": 100,
+              "startSec": 0,
+              "endSec": 5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "timeBase": "shot",
+              "shotId": "shot_09"
+            },
+            {
+              "cueId": "ec_shot_09_cast_mira",
+              "actorId": "cast_mira",
+              "expressionId": "netral",
+              "intensity": 100,
+              "startSec": 0,
+              "endSec": 5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "timeBase": "shot",
+              "shotId": "shot_09"
+            },
+            {
+              "cueId": "ec_shot_09_cast_sinta",
+              "actorId": "cast_sinta",
+              "expressionId": "netral",
+              "intensity": 100,
+              "startSec": 0,
+              "endSec": 5,
+              "blendInSec": 0.18,
+              "blendOutSec": 0.18,
+              "timeBase": "shot",
+              "shotId": "shot_09"
+            }
+          ],
+          "cameraSpec": {
+            "cameraId": "cam_shot_09",
+            "shotId": "shot_09",
+            "shotType": "establishing",
+            "moveType": "pan",
+            "subjectRef": {
+              "kind": "prop",
+              "id": "p_deck",
+              "anchorId": null,
+              "positionCm": null,
+              "offsetCm": null
+            },
+            "positionCm": {
+              "x": -11000,
+              "y": 5629,
+              "z": -23686
+            },
+            "targetCm": {
+              "x": -11000,
+              "y": 300,
+              "z": 0
+            },
+            "endPositionCm": {
+              "x": -11000,
+              "y": 5675,
+              "z": -22558
+            },
+            "endTargetCm": {
+              "x": -11000,
+              "y": 300,
+              "z": 0
+            },
+            "lookAtActorId": null,
+            "lookAtPropInstanceId": null,
+            "lookAtOffsetCm": null,
+            "rollDeg": 0,
+            "aspect": 0.5625,
+            "verticalFovDeg": 83.97442499163331,
+            "lensMm": 20,
+            "focalLengthMm": 20,
+            "sensorGateHeightMm": 36,
+            "nearCm": 4,
+            "farCm": 55000,
+            "dof": null,
+            "easing": "ease_in_out",
+            "interpolation": "linear",
+            "followOffsetCm": null,
+            "cutMode": "hard",
+            "blendDurationSec": 0.35
+          },
+          "lightingSpec": {
+            "presetId": "kiboverse_cinematic_natural_hd_v1",
+            "presetVersion": 1,
+            "profileId": "siang_outdoor",
+            "shadows": true
+          },
+          "planning": {
+            "camera": "establishing · pan · 20mm",
+            "cameraPos": "(-11000, 5629, -23686)",
+            "cameraTarget": "(-11000, 300, 0)",
+            "cameraLensMm": 20,
+            "cameraMotion": "pan",
+            "lightingSummary": "siang_outdoor konsisten tanpa auto-zoom",
+            "continuity": "Atur beberapa bangunan latar lama status empty; tidak melipat hotel karena penghuni. Box_1/2/3 berpindah dengan pemilik atau ditaruh di titik muat.",
+            "ikContactNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale."
+          }
+        }
+      ]
+    }
+  ],
+  "propCues": [
+    {
+      "cueId": "pc_s01_p_home_fold_01",
+      "targetInstanceId": "p_home",
+      "sceneId": "scene_01",
+      "shotId": "shot_01",
+      "timeBase": "episode",
+      "operation": "fold",
+      "startSec": 0.35,
+      "endSec": 2.8,
+      "from": 0,
+      "to": 0.9,
+      "easing": "linear",
+      "ikEnabled": false,
+      "finalState": {
+        "visible": true,
+        "foldRatio": 0.9,
+        "custom": {
+          "foldState": "folding",
+          "foldRatio": 0.9
+        }
+      }
+    },
+    {
+      "cueId": "pc_s02_p_box_1_move",
+      "targetInstanceId": "p_box_1",
+      "sceneId": "scene_01",
+      "shotId": "shot_02",
+      "timeBase": "episode",
+      "operation": "move",
+      "startSec": 2.9,
+      "endSec": 2.95,
+      "easing": "step",
+      "ikEnabled": false,
+      "targetPositionCm": {
+        "x": -15800,
+        "y": 0,
+        "z": 1150
+      },
+      "targetRotationDeg": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "cueId": "pc_s02_p_home_fold_02",
+      "targetInstanceId": "p_home",
+      "sceneId": "scene_01",
+      "shotId": "shot_02",
+      "timeBase": "episode",
+      "operation": "fold",
+      "startSec": 3,
+      "endSec": 3.4,
+      "from": 0.9,
+      "to": 1,
+      "easing": "ease_in_out",
+      "ikEnabled": false,
+      "finalState": {
+        "foldRatio": 1,
+        "compactRatio": 1,
+        "custom": {
+          "foldState": "closed",
+          "foldRatio": 1
+        }
+      }
+    },
+    {
+      "cueId": "pc_s02_p_home_hide",
+      "targetInstanceId": "p_home",
+      "sceneId": "scene_01",
+      "shotId": "shot_02",
+      "timeBase": "episode",
+      "operation": "visibility",
+      "startSec": 3.4,
+      "endSec": 3.41,
+      "contactTimeSec": 3.4,
+      "visibility": false,
+      "ikEnabled": false,
+      "finalState": {
+        "visible": false,
+        "foldRatio": 1,
+        "compactRatio": 1,
+        "custom": {
+          "foldState": "closed",
+          "foldRatio": 1
+        }
+      }
+    },
+    {
+      "cueId": "pc_s02_p_box_1_show",
+      "targetInstanceId": "p_box_1",
+      "sceneId": "scene_01",
+      "shotId": "shot_02",
+      "timeBase": "episode",
+      "operation": "visibility",
+      "startSec": 3.4,
+      "endSec": 3.41,
+      "contactTimeSec": 3.4,
+      "visibility": true,
+      "ikEnabled": false,
+      "finalState": {
+        "visible": true,
+        "custom": {
+          "sourceProp": "p_home",
+          "owner": "cast_banu"
+        }
+      }
+    },
+    {
+      "cueId": "pc_s03_p_box_1_attach_banu",
+      "targetInstanceId": "p_box_1",
+      "sceneId": "scene_02",
+      "shotId": "shot_03",
+      "timeBase": "episode",
+      "operation": "attach",
+      "startSec": 5,
+      "endSec": 5.05,
+      "contactTimeSec": 5,
+      "actorId": "cast_banu",
+      "hand": "right",
+      "anchorId": "right",
+      "ikEnabled": false,
+      "finalState": {
+        "visible": true,
+        "ownerActorId": "cast_banu",
+        "ownerHand": "right"
+      }
+    },
+    {
+      "cueId": "pc_s04_p_store_folded",
+      "targetInstanceId": "p_store",
+      "sceneId": "scene_02",
+      "shotId": "shot_04",
+      "timeBase": "episode",
+      "operation": "fold",
+      "startSec": 8.95,
+      "endSec": 8.98,
+      "from": 0,
+      "to": 1,
+      "easing": "step",
+      "ikEnabled": false,
+      "finalState": {
+        "foldRatio": 1,
+        "compactRatio": 1,
+        "custom": {
+          "foldState": "closed",
+          "foldRatio": 1
+        }
+      }
+    },
+    {
+      "cueId": "pc_s04_p_store_hide",
+      "targetInstanceId": "p_store",
+      "sceneId": "scene_02",
+      "shotId": "shot_04",
+      "timeBase": "episode",
+      "operation": "visibility",
+      "startSec": 8.98,
+      "endSec": 8.99,
+      "contactTimeSec": 8.98,
+      "visibility": false,
+      "ikEnabled": false,
+      "finalState": {
+        "visible": false,
+        "foldRatio": 1,
+        "compactRatio": 1,
+        "custom": {
+          "foldState": "closed",
+          "foldRatio": 1
+        }
+      }
+    },
+    {
+      "cueId": "pc_s04_p_box_2_move",
+      "targetInstanceId": "p_box_2",
+      "sceneId": "scene_02",
+      "shotId": "shot_04",
+      "timeBase": "episode",
+      "operation": "move",
+      "startSec": 8.9,
+      "endSec": 8.95,
+      "easing": "step",
+      "ikEnabled": false,
+      "targetPositionCm": {
+        "x": -14050,
+        "y": 0,
+        "z": 1000
+      },
+      "targetRotationDeg": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "cueId": "pc_s04_p_box_2_show",
+      "targetInstanceId": "p_box_2",
+      "sceneId": "scene_02",
+      "shotId": "shot_04",
+      "timeBase": "episode",
+      "operation": "visibility",
+      "startSec": 8.98,
+      "endSec": 8.99,
+      "contactTimeSec": 8.98,
+      "visibility": true,
+      "ikEnabled": false,
+      "finalState": {
+        "visible": true,
+        "custom": {
+          "sourceProp": "p_store",
+          "owner": "cast_mira"
+        }
+      }
+    },
+    {
+      "cueId": "pc_s04_p_box_2_attach_mira",
+      "targetInstanceId": "p_box_2",
+      "sceneId": "scene_02",
+      "shotId": "shot_04",
+      "timeBase": "episode",
+      "operation": "attach",
+      "startSec": 9,
+      "endSec": 9.05,
+      "contactTimeSec": 9,
+      "actorId": "cast_mira",
+      "hand": "right",
+      "anchorId": "right",
+      "ikEnabled": false,
+      "finalState": {
+        "visible": true,
+        "ownerActorId": "cast_mira",
+        "ownerHand": "right"
+      }
+    },
+    {
+      "cueId": "pc_s05_p_box_3_move",
+      "targetInstanceId": "p_box_3",
+      "sceneId": "scene_02",
+      "shotId": "shot_05",
+      "timeBase": "episode",
+      "operation": "move",
+      "startSec": 14.7,
+      "endSec": 14.75,
+      "easing": "step",
+      "ikEnabled": false,
+      "targetPositionCm": {
+        "x": -10500,
+        "y": 0,
+        "z": 1850
+      },
+      "targetRotationDeg": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "cueId": "pc_s05_p_school_fold",
+      "targetInstanceId": "p_school",
+      "sceneId": "scene_02",
+      "shotId": "shot_05",
+      "timeBase": "episode",
+      "operation": "fold",
+      "startSec": 12.6,
+      "endSec": 14.8,
+      "from": 0,
+      "to": 1,
+      "easing": "linear",
+      "ikEnabled": false,
+      "finalState": {
+        "foldRatio": 1,
+        "compactRatio": 1,
+        "custom": {
+          "foldState": "closed",
+          "foldRatio": 1
+        }
+      }
+    },
+    {
+      "cueId": "pc_s05_p_school_hide",
+      "targetInstanceId": "p_school",
+      "sceneId": "scene_02",
+      "shotId": "shot_05",
+      "timeBase": "episode",
+      "operation": "visibility",
+      "startSec": 14.8,
+      "endSec": 14.81,
+      "contactTimeSec": 14.8,
+      "visibility": false,
+      "ikEnabled": false,
+      "finalState": {
+        "visible": false,
+        "foldRatio": 1,
+        "compactRatio": 1,
+        "custom": {
+          "foldState": "closed",
+          "foldRatio": 1
+        }
+      }
+    },
+    {
+      "cueId": "pc_s05_p_box_3_show",
+      "targetInstanceId": "p_box_3",
+      "sceneId": "scene_02",
+      "shotId": "shot_05",
+      "timeBase": "episode",
+      "operation": "visibility",
+      "startSec": 14.8,
+      "endSec": 14.81,
+      "contactTimeSec": 14.8,
+      "visibility": true,
+      "ikEnabled": false,
+      "finalState": {
+        "visible": true,
+        "custom": {
+          "sourceProp": "p_school",
+          "owner": "cast_sinta"
+        }
+      }
+    },
+    {
+      "cueId": "pc_s09_p_old_module_01_empty",
+      "targetInstanceId": "p_old_module_01",
+      "sceneId": "scene_04",
+      "shotId": "shot_09",
+      "timeBase": "episode",
+      "operation": "set_state",
+      "startSec": 30,
+      "endSec": 30.05,
+      "contactTimeSec": 30,
+      "ikEnabled": false,
+      "finalState": {
+        "custom": {
+          "status": "empty",
+          "occupantCount": 0
+        }
+      }
+    },
+    {
+      "cueId": "pc_s09_p_box_2_detach_mira",
+      "targetInstanceId": "p_box_2",
+      "sceneId": "scene_04",
+      "shotId": "shot_09",
+      "timeBase": "episode",
+      "operation": "detach",
+      "startSec": 30,
+      "endSec": 30.05,
+      "contactTimeSec": 30,
+      "ikEnabled": false,
+      "targetPositionCm": {
+        "x": -14680,
+        "y": 0,
+        "z": 510
+      },
+      "targetRotationDeg": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "finalState": {
+        "visible": true,
+        "ownerActorId": null,
+        "ownerHand": null
+      }
+    },
+    {
+      "cueId": "pc_s09_p_box_3_attach_sinta",
+      "targetInstanceId": "p_box_3",
+      "sceneId": "scene_04",
+      "shotId": "shot_09",
+      "timeBase": "episode",
+      "operation": "attach",
+      "startSec": 30,
+      "endSec": 30.05,
+      "contactTimeSec": 30,
+      "actorId": "cast_sinta",
+      "hand": "right",
+      "anchorId": "right",
+      "ikEnabled": false,
+      "finalState": {
+        "visible": true,
+        "ownerActorId": "cast_sinta",
+        "ownerHand": "right"
+      }
+    }
+  ],
+  "narrationCueCount": 12
+}

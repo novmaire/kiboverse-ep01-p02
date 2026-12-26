@@ -676,7 +676,7 @@ export function PemutarView({
                     </p>
                     <p className="text-xs text-[#F4F3EF]">Belum ada storyboard</p>
                     <p className="text-[11px] text-[#8C8B86]">
-                      Tambahkan adegan/shot atau impor JSON pada tab Storyboard.
+                      Susun episode melalui instruksi chat atau tambahkan adegan/shot pada tab Storyboard.
                     </p>
                   </>
                 ) : (

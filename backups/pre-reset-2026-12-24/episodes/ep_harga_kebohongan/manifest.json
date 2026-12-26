@@ -1,0 +1,218 @@
+{
+  "schema": "kiboverse-episode-disk-manifest-v1",
+  "episodeId": "ep_harga_kebohongan",
+  "updatedAt": 1797921992027,
+  "mediaFiles": [],
+  "dependencyManifest": {
+    "schema": "kiboverse-episode-dependency-manifest-v1",
+    "episodeId": "ep_harga_kebohongan",
+    "draftId": "draft_harga_kebohongan_v1",
+    "updatedAt": 1797921992040,
+    "subtitleStandard": {
+      "fontFamily": "Poppins",
+      "fontWeight": 800,
+      "fontStyle": "normal",
+      "uppercase": true,
+      "sizePercent": 70,
+      "positionXPercent": 50,
+      "positionYPercent": 75,
+      "textColor": "#FFFFFF",
+      "outlineColor": "#000000",
+      "outlineWidthPx": 4,
+      "outlineOrder": "outer-stroke-first",
+      "shadowEnabled": false,
+      "goldAccentEnabled": false,
+      "backgroundColor": "transparent",
+      "backgroundOpacity": 0,
+      "letterSpacingPx": 0,
+      "timingOffsetSec": 0,
+      "showNarration": true,
+      "showDialogue": true,
+      "mode": "word-by-word",
+      "maxLines": 2,
+      "maxShortWordsPerChunk": 2,
+      "transition": "instant-vo-sync"
+    },
+    "sourceCharacters": [
+      {
+        "castId": "char-1797480322252-b4imh",
+        "name": "Kibo",
+        "kind": "library",
+        "sourceCharacterId": "char-1797480322252-b4imh",
+        "locked": true,
+        "sourceVersion": 2,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "builtin-lumi-standar-utama",
+        "name": "Lumi - Standar Utama",
+        "kind": "library",
+        "sourceCharacterId": "builtin-lumi-standar-utama",
+        "locked": true,
+        "sourceVersion": 6,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "npc_hk_01",
+        "name": "NPC 01 — Pria Berbohong",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "npc_hk_02",
+        "name": "NPC 02 — Lawan Bicara",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "npc_hk_03",
+        "name": "NPC 03 — Antrean 1",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "npc_hk_04",
+        "name": "NPC 04 — Antrean 2",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "npc_hk_05",
+        "name": "NPC 05 — Antrean 3",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "npc_hk_06",
+        "name": "NPC 06 — Antrean 4",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "npc_hk_07",
+        "name": "NPC 07 — Antrean 5",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "npc_hk_08",
+        "name": "NPC 08 — Antrean 6",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "npc_hk_09",
+        "name": "NPC 09 — Pejalan Kaki",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "npc_hk_10",
+        "name": "NPC 10 — Pejalan Kaki",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "npc_hk_11",
+        "name": "NPC 11 — Pengunjung Toko",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "valid"
+      },
+      {
+        "castId": "npc_hk_12",
+        "name": "NPC 12 — Pejalan Kaki",
+        "kind": "npc",
+        "sourceCharacterId": null,
+        "locked": false,
+        "validationStatus": "valid"
+      }
+    ],
+    "assetRefs": [
+      {
+        "castId": "char-1797480322252-b4imh",
+        "assetKind": "hair",
+        "assetId": "glb-zip-1797480322061-qhja",
+        "fileName": "Rambut_Perak.glb",
+        "url": "/assets/hair/Rambut_Perak.glb",
+        "version": 2,
+        "fittingSnapshot": {
+          "posX": 0,
+          "posY": 0.07,
+          "posZ": 0,
+          "rotXDeg": 0,
+          "rotYDeg": -10,
+          "rotZDeg": 0,
+          "scale": 1,
+          "scaleX": 0.88,
+          "scaleY": 0.78,
+          "scaleZ": 1
+        },
+        "status": "ready"
+      },
+      {
+        "castId": "builtin-lumi-standar-utama",
+        "assetKind": "hair",
+        "assetId": "glb-1797205760610-y9qq4",
+        "fileName": "ponytail_pink.glb",
+        "url": "/assets/characters/builtin-lumi-standar-utama/hair.glb",
+        "version": 2,
+        "fittingSnapshot": {
+          "posX": 0,
+          "posY": 0.23,
+          "posZ": 0,
+          "rotXDeg": 0,
+          "rotYDeg": 0,
+          "rotZDeg": 0,
+          "scale": 1,
+          "scaleX": 0.8,
+          "scaleY": 0.68,
+          "scaleZ": 0.78
+        },
+        "status": "ready"
+      }
+    ],
+    "unresolvedCount": 0,
+    "conflictCount": 0,
+    "mediaAssetIds": [],
+    "coverMediaIds": [],
+    "motionValidation": {
+      "totalMotionCues": 37,
+      "totalExpressionCues": 41,
+      "invalidMotionIds": [],
+      "missingActorRefs": []
+    },
+    "worldAssetRefs": [],
+    "worldValidation": {
+      "locationCount": 1,
+      "propDefinitionCount": 26,
+      "propInstanceCount": 79,
+      "propCueCount": 8,
+      "missingAssetCount": 0,
+      "invalidRefCount": 0,
+      "errorCount": 0,
+      "warningCount": 0
+    }
+  }
+}

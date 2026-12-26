@@ -1,0 +1,1516 @@
+{
+  "schema": "kiboverse-episode-stage-fragment-v1",
+  "stage": 4,
+  "totalStages": 7,
+  "episodeId": "ep_kiboverse_001_kota_dilipat",
+  "requiresStages": [
+    1,
+    2,
+    3
+  ],
+  "mode": "stage_merge_not_direct_import",
+  "scope": "Bangun shot 01–09, alur hook → kehidupan warga → satu aturan → pengumuman. Gunakan registry yang sudah selesai. Gunakan shot, cue, motion/ekspresi, kamera dan state sesuai file.",
+  "test": "Putar 00:00–00:35, terutama 00:00–00:15; 9:16, framing jelas, no actor scaling, motion alami, state box konsisten. VO boleh belum ada, cue narasi tetap terisi.",
+  "operations": [
+    {
+      "op": "set",
+      "path": "/scenes",
+      "value": [
+        {
+          "id": "scene_01",
+          "order": 1,
+          "title": "Hook: rumah melipat",
+          "locationId": "loc_valley",
+          "timeOfDay": "siang",
+          "durationSec": 5,
+          "lightingSpec": {
+            "profileId": "siang_outdoor"
+          },
+          "shots": [
+            {
+              "id": "shot_01",
+              "title": "Rumah melipat",
+              "framing": "wide",
+              "action": "Mulai dengan rumah normal; panel atap mengayun 0-75°, dinding mengartikulasikan; reveal transform jelas. Banu di kiri dengan jarak aman.",
+              "durationSec": 3,
+              "castRefs": [
+                "cast_banu"
+              ],
+              "castPlacements": [
+                {
+                  "actorId": "cast_banu",
+                  "castId": "cast_banu",
+                  "positionCm": {
+                    "x": -16400,
+                    "y": 0,
+                    "z": 580
+                  },
+                  "yawDeg": 45,
+                  "motionId": "point",
+                  "rootMode": "in_place",
+                  "expression": "senang_lembut",
+                  "productionMotion": {
+                    "expressionIntent": "senang",
+                    "direction": "Lengan kanan menunjuk rumah; mata mengikuti gerak panel, senyum kecil.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -16400,
+                      "y": 0,
+                      "z": 580
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 3
+                }
+              ],
+              "cameraSpec": {
+                "shotType": "wide",
+                "moveType": "dolly",
+                "positionCm": {
+                  "x": -16950,
+                  "y": 420,
+                  "z": -150
+                },
+                "targetCm": {
+                  "x": -15800,
+                  "y": 265,
+                  "z": 1150
+                },
+                "focalLengthMm": 26,
+                "easing": "ease_in_out",
+                "endPositionCm": {
+                  "x": -16750,
+                  "y": 380,
+                  "z": 0
+                }
+              },
+              "startSec": 0,
+              "endSec": 3,
+              "productionDetails": {
+                "propRefs": [
+                  "p_home",
+                  "p_deck",
+                  "p_road_old"
+                ],
+                "sceneWorld": "lokasi lembah / posisi cm",
+                "cameraNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale.",
+                "motionCuePolicy": "Motion dan ekspresi per aktor; arah pandang serta ketegangan wajah sebagaimana uraian. Ekspresi intent di luar ID terkonfirmasi wajib dipetakan sebelum import.",
+                "event": "t=0.35-2.8: p_home rigid panel fold 0->0.9; pivot engsel; collision panel; rumah tanpa occupant."
+              }
+            },
+            {
+              "id": "shot_02",
+              "title": "Rumah jadi kotak",
+              "framing": "medium",
+              "action": "Cut medium-wide ke kotak di tanah; Banu membungkuk, tidak mengubah skala tubuh.",
+              "durationSec": 2,
+              "castRefs": [
+                "cast_banu"
+              ],
+              "castPlacements": [
+                {
+                  "actorId": "cast_banu",
+                  "castId": "cast_banu",
+                  "positionCm": {
+                    "x": -16180,
+                    "y": 0,
+                    "z": 980
+                  },
+                  "yawDeg": 70,
+                  "motionId": "bend",
+                  "rootMode": "in_place",
+                  "expression": "senang_lembut",
+                  "productionMotion": {
+                    "expressionIntent": "senang",
+                    "direction": "Membungkuk dengan lutut, mata ke kotak, alis rileks; tangan belum mengambil.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -16180,
+                      "y": 0,
+                      "z": 980
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 2
+                }
+              ],
+              "cameraSpec": {
+                "shotType": "medium",
+                "moveType": "static",
+                "positionCm": {
+                  "x": -16671,
+                  "y": 195,
+                  "z": 209
+                },
+                "targetCm": {
+                  "x": -15800,
+                  "y": 40,
+                  "z": 1150
+                },
+                "focalLengthMm": 35,
+                "easing": "ease_in_out"
+              },
+              "startSec": 3,
+              "endSec": 5,
+              "productionDetails": {
+                "propRefs": [
+                  "p_home",
+                  "p_box_1"
+                ],
+                "sceneWorld": "lokasi lembah / posisi cm",
+                "cameraNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale.",
+                "motionCuePolicy": "Motion dan ekspresi per aktor; arah pandang serta ketegangan wajah sebagaimana uraian. Ekspresi intent di luar ID terkonfirmasi wajib dipetakan sebelum import.",
+                "event": "t=3.0-3.5: p_home hidden setelah panel menutup; p_box_1 visible pada posisi rumah, konversi fantasi. Banu tidak masuk collider."
+              }
+            }
+          ],
+          "productionNotes": "Fasad rumah utuh di awal; fold menutup panel lalu kompresi fantasi. Banu berada di luar, aman. Berakhir pada kubus miliknya."
+        },
+        {
+          "id": "scene_02",
+          "order": 2,
+          "title": "Kehidupan sehari-hari",
+          "locationId": "loc_valley",
+          "timeOfDay": "siang",
+          "durationSec": 11.0,
+          "lightingSpec": {
+            "profileId": "siang_outdoor"
+          },
+          "shots": [
+            {
+              "id": "shot_03",
+              "title": "Warga membawa rumah",
+              "framing": "wide",
+              "action": "Banu berjalan santai di trotoar membawa kotak 35 cm; grip dua tangan; kaki menapak.",
+              "durationSec": 4,
+              "castRefs": [
+                "cast_banu"
+              ],
+              "castPlacements": [
+                {
+                  "actorId": "cast_banu",
+                  "castId": "cast_banu",
+                  "positionCm": {
+                    "x": -15750,
+                    "y": 0,
+                    "z": 500
+                  },
+                  "yawDeg": 90,
+                  "motionId": "carry",
+                  "rootMode": "in_place",
+                  "expression": "senang_lembut",
+                  "productionMotion": {
+                    "expressionIntent": "senang",
+                    "direction": "Kotak di depan dada, siku menekuk; berjalan 260 cm ke +X dengan langkah sinkron, mata arah jalan.",
+                    "targetProp": "p_box_1",
+                    "endCm": {
+                      "x": -15490,
+                      "y": 0,
+                      "z": 500
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 4,
+                  "targetPropInstanceId": "p_box_1"
+                }
+              ],
+              "cameraSpec": {
+                "shotType": "wide",
+                "moveType": "static",
+                "positionCm": {
+                  "x": -15414,
+                  "y": 382,
+                  "z": -1879
+                },
+                "targetCm": {
+                  "x": -15150,
+                  "y": 100,
+                  "z": 500
+                },
+                "focalLengthMm": 32,
+                "easing": "ease_in_out"
+              },
+              "startSec": 5,
+              "endSec": 9,
+              "productionDetails": {
+                "propRefs": [
+                  "p_box_1",
+                  "p_road_old",
+                  "p_path_2"
+                ],
+                "sceneWorld": "lokasi lembah / posisi cm",
+                "cameraNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale.",
+                "motionCuePolicy": "Motion dan ekspresi per aktor; arah pandang serta ketegangan wajah sebagaimana uraian. Ekspresi intent di luar ID terkonfirmasi wajib dipetakan sebelum import.",
+                "event": "Attach box_1 ke dua grip Banu; root carry path perlu resolver layer walk; posisi akhir (-15490,0,500)."
+              }
+            },
+            {
+              "id": "shot_04",
+              "title": "Toko dalam tas",
+              "framing": "wide",
+              "action": "Mira mengambil kotak toko dengan tenang; detail kanopi mini terlihat; latar toko sudah dilipat.",
+              "durationSec": 3.5,
+              "castRefs": [
+                "cast_mira"
+              ],
+              "castPlacements": [
+                {
+                  "actorId": "cast_mira",
+                  "castId": "cast_mira",
+                  "positionCm": {
+                    "x": -14050,
+                    "y": 0,
+                    "z": 1000
+                  },
+                  "yawDeg": 0,
+                  "motionId": "carry",
+                  "rootMode": "in_place",
+                  "expression": "senang_lembut",
+                  "productionMotion": {
+                    "expressionIntent": "senang",
+                    "direction": "Dua telapak di bawah kotak; bahu rileks; senyum ramah.",
+                    "targetProp": "p_box_2",
+                    "endCm": {
+                      "x": -14050,
+                      "y": 0,
+                      "z": 1000
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 3.5,
+                  "targetPropInstanceId": "p_box_2"
+                }
+              ],
+              "cameraSpec": {
+                "shotType": "wide",
+                "moveType": "static",
+                "positionCm": {
+                  "x": -14520,
+                  "y": 200,
+                  "z": -480
+                },
+                "targetCm": {
+                  "x": -14000,
+                  "y": 130,
+                  "z": 1050
+                },
+                "focalLengthMm": 30,
+                "easing": "ease_in_out"
+              },
+              "startSec": 9,
+              "endSec": 12.5,
+              "productionDetails": {
+                "propRefs": [
+                  "p_store",
+                  "p_box_2"
+                ],
+                "sceneWorld": "lokasi lembah / posisi cm",
+                "cameraNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale.",
+                "motionCuePolicy": "Motion dan ekspresi per aktor; arah pandang serta ketegangan wajah sebagaimana uraian. Ekspresi intent di luar ID terkonfirmasi wajib dipetakan sebelum import.",
+                "event": "p_store folded off-screen before shot; p_box_2 visible dan attach ke Mira dalam tas/pegangan."
+              }
+            },
+            {
+              "id": "shot_05",
+              "title": "Sekolah ikut dilipat",
+              "framing": "wide",
+              "action": "Sekolah dan kotaknya terlihat dalam transisi cepat; Sinta melambaikan tangan ke murid di luar frame.",
+              "durationSec": 3.5,
+              "castRefs": [
+                "cast_sinta"
+              ],
+              "castPlacements": [
+                {
+                  "actorId": "cast_sinta",
+                  "castId": "cast_sinta",
+                  "positionCm": {
+                    "x": -11200,
+                    "y": 0,
+                    "z": 1250
+                  },
+                  "yawDeg": 30,
+                  "motionId": "wave",
+                  "rootMode": "in_place",
+                  "expression": "senang_lembut",
+                  "productionMotion": {
+                    "expressionIntent": "senang",
+                    "direction": "Lambaian satu tangan, senyum hangat; pandangan ke depan, posisi aman.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -11200,
+                      "y": 0,
+                      "z": 1250
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 3.5
+                }
+              ],
+              "cameraSpec": {
+                "shotType": "wide",
+                "moveType": "static",
+                "positionCm": {
+                  "x": -12152,
+                  "y": 364,
+                  "z": -589
+                },
+                "targetCm": {
+                  "x": -10500,
+                  "y": 270,
+                  "z": 1850
+                },
+                "focalLengthMm": 28,
+                "easing": "ease_in_out"
+              },
+              "startSec": 12.5,
+              "endSec": 16.0,
+              "productionDetails": {
+                "propRefs": [
+                  "p_school",
+                  "p_box_3"
+                ],
+                "sceneWorld": "lokasi lembah / posisi cm",
+                "cameraNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale.",
+                "motionCuePolicy": "Motion dan ekspresi per aktor; arah pandang serta ketegangan wajah sebagaimana uraian. Ekspresi intent di luar ID terkonfirmasi wajib dipetakan sebelum import.",
+                "event": "Lipatan p_school 0->1; kotak 40 cm menggantikan p_school setelah panel tertutup; Sinta di luar."
+              }
+            }
+          ],
+          "productionNotes": "Toko dan sekolah mini memperlihatkan normalitas kota. NPC punya outfit unik; skala asli bangunan tetap."
+        },
+        {
+          "id": "scene_03",
+          "order": 3,
+          "title": "Satu aturan utama",
+          "locationId": "loc_valley",
+          "timeOfDay": "siang",
+          "durationSec": 9,
+          "lightingSpec": {
+            "profileId": "siang_outdoor"
+          },
+          "shots": [
+            {
+              "id": "shot_06",
+              "title": "Papan peringatan",
+              "framing": "medium",
+              "action": "Papan larangan jelas terbaca beserta hotel di belakang; tanpa aktor.",
+              "durationSec": 4,
+              "castRefs": [],
+              "castPlacements": [],
+              "cameraSpec": {
+                "shotType": "medium",
+                "moveType": "static",
+                "positionCm": {
+                  "x": -8090,
+                  "y": 158,
+                  "z": 180
+                },
+                "targetCm": {
+                  "x": -7700,
+                  "y": 160,
+                  "z": 690
+                },
+                "focalLengthMm": 40,
+                "easing": "ease_in_out"
+              },
+              "startSec": 16.0,
+              "endSec": 20.0,
+              "productionDetails": {
+                "propRefs": [
+                  "p_warning",
+                  "p_hotel"
+                ],
+                "sceneWorld": "lokasi lembah / posisi cm",
+                "cameraNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale.",
+                "motionCuePolicy": "Motion dan ekspresi per aktor; arah pandang serta ketegangan wajah sebagaimana uraian. Ekspresi intent di luar ID terkonfirmasi wajib dipetakan sebelum import.",
+                "event": "Tidak ada state baru."
+              }
+            },
+            {
+              "id": "shot_07",
+              "title": "Penghuni hotel",
+              "framing": "wide",
+              "action": "Rafi, Vina, Nino berjalan masuk lewat pintu hotel; Dara menyambut di ambang. Jangan menunjukkan lipatan sekarang.",
+              "durationSec": 5,
+              "castRefs": [
+                "cast_rafi",
+                "cast_vina",
+                "cast_nino",
+                "cast_dara"
+              ],
+              "castPlacements": [
+                {
+                  "actorId": "cast_rafi",
+                  "castId": "cast_rafi",
+                  "positionCm": {
+                    "x": -6950,
+                    "y": 0,
+                    "z": 840
+                  },
+                  "yawDeg": 0,
+                  "motionId": "walk",
+                  "rootMode": "root_motion",
+                  "expression": "netral",
+                  "productionMotion": {
+                    "expressionIntent": "netral",
+                    "direction": "Langkah teratur menuju pintu; pandangan depan.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -6920,
+                      "y": 0,
+                      "z": 1120
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 5,
+                  "pathWaypointsCm": [
+                    {
+                      "x": -6950,
+                      "z": 840,
+                      "timeSec": 0
+                    },
+                    {
+                      "x": -6920,
+                      "z": 1120,
+                      "timeSec": 4.75
+                    }
+                  ]
+                },
+                {
+                  "actorId": "cast_vina",
+                  "castId": "cast_vina",
+                  "positionCm": {
+                    "x": -6740,
+                    "y": 0,
+                    "z": 800
+                  },
+                  "yawDeg": 0,
+                  "motionId": "walk",
+                  "rootMode": "root_motion",
+                  "expression": "senang_lembut",
+                  "productionMotion": {
+                    "expressionIntent": "senang",
+                    "direction": "Langkah santai dengan tas; senyum ringan.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -6740,
+                      "y": 0,
+                      "z": 1100
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 5,
+                  "pathWaypointsCm": [
+                    {
+                      "x": -6740,
+                      "z": 800,
+                      "timeSec": 0
+                    },
+                    {
+                      "x": -6740,
+                      "z": 1100,
+                      "timeSec": 4.75
+                    }
+                  ]
+                },
+                {
+                  "actorId": "cast_nino",
+                  "castId": "cast_nino",
+                  "positionCm": {
+                    "x": -6580,
+                    "y": 0,
+                    "z": 710
+                  },
+                  "yawDeg": 0,
+                  "motionId": "walk",
+                  "rootMode": "root_motion",
+                  "expression": "senang_lembut",
+                  "productionMotion": {
+                    "expressionIntent": "senang",
+                    "direction": "Langkah kecil, pandang ke facade lalu pintu.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -6580,
+                      "y": 0,
+                      "z": 1090
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 5,
+                  "pathWaypointsCm": [
+                    {
+                      "x": -6580,
+                      "z": 710,
+                      "timeSec": 0
+                    },
+                    {
+                      "x": -6580,
+                      "z": 1090,
+                      "timeSec": 4.75
+                    }
+                  ]
+                },
+                {
+                  "actorId": "cast_dara",
+                  "castId": "cast_dara",
+                  "positionCm": {
+                    "x": -6800,
+                    "y": 0,
+                    "z": 1050
+                  },
+                  "yawDeg": 180,
+                  "motionId": "wave",
+                  "rootMode": "in_place",
+                  "expression": "senang_lembut",
+                  "productionMotion": {
+                    "expressionIntent": "senang",
+                    "direction": "Tangan kanan melambai ke tamu; alis ramah.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -6800,
+                      "y": 0,
+                      "z": 1050
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 5
+                }
+              ],
+              "cameraSpec": {
+                "shotType": "wide",
+                "moveType": "static",
+                "positionCm": {
+                  "x": -8342,
+                  "y": 261,
+                  "z": -800
+                },
+                "targetCm": {
+                  "x": -6800,
+                  "y": 230,
+                  "z": 1450
+                },
+                "focalLengthMm": 30,
+                "easing": "ease_in_out"
+              },
+              "startSec": 20.0,
+              "endSec": 25.0,
+              "productionDetails": {
+                "propRefs": [
+                  "p_hotel",
+                  "p_warning"
+                ],
+                "sceneWorld": "lokasi lembah / posisi cm",
+                "cameraNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale.",
+                "motionCuePolicy": "Motion dan ekspresi per aktor; arah pandang serta ketegangan wajah sebagaimana uraian. Ekspresi intent di luar ID terkonfirmasi wajib dipetakan sebelum import.",
+                "event": "Pada akhir shot, empat aktor masuk/berada di ruang hotel; occupancy tetap 4; bukan scale-down manusia."
+              }
+            }
+          ],
+          "productionNotes": "Papan larangan ditempatkan dekat hotel. Fokus lingkungan sebelum konflik. Dilarang melipat ketika ada manusia di dalam."
+        },
+        {
+          "id": "scene_04",
+          "order": 4,
+          "title": "Pengumuman relokasi",
+          "locationId": "loc_valley",
+          "timeOfDay": "siang",
+          "durationSec": 10,
+          "lightingSpec": {
+            "profileId": "siang_outdoor"
+          },
+          "shots": [
+            {
+              "id": "shot_08",
+              "title": "Wali kota mengumumkan",
+              "framing": "wide",
+              "action": "Bram di podium; Banu, Mira, Sinta dan Jati menyimak, masing-masing pose berbeda.",
+              "durationSec": 5,
+              "castRefs": [
+                "cast_bram",
+                "cast_banu",
+                "cast_mira",
+                "cast_sinta",
+                "cast_jati"
+              ],
+              "castPlacements": [
+                {
+                  "actorId": "cast_bram",
+                  "castId": "cast_bram",
+                  "positionCm": {
+                    "x": -12300,
+                    "y": 0,
+                    "z": -1380
+                  },
+                  "yawDeg": 180,
+                  "motionId": "talk",
+                  "rootMode": "in_place",
+                  "expression": "netral",
+                  "productionMotion": {
+                    "expressionIntent": "serius",
+                    "direction": "Kepala tegak; telapak tangan terbuka ke kerumunan, mata fokus, bibir bergerak sesuai gesture; VO utama tetap Kibo.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -12300,
+                      "y": 0,
+                      "z": -1380
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 5
+                },
+                {
+                  "actorId": "cast_banu",
+                  "castId": "cast_banu",
+                  "positionCm": {
+                    "x": -12600,
+                    "y": 0,
+                    "z": -1900
+                  },
+                  "yawDeg": 0,
+                  "motionId": "idle",
+                  "rootMode": "in_place",
+                  "expression": "netral",
+                  "productionMotion": {
+                    "expressionIntent": "netral",
+                    "direction": "Tatap podium, tangan rileks.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -12600,
+                      "y": 0,
+                      "z": -1900
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 5
+                },
+                {
+                  "actorId": "cast_mira",
+                  "castId": "cast_mira",
+                  "positionCm": {
+                    "x": -12400,
+                    "y": 0,
+                    "z": -2070
+                  },
+                  "yawDeg": 0,
+                  "motionId": "nod",
+                  "rootMode": "in_place",
+                  "expression": "netral",
+                  "productionMotion": {
+                    "expressionIntent": "netral",
+                    "direction": "Mengangguk singkat, alis normal.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -12400,
+                      "y": 0,
+                      "z": -2070
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 5
+                },
+                {
+                  "actorId": "cast_sinta",
+                  "castId": "cast_sinta",
+                  "positionCm": {
+                    "x": -12180,
+                    "y": 0,
+                    "z": -1970
+                  },
+                  "yawDeg": 0,
+                  "motionId": "cross_arms",
+                  "rootMode": "in_place",
+                  "expression": "curiga",
+                  "productionMotion": {
+                    "expressionIntent": "curiga",
+                    "direction": "Lengan lipat, pandangan fokus; sedikit kerut alis.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -12180,
+                      "y": 0,
+                      "z": -1970
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 5
+                },
+                {
+                  "actorId": "cast_jati",
+                  "castId": "cast_jati",
+                  "positionCm": {
+                    "x": -11970,
+                    "y": 0,
+                    "z": -1900
+                  },
+                  "yawDeg": 340,
+                  "motionId": "idle",
+                  "rootMode": "in_place",
+                  "expression": "netral",
+                  "productionMotion": {
+                    "expressionIntent": "netral",
+                    "direction": "Berdiri siap, mata ke Bram.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -11970,
+                      "y": 0,
+                      "z": -1900
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 5
+                }
+              ],
+              "cameraSpec": {
+                "shotType": "wide",
+                "moveType": "static",
+                "positionCm": {
+                  "x": -13181,
+                  "y": 334,
+                  "z": -3477
+                },
+                "targetCm": {
+                  "x": -12300,
+                  "y": 140,
+                  "z": -1450
+                },
+                "focalLengthMm": 32,
+                "easing": "ease_in_out"
+              },
+              "startSec": 25.0,
+              "endSec": 30.0,
+              "productionDetails": {
+                "propRefs": [
+                  "p_podium",
+                  "p_deck"
+                ],
+                "sceneWorld": "lokasi lembah / posisi cm",
+                "cameraNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale.",
+                "motionCuePolicy": "Motion dan ekspresi per aktor; arah pandang serta ketegangan wajah sebagaimana uraian. Ekspresi intent di luar ID terkonfirmasi wajib dipetakan sebelum import.",
+                "event": "Tidak ada state baru."
+              }
+            },
+            {
+              "id": "shot_09",
+              "title": "Persiapan seluruh kota",
+              "framing": "establishing",
+              "action": "Wide kota; warga berpindah ke area pengemasan, beberapa modul bangunan kosong terlihat terlipat, latar masih utuh.",
+              "durationSec": 5,
+              "castRefs": [
+                "cast_banu",
+                "cast_mira",
+                "cast_sinta"
+              ],
+              "castPlacements": [
+                {
+                  "actorId": "cast_banu",
+                  "castId": "cast_banu",
+                  "positionCm": {
+                    "x": -14900,
+                    "y": 0,
+                    "z": 510
+                  },
+                  "yawDeg": 90,
+                  "motionId": "carry",
+                  "rootMode": "in_place",
+                  "expression": "netral",
+                  "productionMotion": {
+                    "expressionIntent": "netral",
+                    "direction": "Bawa kotak rumah; jalur bebas.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -14900,
+                      "y": 0,
+                      "z": 510
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 5
+                },
+                {
+                  "actorId": "cast_mira",
+                  "castId": "cast_mira",
+                  "positionCm": {
+                    "x": -14600,
+                    "y": 0,
+                    "z": 510
+                  },
+                  "yawDeg": 90,
+                  "motionId": "walk",
+                  "rootMode": "root_motion",
+                  "expression": "netral",
+                  "productionMotion": {
+                    "expressionIntent": "netral",
+                    "direction": "Berjalan 260 cm ke +X setelah menaruh toko.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -14340,
+                      "y": 0,
+                      "z": 510
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 5,
+                  "pathWaypointsCm": [
+                    {
+                      "x": -14600,
+                      "z": 510,
+                      "timeSec": 0
+                    },
+                    {
+                      "x": -14340,
+                      "z": 510,
+                      "timeSec": 4.75
+                    }
+                  ]
+                },
+                {
+                  "actorId": "cast_sinta",
+                  "castId": "cast_sinta",
+                  "positionCm": {
+                    "x": -10900,
+                    "y": 0,
+                    "z": 600
+                  },
+                  "yawDeg": 90,
+                  "motionId": "carry",
+                  "rootMode": "in_place",
+                  "expression": "netral",
+                  "productionMotion": {
+                    "expressionIntent": "netral",
+                    "direction": "Membawa kotak sekolah, pandang jalan.",
+                    "targetProp": null,
+                    "endCm": {
+                      "x": -10900,
+                      "y": 0,
+                      "z": 600
+                    },
+                    "blendInSec": 0.18,
+                    "blendOutSec": 0.18
+                  },
+                  "visibleFromSec": 0,
+                  "visibleToSec": 5
+                }
+              ],
+              "cameraSpec": {
+                "shotType": "establishing",
+                "moveType": "pan",
+                "positionCm": {
+                  "x": -11000,
+                  "y": 5629,
+                  "z": -23686
+                },
+                "targetCm": {
+                  "x": -11000,
+                  "y": 300,
+                  "z": 0
+                },
+                "focalLengthMm": 20,
+                "easing": "ease_in_out",
+                "endPositionCm": {
+                  "x": -11000,
+                  "y": 5675,
+                  "z": -22558
+                },
+                "endTargetCm": {
+                  "x": -11000,
+                  "y": 300,
+                  "z": 0
+                }
+              },
+              "startSec": 30.0,
+              "endSec": 35.0,
+              "productionDetails": {
+                "propRefs": [
+                  "p_box_1",
+                  "p_box_2",
+                  "p_box_3",
+                  "p_old_module_01",
+                  "p_deck"
+                ],
+                "sceneWorld": "lokasi lembah / posisi cm",
+                "cameraNotes": "9:16, headroom nyaman, tidak mengubah skala rig; blocking akhir dan state dipertahankan. Offline portrait frustum proxy, 36mm vertical sensor; verify renderer camera in active app. Camera may be outside walkable zone; no change character scale.",
+                "motionCuePolicy": "Motion dan ekspresi per aktor; arah pandang serta ketegangan wajah sebagaimana uraian. Ekspresi intent di luar ID terkonfirmasi wajib dipetakan sebelum import.",
+                "event": "Atur beberapa bangunan latar lama status empty; tidak melipat hotel karena penghuni. Box_1/2/3 berpindah dengan pemilik atau ditaruh di titik muat."
+              }
+            }
+          ],
+          "productionNotes": "Wali kota di podium; warga merespons. Pindah untuk proyek danau. Hanya rumah kosong dilipat."
+        }
+      ]
+    },
+    {
+      "op": "set",
+      "path": "/cues",
+      "value": [
+        {
+          "id": "cue_shot_01",
+          "kind": "narration",
+          "speakerId": "narrator",
+          "speakerName": "Kibo (VO laki-laki)",
+          "text": "Di dunia ini, semua bangunan bisa dilipat",
+          "startSec": 0.12,
+          "endSec": 2.92,
+          "shotId": "shot_01",
+          "sceneId": "scene_01",
+          "productionWordTiming": [
+            {
+              "text": "DI",
+              "startSec": 0.12,
+              "endSec": 0.52
+            },
+            {
+              "text": "DUNIA",
+              "startSec": 0.52,
+              "endSec": 0.92
+            },
+            {
+              "text": "INI",
+              "startSec": 0.92,
+              "endSec": 1.32
+            },
+            {
+              "text": "SEMUA",
+              "startSec": 1.32,
+              "endSec": 1.72
+            },
+            {
+              "text": "BANGUNAN",
+              "startSec": 1.72,
+              "endSec": 2.12
+            },
+            {
+              "text": "BISA",
+              "startSec": 2.12,
+              "endSec": 2.52
+            },
+            {
+              "text": "DILIPAT",
+              "startSec": 2.52,
+              "endSec": 2.92
+            }
+          ]
+        },
+        {
+          "id": "cue_shot_02",
+          "kind": "narration",
+          "speakerId": "narrator",
+          "speakerName": "Kibo (VO laki-laki)",
+          "text": "menjadi sebuah kotak kecil.",
+          "startSec": 3.12,
+          "endSec": 4.92,
+          "shotId": "shot_02",
+          "sceneId": "scene_01",
+          "productionWordTiming": [
+            {
+              "text": "MENJADI",
+              "startSec": 3.12,
+              "endSec": 3.57
+            },
+            {
+              "text": "SEBUAH",
+              "startSec": 3.57,
+              "endSec": 4.02
+            },
+            {
+              "text": "KOTAK",
+              "startSec": 4.02,
+              "endSec": 4.47
+            },
+            {
+              "text": "KECIL",
+              "startSec": 4.47,
+              "endSec": 4.92
+            }
+          ]
+        },
+        {
+          "id": "cue_shot_03",
+          "kind": "narration",
+          "speakerId": "narrator",
+          "speakerName": "Kibo (VO laki-laki)",
+          "text": "Orang-orang membawa rumah mereka saat pindah kota.",
+          "startSec": 5.12,
+          "endSec": 8.92,
+          "shotId": "shot_03",
+          "sceneId": "scene_02",
+          "productionWordTiming": [
+            {
+              "text": "ORANG-ORANG",
+              "startSec": 5.12,
+              "endSec": 5.663
+            },
+            {
+              "text": "MEMBAWA",
+              "startSec": 5.663,
+              "endSec": 6.206
+            },
+            {
+              "text": "RUMAH",
+              "startSec": 6.206,
+              "endSec": 6.749
+            },
+            {
+              "text": "MEREKA",
+              "startSec": 6.749,
+              "endSec": 7.291
+            },
+            {
+              "text": "SAAT",
+              "startSec": 7.291,
+              "endSec": 7.834
+            },
+            {
+              "text": "PINDAH",
+              "startSec": 7.834,
+              "endSec": 8.377
+            },
+            {
+              "text": "KOTA",
+              "startSec": 8.377,
+              "endSec": 8.92
+            }
+          ]
+        },
+        {
+          "id": "cue_shot_04",
+          "kind": "narration",
+          "speakerId": "narrator",
+          "speakerName": "Kibo (VO laki-laki)",
+          "text": "Pedagang membawa tokonya di dalam tas,",
+          "startSec": 9.12,
+          "endSec": 12.42,
+          "shotId": "shot_04",
+          "sceneId": "scene_02",
+          "productionWordTiming": [
+            {
+              "text": "PEDAGANG",
+              "startSec": 9.12,
+              "endSec": 9.67
+            },
+            {
+              "text": "MEMBAWA",
+              "startSec": 9.67,
+              "endSec": 10.22
+            },
+            {
+              "text": "TOKONYA",
+              "startSec": 10.22,
+              "endSec": 10.77
+            },
+            {
+              "text": "DI",
+              "startSec": 10.77,
+              "endSec": 11.32
+            },
+            {
+              "text": "DALAM",
+              "startSec": 11.32,
+              "endSec": 11.87
+            },
+            {
+              "text": "TAS",
+              "startSec": 11.87,
+              "endSec": 12.42
+            }
+          ]
+        },
+        {
+          "id": "cue_shot_05",
+          "kind": "narration",
+          "speakerId": "narrator",
+          "speakerName": "Kibo (VO laki-laki)",
+          "text": "bahkan sekolah bisa disimpan selama liburan.",
+          "startSec": 12.62,
+          "endSec": 15.92,
+          "shotId": "shot_05",
+          "sceneId": "scene_02",
+          "productionWordTiming": [
+            {
+              "text": "BAHKAN",
+              "startSec": 12.62,
+              "endSec": 13.17
+            },
+            {
+              "text": "SEKOLAH",
+              "startSec": 13.17,
+              "endSec": 13.72
+            },
+            {
+              "text": "BISA",
+              "startSec": 13.72,
+              "endSec": 14.27
+            },
+            {
+              "text": "DISIMPAN",
+              "startSec": 14.27,
+              "endSec": 14.82
+            },
+            {
+              "text": "SELAMA",
+              "startSec": 14.82,
+              "endSec": 15.37
+            },
+            {
+              "text": "LIBURAN",
+              "startSec": 15.37,
+              "endSec": 15.92
+            }
+          ]
+        },
+        {
+          "id": "cue_shot_06",
+          "kind": "narration",
+          "speakerId": "narrator",
+          "speakerName": "Kibo (VO laki-laki)",
+          "text": "Tapi ada satu aturan yang harus dipatuhi semua orang.",
+          "startSec": 16.12,
+          "endSec": 19.92,
+          "shotId": "shot_06",
+          "sceneId": "scene_03",
+          "productionWordTiming": [
+            {
+              "text": "TAPI",
+              "startSec": 16.12,
+              "endSec": 16.542
+            },
+            {
+              "text": "ADA",
+              "startSec": 16.542,
+              "endSec": 16.964
+            },
+            {
+              "text": "SATU",
+              "startSec": 16.964,
+              "endSec": 17.387
+            },
+            {
+              "text": "ATURAN",
+              "startSec": 17.387,
+              "endSec": 17.809
+            },
+            {
+              "text": "YANG",
+              "startSec": 17.809,
+              "endSec": 18.231
+            },
+            {
+              "text": "HARUS",
+              "startSec": 18.231,
+              "endSec": 18.653
+            },
+            {
+              "text": "DIPATUHI",
+              "startSec": 18.653,
+              "endSec": 19.076
+            },
+            {
+              "text": "SEMUA",
+              "startSec": 19.076,
+              "endSec": 19.498
+            },
+            {
+              "text": "ORANG",
+              "startSec": 19.498,
+              "endSec": 19.92
+            }
+          ]
+        },
+        {
+          "id": "cue_shot_07",
+          "kind": "narration",
+          "speakerId": "narrator",
+          "speakerName": "Kibo (VO laki-laki)",
+          "text": "Jangan pernah melipat bangunan yang masih berisi manusia.",
+          "startSec": 20.12,
+          "endSec": 24.92,
+          "shotId": "shot_07",
+          "sceneId": "scene_03",
+          "productionWordTiming": [
+            {
+              "text": "JANGAN",
+              "startSec": 20.12,
+              "endSec": 20.72
+            },
+            {
+              "text": "PERNAH",
+              "startSec": 20.72,
+              "endSec": 21.32
+            },
+            {
+              "text": "MELIPAT",
+              "startSec": 21.32,
+              "endSec": 21.92
+            },
+            {
+              "text": "BANGUNAN",
+              "startSec": 21.92,
+              "endSec": 22.52
+            },
+            {
+              "text": "YANG",
+              "startSec": 22.52,
+              "endSec": 23.12
+            },
+            {
+              "text": "MASIH",
+              "startSec": 23.12,
+              "endSec": 23.72
+            },
+            {
+              "text": "BERISI",
+              "startSec": 23.72,
+              "endSec": 24.32
+            },
+            {
+              "text": "MANUSIA",
+              "startSec": 24.32,
+              "endSec": 24.92
+            }
+          ]
+        },
+        {
+          "id": "cue_shot_08",
+          "kind": "narration",
+          "speakerId": "narrator",
+          "speakerName": "Kibo (VO laki-laki)",
+          "text": "Suatu hari, pemerintah mengumumkan bahwa seluruh kota akan dipindahkan",
+          "startSec": 25.12,
+          "endSec": 29.92,
+          "shotId": "shot_08",
+          "sceneId": "scene_04",
+          "productionWordTiming": [
+            {
+              "text": "SUATU",
+              "startSec": 25.12,
+              "endSec": 25.653
+            },
+            {
+              "text": "HARI",
+              "startSec": 25.653,
+              "endSec": 26.187
+            },
+            {
+              "text": "PEMERINTAH",
+              "startSec": 26.187,
+              "endSec": 26.72
+            },
+            {
+              "text": "MENGUMUMKAN",
+              "startSec": 26.72,
+              "endSec": 27.253
+            },
+            {
+              "text": "BAHWA",
+              "startSec": 27.253,
+              "endSec": 27.787
+            },
+            {
+              "text": "SELURUH",
+              "startSec": 27.787,
+              "endSec": 28.32
+            },
+            {
+              "text": "KOTA",
+              "startSec": 28.32,
+              "endSec": 28.853
+            },
+            {
+              "text": "AKAN",
+              "startSec": 28.853,
+              "endSec": 29.387
+            },
+            {
+              "text": "DIPINDAHKAN",
+              "startSec": 29.387,
+              "endSec": 29.92
+            }
+          ]
+        },
+        {
+          "id": "cue_shot_09",
+          "kind": "narration",
+          "speakerId": "narrator",
+          "speakerName": "Kibo (VO laki-laki)",
+          "text": "ke lokasi baru karena akan dibangun sebuah danau. Semua orang mulai berkemas.",
+          "startSec": 30.12,
+          "endSec": 34.92,
+          "shotId": "shot_09",
+          "sceneId": "scene_04",
+          "productionWordTiming": [
+            {
+              "text": "KE",
+              "startSec": 30.12,
+              "endSec": 30.52
+            },
+            {
+              "text": "LOKASI",
+              "startSec": 30.52,
+              "endSec": 30.92
+            },
+            {
+              "text": "BARU",
+              "startSec": 30.92,
+              "endSec": 31.32
+            },
+            {
+              "text": "KARENA",
+              "startSec": 31.32,
+              "endSec": 31.72
+            },
+            {
+              "text": "AKAN",
+              "startSec": 31.72,
+              "endSec": 32.12
+            },
+            {
+              "text": "DIBANGUN",
+              "startSec": 32.12,
+              "endSec": 32.52
+            },
+            {
+              "text": "SEBUAH",
+              "startSec": 32.52,
+              "endSec": 32.92
+            },
+            {
+              "text": "DANAU",
+              "startSec": 32.92,
+              "endSec": 33.32
+            },
+            {
+              "text": "SEMUA",
+              "startSec": 33.32,
+              "endSec": 33.72
+            },
+            {
+              "text": "ORANG",
+              "startSec": 33.72,
+              "endSec": 34.12
+            },
+            {
+              "text": "MULAI",
+              "startSec": 34.12,
+              "endSec": 34.52
+            },
+            {
+              "text": "BERKEMAS",
+              "startSec": 34.52,
+              "endSec": 34.92
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "op": "set",
+      "path": "/productionDetail",
+      "value": {
+        "status": "DRAFT_FOR_ENGINE_PREFLIGHT",
+        "frameRate": 30,
+        "renderWidth": 1080,
+        "renderHeight": 1920,
+        "worldPlan": "Koordinat menggunakan center lokal lokasi (sesuai contoh template); X kanan, Y atas, Z kedalaman; yaw 0 menuju +Z. Resolver source harus memeriksa konversi.",
+        "narrationTiming": "Rencana 105 detik. Kata sementara dirata per cue; sinkronisasi ulang dengan VO aktual.",
+        "customWorldEvents": [
+          {
+            "shotId": "shot_01",
+            "startSec": 0,
+            "endSec": 3,
+            "description": "t=0.35-2.8: p_home rigid panel fold 0->0.9; pivot engsel; collision panel; rumah tanpa occupant.",
+            "requiresActiveEngineMapping": true
+          },
+          {
+            "shotId": "shot_02",
+            "startSec": 3,
+            "endSec": 5,
+            "description": "t=3.0-3.5: p_home hidden setelah panel menutup; p_box_1 visible pada posisi rumah, konversi fantasi. Banu tidak masuk collider.",
+            "requiresActiveEngineMapping": true
+          },
+          {
+            "shotId": "shot_03",
+            "startSec": 5,
+            "endSec": 9,
+            "description": "Attach box_1 ke dua grip Banu; root carry path perlu resolver layer walk; posisi akhir (-15490,0,500).",
+            "requiresActiveEngineMapping": true
+          },
+          {
+            "shotId": "shot_04",
+            "startSec": 9,
+            "endSec": 12.5,
+            "description": "p_store folded off-screen before shot; p_box_2 visible dan attach ke Mira dalam tas/pegangan.",
+            "requiresActiveEngineMapping": true
+          },
+          {
+            "shotId": "shot_05",
+            "startSec": 12.5,
+            "endSec": 16.0,
+            "description": "Lipatan p_school 0->1; kotak 40 cm menggantikan p_school setelah panel tertutup; Sinta di luar.",
+            "requiresActiveEngineMapping": true
+          },
+          {
+            "shotId": "shot_07",
+            "startSec": 20.0,
+            "endSec": 25.0,
+            "description": "Pada akhir shot, empat aktor masuk/berada di ruang hotel; occupancy tetap 4; bukan scale-down manusia.",
+            "requiresActiveEngineMapping": true
+          },
+          {
+            "shotId": "shot_09",
+            "startSec": 30.0,
+            "endSec": 35.0,
+            "description": "Atur beberapa bangunan latar lama status empty; tidak melipat hotel karena penghuni. Box_1/2/3 berpindah dengan pemilik atau ditaruh di titik muat.",
+            "requiresActiveEngineMapping": true
+          }
+        ],
+        "motionStatus": "ID dasar mengikuti P2.1-P2.2; detail multitrack, ekspresi non-template, carry sambil berjalan/IK, rig kendaraan dan state event wajib dipetakan ke source aktif.",
+        "blockingIssues": [
+          "Custom fold rig rumah, toko, sekolah, hotel, deck dan kota cadangan belum terkonfirmasi ada di renderer. Jangan import sebagai siap produksi.",
+          "Pemetaan propDefinitions, ukuran override, hierarki, collider dan timeline state belum diuji; extension productionDetail adalah instruksi, bukan API existing yang telah diverifikasi.",
+          "NPC hair/outfit/face custom perlu resolver; tidak mengubah sumber permanen.",
+          "Pemetaan ekspresi intent terkejut, panik, lega, serius dan bingung ke 21 ekspresi aktual wajib sebelum preview; jangan silent fallback netral.",
+          "VO, BGM, SFX belum ada. Waktu kata hanya rencana.",
+          "Skala aktual Kibo dan Lumi harus dibaca engine. Validasi framing, view frustum, near/far, collider, jalur kendaraan dan lokasi real.",
+          "Inkonsistensi gambar konsep: gambar konsep menunjukkan Kibo menekan tombol, naskah final Lumi. Naskah final mengikat."
+        ],
+        "sources": [
+          "kiboverse-storyboard-format-v2.json (18 Des 2026)",
+          "Kiboverse_P2.6_Integrasi_Otomatis_Storyboard.pdf",
+          "Kiboverse_P2.5_Cinematic_Natural_HD_V1.pdf",
+          "Kiboverse_P2.3_Lingkungan_3D_Properti_IK.pdf",
+          "Kiboverse_P2.1-P2.2_REVISI.pdf"
+        ]
+      }
+    }
+  ]
+}

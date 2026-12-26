@@ -11,7 +11,6 @@ import {
   Copy,
   Download,
   Eye,
-  FileUp,
   Film,
   Info,
   Lock,
@@ -33,12 +32,7 @@ import type { LoadedExternalClothingAsset } from '../studio/gltfClothingLoader';
 import type { LoadedExternalHairAsset } from '../studio/gltfHairLoader';
 import type { ModularLibraryItem } from '../studio/modularLibraryModels';
 import type { ImportedCharacterPackageResult } from '../studio/characterProfileBundle';
-import {
-  DUNIA_ANEH_TEST_STORYBOARD,
-  parseStructuredStoryboardJson,
-  type StoryboardResolutionContext,
-  type StructuredStoryboardInput,
-} from '../studio/episodeCastIntegration';
+import type { StoryboardResolutionContext } from '../studio/episodeCastIntegration';
 import {
   addCueToStoryboard,
   addSceneToStoryboard,
@@ -77,10 +71,11 @@ import {
   type StoryboardShotSkeleton,
 } from '../types/productionLayout';
 import { EpisodeCastModal, type EpisodeCastModalMode } from './EpisodeCastModal';
-import { validateEpisodeCameras } from '../studio/cameraEngine';
-import { flattenEpisodeShots, validateEpisodeProduction } from '../studio/motionEngine';
-import { LIGHTING_MOOD_PROFILE_LIST, VISUAL_PARAM_RANGES } from '../studio/visualPresetEngine';
-import { resolveSceneLocation, validateEpisodeWorld } from '../studio/worldEngine';
+import { resolveSceneLocation } from '../studio/worldEngine';
+import {
+  LIGHTING_MOOD_PROFILE_LIST,
+  VISUAL_PARAM_RANGES,
+} from '../studio/visualPresetEngine';
 import { SceneWorldPanel } from './SceneWorldPanel';
 import { ShotCameraPanel } from './ShotCameraPanel';
 import { ShotProductionPanel } from './ShotProductionPanel';
@@ -89,29 +84,20 @@ import {
   ResolveCastIssueModal,
   SaveNpcToLibraryModal,
 } from './AddEpisodeCastModal';
-import { StoryboardImportPanel } from './StoryboardImportPanel';
 
 interface StoryboardViewProps {
   episodeId?: string;
-  episodes?: KiboverseEpisodeRecord[];
   draft: StoryboardDraftState;
   audioMediaAssets?: Record<string, EpisodeAudioAssetMeta>;
   hasActiveEpisode?: boolean;
   onChangeDraft: (next: StoryboardDraftState) => void;
   onExportEpisodeJson?: () => void;
   onSeekToShotInPemutar?: (startSec: number) => void;
-  onCommitBuiltStoryboardEpisode?: (episode: KiboverseEpisodeRecord) => Promise<void>;
   presets: CharacterPreset[];
   availableHairs: StoredGlbHairRecord[];
   availableAccessories: StoredGlbAccessoryRecord[];
   modularClothingItems: ModularLibraryItem[];
   resolutionCtx: StoryboardResolutionContext;
-  onIngestStructuredStoryboard: (input: StructuredStoryboardInput) => {
-    resolvedCount: number;
-    conflictCount: number;
-    missingCount: number;
-    dedupedCount: number;
-  };
   onSaveCastChanges: (payload: {
     castId: string;
     name: string;
@@ -167,20 +153,17 @@ interface StoryboardViewProps {
 
 export function StoryboardView({
   episodeId = '',
-  episodes = [],
   draft,
   audioMediaAssets = {},
   hasActiveEpisode = true,
   onChangeDraft,
   onExportEpisodeJson,
   onSeekToShotInPemutar,
-  onCommitBuiltStoryboardEpisode,
   presets,
   availableHairs,
   availableAccessories,
   modularClothingItems,
   resolutionCtx,
-  onIngestStructuredStoryboard,
   onSaveCastChanges,
   onResetCastToBaseline,
   onRemoveCastMember,
@@ -194,7 +177,6 @@ export function StoryboardView({
   resolveAccessoryAsset,
 }: StoryboardViewProps) {
   const [metadataOpen, setMetadataOpen] = useState(true);
-  const [importOpen, setImportOpen] = useState(true);
   const [castOpen, setCastOpen] = useState(true);
   const [scenesOpen, setScenesOpen] = useState(true);
   const [cuesOpen, setCuesOpen] = useState(true);
@@ -228,29 +210,6 @@ export function StoryboardView({
   const totalShots = allShots.length;
   const totalCues = cuesList.length;
   const totalDurationSec = draft.scenes.reduce((sum, sc) => sum + (sc.durationSec || 0), 0);
-  const validationReport = useMemo(() => validateEpisodeProduction(draft), [draft]);
-  const worldValidation = useMemo(
-    () => validateEpisodeWorld(draft.world, { scenes: draft.scenes, cast: draft.cast }),
-    [draft.world, draft.scenes, draft.cast]
-  );
-  const cameraValidation = useMemo(() => {
-    const flatShots = flattenEpisodeShots(draft.scenes);
-    const epLike = {
-      episodeId: episodeId || draft.draftId || 'draft',
-      cast: draft.cast,
-      scenes: draft.scenes,
-      durationSec: totalDurationSec,
-      motionCues: draft.motionCues,
-      expressionCues: draft.expressionCues,
-      world: draft.world,
-    } as unknown as KiboverseEpisodeRecord;
-    return validateEpisodeCameras(epLike, flatShots);
-  }, [episodeId, draft.draftId, draft.cast, draft.scenes, draft.motionCues, draft.expressionCues, draft.world, totalDurationSec]);
-  const combinedErrorCount =
-    validationReport.errorCount + worldValidation.errorCount + cameraValidation.errorCount;
-  const combinedWarningCount =
-    validationReport.warningCount + worldValidation.warningCount + cameraValidation.warningCount;
-  const [validationOpen, setValidationOpen] = useState(false);
 
   const activeModalMember =
     activeModalCastId ? draft.cast.find((c) => c.castId === activeModalCastId) ?? null : null;
@@ -259,42 +218,6 @@ export function StoryboardView({
   const resolveIssueMember =
     resolveIssueCastId ? draft.cast.find((c) => c.castId === resolveIssueCastId) ?? null : null;
 
-  const handleLoadSampleStoryboard = () => {
-    setStatusError(null);
-    const res = onIngestStructuredStoryboard(DUNIA_ANEH_TEST_STORYBOARD);
-    setCastOpen(true);
-    setScenesOpen(true);
-    const details: string[] = [
-      `${res.resolvedCount} pemeran teresolusi (Kibo & Lumi terkunci + 2 NPC deterministik)`,
-    ];
-    if (res.conflictCount > 0) details.push(`${res.conflictCount} konflik edit lokal menunggu pilihan`);
-    if (res.missingCount > 0) details.push(`${res.missingCount} masalah ID/aset perlu resolusi`);
-    if (res.dedupedCount > 0) details.push(`${res.dedupedCount} duplikat dicegah`);
-    setStatusNotice(`Contoh uji "Dunia Aneh - contoh" dimuat: ${details.join(' · ')}.`);
-  };
-
-  const handleImportJsonFile = async (file: File) => {
-    setStatusError(null);
-    setStatusNotice(null);
-    try {
-      const text = await file.text();
-      const parsed = parseStructuredStoryboardJson(text);
-      if (!parsed.ok) {
-        setStatusError(parsed.error);
-        return;
-      }
-      const res = onIngestStructuredStoryboard(parsed.data);
-      setCastOpen(true);
-      setScenesOpen(true);
-      const parts = [`${res.resolvedCount} pemeran`, `${parsed.data.scenes.length} adegan`];
-      if (res.conflictCount > 0) parts.push(`${res.conflictCount} konflik ID`);
-      if (res.missingCount > 0) parts.push(`${res.missingCount} ID/aset perlu resolusi`);
-      if (res.dedupedCount > 0) parts.push(`${res.dedupedCount} duplikat dicegah`);
-      setStatusNotice(`Storyboard "${parsed.data.episodeTitle || file.name}" diimpor (${parts.join(', ')}).`);
-    } catch (err) {
-      setStatusError(err instanceof Error ? err.message : 'Gagal membaca file storyboard.');
-    }
-  };
 
   const handleAddScene = () => {
     const { nextDraft, sceneId } = addSceneToStoryboard(draft);
@@ -1103,7 +1026,7 @@ export function StoryboardView({
         <ShotProductionPanel
           shot={shot}
           cast={draft.cast}
-          issues={validationReport.issuesByShotId[shot.id] ?? []}
+          issues={[]}
           onPatchShot={(patch) =>
             onChangeDraft(updateShotInScene(draft, scene.id, shot.id, patch))
           }
@@ -1120,7 +1043,7 @@ export function StoryboardView({
               cast={draft.cast}
               locationProps={locProps}
               activeLocation={activeLoc}
-              warnings={cameraValidation.warningsByShotId[shot.id] ?? []}
+              warnings={[]}
               onChangeCameraSpec={(nextCam) =>
                 onChangeDraft(updateShotInScene(draft, scene.id, shot.id, { cameraSpec: nextCam }))
               }
@@ -1173,7 +1096,7 @@ export function StoryboardView({
             Storyboard
           </h1>
           <span className="font-mono text-[11px] text-[#E5B454]">
-            Tahap P2.1–P2.6 · Impor &amp; Produksi 3D
+            Produksi 3D · Langsung dari Instruksi
           </span>
         </div>
 
@@ -1196,122 +1119,6 @@ export function StoryboardView({
           </div>
         )}
 
-        {/* Top P2.6 Automated Storyboard Import Panel (PDF embedded JSON / JSON + Template + Preflight + 6-Step Build) */}
-        {onCommitBuiltStoryboardEpisode && (
-          <StoryboardImportPanel
-            activeEpisodeId={episodeId}
-            episodes={episodes}
-            resolutionCtx={resolutionCtx}
-            onCommitEpisode={onCommitBuiltStoryboardEpisode}
-            onStatusMessage={(notice, err) => {
-              setStatusNotice(notice);
-              setStatusError(err);
-            }}
-          />
-        )}
-
-        {/* Real P2.1-P2.4 Production Validation Summary */}
-        <div className="rounded-xl border border-[#26262E] bg-[#131318] overflow-hidden">
-          <button
-            type="button"
-            aria-expanded={validationOpen}
-            onClick={() => setValidationOpen((v) => !v)}
-            className="w-full min-h-[42px] px-3.5 py-2 flex items-center justify-between gap-2 text-left hover:bg-[#191920] cursor-pointer"
-          >
-            <div className="flex items-center gap-2 min-w-0">
-              {validationOpen ? (
-                <ChevronDown className="w-4 h-4 text-[#E5B454] shrink-0" />
-              ) : (
-                <ChevronRight className="w-4 h-4 text-[#8C8B86] shrink-0" />
-              )}
-              <span
-                className={`text-xs font-semibold truncate ${
-                  combinedErrorCount > 0
-                    ? 'text-[#F87171]'
-                    : combinedWarningCount > 0
-                    ? 'text-[#F2BA59]'
-                    : 'text-[#4ADE80]'
-                }`}
-              >
-                {combinedErrorCount > 0
-                  ? `Validasi P2.1–P2.4: ${combinedErrorCount} error`
-                  : combinedWarningCount > 0
-                  ? `Validasi P2.1–P2.4: ${combinedWarningCount} peringatan`
-                  : 'Validasi P2.1–P2.4: Siap'}
-              </span>
-            </div>
-            <span className="font-mono text-[10px] text-[#8C8B86] shrink-0">
-              {worldValidation.locationCount} lok · {cameraValidation.readyCount}/{totalShots} cam
-              {validationReport.emptyShotCount > 0
-                ? ` · ${validationReport.emptyShotCount} kosong`
-                : ''}
-            </span>
-          </button>
-          {validationOpen && (
-            <div className="px-3.5 pb-3 pt-2 border-t border-[#26262E] bg-[#0E0E13] space-y-1.5 text-[11px]">
-              {combinedErrorCount === 0 && combinedWarningCount === 0 ? (
-                <p className="text-[#4ADE80]">
-                  Tidak ada error atau peringatan pada cast, motion, ekspresi, dunia 3D, dan kamera.
-                  {validationReport.emptyShotCount > 0
-                    ? ` (${validationReport.emptyShotCount} shot lingkungan 0 aktor tetap valid.)`
-                    : ''}
-                </p>
-              ) : (
-                <>
-                  {validationReport.issues
-                    .filter((i) => i.severity !== 'info')
-                    .map((issue, idx) => (
-                      <div
-                        key={`p_${issue.scope}_${issue.shotId ?? 'ep'}_${idx}`}
-                        className={`rounded-lg border px-2.5 py-1.5 flex items-start gap-1.5 ${
-                          issue.severity === 'error'
-                            ? 'border-[#F87171]/45 bg-[#2A1215] text-[#F87171]'
-                            : 'border-[#F2BA59]/45 bg-[#2A1D0D] text-[#F2BA59]'
-                        }`}
-                      >
-                        <AlertTriangle className="w-3.5 h-3.5 shrink-0 mt-0.5" />
-                        <span>{issue.message}</span>
-                      </div>
-                    ))}
-                  {worldValidation.issues
-                    .filter((i) => i.severity !== 'info')
-                    .map((issue, idx) => (
-                      <div
-                        key={`w_${issue.code}_${issue.instanceId ?? idx}`}
-                        className={`rounded-lg border px-2.5 py-1.5 flex items-start gap-1.5 ${
-                          issue.severity === 'error'
-                            ? 'border-[#F87171]/45 bg-[#2A1215] text-[#F87171]'
-                            : 'border-[#F2BA59]/45 bg-[#2A1D0D] text-[#F2BA59]'
-                        }`}
-                      >
-                        <AlertTriangle className="w-3.5 h-3.5 shrink-0 mt-0.5" />
-                        <span>
-                          [{issue.code}] {issue.message}
-                        </span>
-                      </div>
-                    ))}
-                  {cameraValidation.warnings
-                    .filter((w) => w.severity !== 'info')
-                    .map((w, idx) => (
-                      <div
-                        key={`c_${w.code}_${w.shotId ?? idx}`}
-                        className={`rounded-lg border px-2.5 py-1.5 flex items-start gap-1.5 ${
-                          w.severity === 'error' || w.code === 'camera_blocked'
-                            ? 'border-[#F87171]/45 bg-[#2A1215] text-[#F87171]'
-                            : 'border-[#F2BA59]/45 bg-[#2A1D0D] text-[#F2BA59]'
-                        }`}
-                      >
-                        <AlertTriangle className="w-3.5 h-3.5 shrink-0 mt-0.5" />
-                        <span>
-                          [{w.code}] {w.message}
-                        </span>
-                      </div>
-                    ))}
-                </>
-              )}
-            </div>
-          )}
-        </div>
 
         {/* Judul & Metadata Naskah (P1.6 Expanded, Clean Empty on Blank/Template) */}
         <div className="rounded-xl border border-[#26262E] bg-[#131318] overflow-hidden">
@@ -1469,75 +1276,21 @@ export function StoryboardView({
           )}
         </div>
 
-        {/* Impor / Ekspor JSON & Contoh Uji */}
-        <div className="rounded-xl border border-[#26262E] bg-[#131318] overflow-hidden">
-          <button
-            type="button"
-            onClick={() => setImportOpen((o) => !o)}
-            aria-expanded={importOpen}
-            className="w-full min-h-[44px] px-3.5 py-2.5 flex items-center justify-between gap-2 text-left cursor-pointer hover:bg-[#191920]"
-          >
-            <div className="flex items-center gap-2 min-w-0">
-              {importOpen ? (
-                <ChevronDown className="w-4 h-4 text-[#E5B454] shrink-0" />
-              ) : (
-                <ChevronRight className="w-4 h-4 text-[#8C8B86] shrink-0" />
-              )}
-              <span className="text-xs font-semibold text-[#F8F7F4] truncate">
-                Impor JSON | Ekspor JSON &amp; Contoh Uji
-              </span>
-            </div>
-            <span className="font-mono text-[11px] text-[#E5B454] shrink-0">P1.6 Aktif</span>
-          </button>
-
-          {importOpen && (
-            <div className="px-3.5 pb-3.5 pt-2 border-t border-[#26262E] space-y-2.5">
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
-                <label className="min-h-[44px] px-3 py-2 rounded-lg border border-[#26262E] bg-[#0E0E13] hover:border-[#E5B454] text-xs font-semibold text-[#F4F3EF] inline-flex items-center justify-center gap-1.5 cursor-pointer">
-                  <FileUp className="w-3.5 h-3.5 text-[#E5B454] shrink-0" />
-                  <span className="truncate">Impor JSON</span>
-                  <input
-                    type="file"
-                    accept=".json,application/json"
-                    onChange={(e) => {
-                      const f = e.target.files?.[0];
-                      if (f) void handleImportJsonFile(f);
-                      e.target.value = '';
-                    }}
-                    className="sr-only"
-                  />
-                </label>
-
-                <button
-                  type="button"
-                  disabled={!hasActiveEpisode || !onExportEpisodeJson}
-                  onClick={() => {
-                    onExportEpisodeJson?.();
-                    setStatusNotice('Data storyboard & episode JSON diekspor.');
-                  }}
-                  className="min-h-[44px] px-3 py-2 rounded-lg border border-[#26262E] bg-[#0E0E13] hover:border-[#E5B454] disabled:opacity-45 text-xs font-semibold text-[#F4F3EF] inline-flex items-center justify-center gap-1.5 cursor-pointer disabled:cursor-not-allowed"
-                >
-                  <Download className="w-3.5 h-3.5 text-[#E5B454] shrink-0" />
-                  <span className="truncate">Ekspor JSON</span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={handleLoadSampleStoryboard}
-                  className="min-h-[44px] px-3 py-2 rounded-lg bg-[#E5B454] text-[#0B0B0D] hover:bg-[#F2BA59] text-xs font-semibold inline-flex items-center justify-center gap-1.5 cursor-pointer"
-                >
-                  <Sparkles className="w-3.5 h-3.5 shrink-0" />
-                  <span className="truncate">Contoh Dunia Aneh</span>
-                </button>
-              </div>
-
-              <p className="text-[11px] text-[#8C8B86] leading-relaxed">
-                Untuk alur otomatis satu storyboard (PDF dengan payload JSON tertanam atau JSON v2 lengkap dengan preflight &amp; pembangun dunia), gunakan panel{' '}
-                <span className="text-[#F4F3EF]">Impor Otomatis Storyboard</span> di bagian atas.
-              </p>
-            </div>
-          )}
-        </div>
+        {onExportEpisodeJson && hasActiveEpisode && (
+          <div className="flex justify-end">
+            <button
+              type="button"
+              onClick={() => {
+                onExportEpisodeJson();
+                setStatusNotice('Data episode JSON diekspor.');
+              }}
+              className="min-h-[40px] px-3.5 py-2 rounded-lg border border-[#26262E] bg-[#131318] hover:border-[#E5B454] text-xs font-semibold text-[#F4F3EF] inline-flex items-center justify-center gap-1.5 cursor-pointer"
+            >
+              <Download className="w-3.5 h-3.5 text-[#E5B454] shrink-0" />
+              <span>Ekspor JSON Episode</span>
+            </button>
+          </div>
+        )}
 
         {/* Pemeran Episode (P1.3 Placement Preserved Below Naskah, Above Daftar Adegan) */}
         <div className="rounded-xl border border-[#26262E] bg-[#131318] overflow-hidden">
@@ -1577,7 +1330,7 @@ export function StoryboardView({
                 <div className="py-5 text-center space-y-1.5">
                   <p className="text-sm font-medium text-[#8C8B86]">Belum ada pemeran episode</p>
                   <p className="text-xs text-[#8C8B86]">
-                    Impor storyboard terstruktur atau tambah pemeran secara opsional tanpa mengubah koleksi Library.
+                    Tambahkan pemeran secara opsional tanpa mengubah koleksi Library, atau susun langsung melalui instruksi episode.
                   </p>
                 </div>
               ) : (
@@ -1657,7 +1410,7 @@ export function StoryboardView({
                 <div className="px-4 py-6 text-center space-y-1.5 rounded-lg border border-[#26262E] bg-[#0E0E13]">
                   <p className="text-sm font-medium text-[#8C8B86]">Belum ada adegan</p>
                   <p className="text-xs text-[#8C8B86]">
-                    Klik + Tambah Adegan atau impor storyboard JSON. Proyek kosong tidak membawa adegan dummy.
+                    Belum ada adegan aktif. Susun episode langsung melalui instruksi chat atau klik + Tambah Adegan.
                   </p>
                 </div>
               ) : (
@@ -2095,7 +1848,7 @@ export function StoryboardView({
                           episodeId={episodeId}
                           scene={scene}
                           world={draft.world}
-                          worldIssues={worldValidation.issues}
+                          worldIssues={[]}
                           onChangeWorld={(nextWorld) => onChangeDraft({ ...draft, world: nextWorld })}
                           onChangeSceneLocationId={(locationId) =>
                             onChangeDraft(updateSceneInStoryboard(draft, scene.id, { locationId }))

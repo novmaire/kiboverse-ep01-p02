@@ -866,7 +866,7 @@ export function SampulView({
 
             {noEpisodeShots && (
               <div className="rounded border border-[#E5B454]/40 bg-[#E5B454]/10 px-2.5 py-1.5 text-[11px] text-[#F6C453]">
-                Episode belum memiliki shot 3D aktif. Impor storyboard/shot terlebih dahulu atau pilih Upload Gambar.
+                Episode belum memiliki shot 3D aktif. Susun shot terlebih dahulu atau pilih Upload Gambar.
               </div>
             )}
           </div>

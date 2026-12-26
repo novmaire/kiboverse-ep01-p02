@@ -27,7 +27,6 @@ import type { PendingEpisodeImport } from './components/EpisodeManagementPanel';
 import {
   attachShotReferencesToCast,
   flushEpisodeDraftToIdbSync,
-  ingestStructuredStoryboard,
   loadEpisodeDraftFromStorage,
   rebuildDependencyManifest,
   removeCastMemberFromDraft,
@@ -37,7 +36,6 @@ import {
   saveEpisodeDraftLocalSync,
   saveEpisodeDraftToStorage,
   type StoryboardResolutionContext,
-  type StructuredStoryboardInput,
 } from './studio/episodeCastIntegration';
 import {
   buildEpisodeManifest,
@@ -3899,82 +3897,6 @@ function loadInitialMainTab(): MainStudioTab {
       resolveAccessoryAsset: resolveAccessoryAssetForCast,
     }),
     [resolveHairAssetForCast, resolveClothingAssetForCast, resolveAccessoryAssetForCast]
-  );
-
-  const handleCommitBuiltStoryboardEpisode = useCallback(
-    async (builtEpisode: KiboverseEpisodeRecord) => {
-      stopAllAudioRef.current();
-      await removeEpisodeTombstone(builtEpisode.episodeId);
-      const existed = episodesRef.current.some(
-        (e) => e.episodeId === builtEpisode.episodeId
-      );
-      const nextList = existed
-        ? episodesRef.current.map((e) =>
-            e.episodeId === builtEpisode.episodeId ? builtEpisode : e
-          )
-        : [builtEpisode, ...episodesRef.current];
-
-      episodesRef.current = nextList;
-      activeEpisodeIdRef.current = builtEpisode.episodeId;
-      activeEpisodeRef.current = builtEpisode;
-      episodeDraftHydratedRef.current = true;
-      setEpisodes(nextList);
-      setActiveEpisodeId(builtEpisode.episodeId);
-      setStoryboardDraft(episodeToStoryboardDraft(builtEpisode));
-      setCoverDraft(builtEpisode.coverConfig);
-      saveEpisodeIndexLocalSync(nextList, builtEpisode.episodeId);
-      await persistEpisodeRecordAsync(builtEpisode, { includeMediaBinaries: true });
-      setPemutarSeekRequest({ seq: Date.now(), sec: 0 });
-      setMainTab('pemutar');
-      try {
-        window.localStorage.setItem(MAIN_TAB_STORAGE_KEY, 'pemutar');
-      } catch {
-        // ignore storage errors
-      }
-    },
-    [persistEpisodeRecordAsync]
-  );
-
-  const handleIngestStructuredStoryboard = useCallback(
-    (input: StructuredStoryboardInput) => {
-      const currentDraft = activeEpisodeRef.current
-        ? episodeToStoryboardDraft(activeEpisodeRef.current)
-        : storyboardDraftRef.current;
-      const res = ingestStructuredStoryboard(
-        currentDraft,
-        input,
-        getEpisodeResolutionCtx()
-      );
-      commitActiveEpisodeUpdate((ep) => ({
-        ...ep,
-        title: res.nextDraft.episodeTitle || ep.title,
-        slug: slugifyEpisodeTitle(res.nextDraft.episodeTitle || ep.title),
-        genre: res.nextDraft.genre ?? ep.genre,
-        language: res.nextDraft.language ?? ep.language,
-        premise: res.nextDraft.premise ?? ep.premise,
-        hook: res.nextDraft.hook ?? ep.hook,
-        targetDurationSec: res.nextDraft.targetDurationSec ?? ep.targetDurationSec,
-        scriptText: res.nextDraft.scriptText,
-        cast: res.nextDraft.cast,
-        scenes: res.nextDraft.scenes,
-        cues: res.nextDraft.cues ?? ep.cues,
-        motionCues: res.nextDraft.motionCues ?? ep.motionCues,
-        expressionCues: res.nextDraft.expressionCues ?? ep.expressionCues,
-        world: res.nextDraft.world ?? ep.world,
-        visualSpec: res.nextDraft.visualSpec ?? ep.visualSpec,
-        subtitleConfig: {
-          ...ep.subtitleConfig,
-          ...res.nextDraft.subtitleStyle,
-        },
-      }));
-      return {
-        resolvedCount: res.resolvedCount,
-        conflictCount: res.conflictCount,
-        missingCount: res.missingCount,
-        dedupedCount: res.dedupedCount,
-      };
-    },
-    [commitActiveEpisodeUpdate, getEpisodeResolutionCtx]
   );
 
   const applyStoryboardDraftChange = useCallback(
@@ -9439,7 +9361,6 @@ function loadInitialMainTab(): MainStudioTab {
       {mainTab === 'storyboard' && (
         <StoryboardView
           episodeId={activeEpisode?.episodeId ?? ''}
-          episodes={episodes}
           draft={storyboardDraft}
           audioMediaAssets={activeEpisode?.audioStudio.mediaAssets ?? {}}
           hasActiveEpisode={Boolean(activeEpisode)}
@@ -9449,13 +9370,11 @@ function loadInitialMainTab(): MainStudioTab {
             setPemutarSeekRequest({ seq: Date.now(), sec });
             setMainTab('pemutar');
           }}
-          onCommitBuiltStoryboardEpisode={handleCommitBuiltStoryboardEpisode}
           presets={presets}
           availableHairs={availableEpisodeHairs}
           availableAccessories={storedAccessories}
           modularClothingItems={modularClothingItems}
           resolutionCtx={episodeResolutionCtx}
-          onIngestStructuredStoryboard={handleIngestStructuredStoryboard}
           onSaveCastChanges={handleSaveEpisodeCastChanges}
           onResetCastToBaseline={handleResetEpisodeCastToBaseline}
           onRemoveCastMember={handleRemoveEpisodeCastMember}

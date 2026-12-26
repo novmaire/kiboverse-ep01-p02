@@ -1,13 +1,13 @@
 {
   "schema": "kiboverse-episode-disk-manifest-v1",
   "episodeId": "ep_kiboverse_001_kota_dilipat",
-  "updatedAt": 1797650882293,
+  "updatedAt": 1797654199102,
   "mediaFiles": [],
   "dependencyManifest": {
     "schema": "kiboverse-episode-dependency-manifest-v1",
     "episodeId": "ep_kiboverse_001_kota_dilipat",
     "draftId": "draft_ep_kiboverse_001_kota_dilipat",
-    "updatedAt": 1797641684620,
+    "updatedAt": 1797653701330,
     "subtitleStandard": {
       "fontFamily": "Poppins",
       "fontWeight": 800,
@@ -190,8 +190,8 @@
     "worldAssetRefs": [],
     "worldValidation": {
       "locationCount": 1,
-      "propDefinitionCount": 14,
-      "propInstanceCount": 30,
+      "propDefinitionCount": 15,
+      "propInstanceCount": 59,
       "propCueCount": 0,
       "missingAssetCount": 0,
       "invalidRefCount": 0,
